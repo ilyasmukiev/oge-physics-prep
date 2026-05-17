@@ -1,0 +1,30 @@
+# Node
+node_modules/
+dist/
+.DS_Store
+*.log
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# OMC
+.omc/
+
+# Temporary parser artifacts (large, regeneratable)
+fipi_raw/all_questions_raw.html
+fipi_raw/batches/reformat/
+fipi_raw/batches/resolve/
+fipi_raw/batches/final/
+
+# Local runs
+logs/
+audio/
+transcripts_whisper/
+
+# Editor
+.vscode/
+.idea/
+*.swp

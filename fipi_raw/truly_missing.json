@@ -1,0 +1,173 @@
+[
+  {
+    "short_id": "550BBA",
+    "guid": "4892843F3B0EB36049479544ABB07931",
+    "why_needed": "missing_image",
+    "category": "image_not_in_fipi_html",
+    "explanation": "Задача упоминает \"(см. рисунок)\" в тексте, но НИ В КАКОМ варианте HTML-ответа FIPI нет ссылки на изображение (ни в основном банке, ни при фильтрации по qid). Это либо ошибка в данных FIPI, либо изображение было удалено. Возможно картинка отображается только через рендеринг встроенного JS-приложения в браузере.",
+    "fipi_url_open": "https://oge.fipi.ru/bank/index.php?proj=B24AFED7DE6AB5BC461219556CCA4F9B&qid=4892843F3B0EB36049479544ABB07931",
+    "fipi_url_open_by_sid": "https://oge.fipi.ru/bank/index.php?proj=B24AFED7DE6AB5BC461219556CCA4F9B&qid=550BBA"
+  },
+  {
+    "short_id": "7367BF",
+    "guid": "431DE34EDE4895454F7AEC2F49AFA18E",
+    "why_needed": "missing_image",
+    "category": "image_not_in_fipi_html",
+    "explanation": "Задача упоминает \"(см. рисунок)\" в тексте, но НИ В КАКОМ варианте HTML-ответа FIPI нет ссылки на изображение (ни в основном банке, ни при фильтрации по qid). Это либо ошибка в данных FIPI, либо изображение было удалено. Возможно картинка отображается только через рендеринг встроенного JS-приложения в браузере.",
+    "fipi_url_open": "https://oge.fipi.ru/bank/index.php?proj=B24AFED7DE6AB5BC461219556CCA4F9B&qid=431DE34EDE4895454F7AEC2F49AFA18E",
+    "fipi_url_open_by_sid": "https://oge.fipi.ru/bank/index.php?proj=B24AFED7DE6AB5BC461219556CCA4F9B&qid=7367BF"
+  },
+  {
+    "short_id": "02ED46",
+    "guid": "02DC6775140695E54A28EECE898A4A26",
+    "why_needed": "broken_formula",
+    "category": "mathml_only",
+    "explanation": "Это задача с MathML-формулами (ядерные реакции, изотопы). Картинка не нужна - нужен корректный рендеринг MathML (например, через MathJax). Сама задача читается через text_plain поле, но формула вида ^A_Z X отображается как \"X Z A\" без правильного индекс/верхнего индекса. Решение: использовать text_html и подключить MathJax при отображении.",
+    "fipi_url_open": "https://oge.fipi.ru/bank/index.php?proj=B24AFED7DE6AB5BC461219556CCA4F9B&qid=02DC6775140695E54A28EECE898A4A26",
+    "fipi_url_open_by_sid": "https://oge.fipi.ru/bank/index.php?proj=B24AFED7DE6AB5BC461219556CCA4F9B&qid=02ED46"
+  },
+  {
+    "short_id": "0A2956",
+    "guid": "82D69B37E76B91534646A78028852B92",
+    "why_needed": "broken_formula",
+    "category": "mathml_only",
+    "explanation": "Это задача с MathML-формулами (ядерные реакции, изотопы). Картинка не нужна - нужен корректный рендеринг MathML (например, через MathJax). Сама задача читается через text_plain поле, но формула вида ^A_Z X отображается как \"X Z A\" без правильного индекс/верхнего индекса. Решение: использовать text_html и подключить MathJax при отображении.",
+    "fipi_url_open": "https://oge.fipi.ru/bank/index.php?proj=B24AFED7DE6AB5BC461219556CCA4F9B&qid=82D69B37E76B91534646A78028852B92",
+    "fipi_url_open_by_sid": "https://oge.fipi.ru/bank/index.php?proj=B24AFED7DE6AB5BC461219556CCA4F9B&qid=0A2956"
+  },
+  {
+    "short_id": "1AAFD9",
+    "guid": "75B9910209AE902242C3C069579CB15C",
+    "why_needed": "broken_formula",
+    "category": "mathml_only",
+    "explanation": "Это задача с MathML-формулами (ядерные реакции, изотопы). Картинка не нужна - нужен корректный рендеринг MathML (например, через MathJax). Сама задача читается через text_plain поле, но формула вида ^A_Z X отображается как \"X Z A\" без правильного индекс/верхнего индекса. Решение: использовать text_html и подключить MathJax при отображении.",
+    "fipi_url_open": "https://oge.fipi.ru/bank/index.php?proj=B24AFED7DE6AB5BC461219556CCA4F9B&qid=75B9910209AE902242C3C069579CB15C",
+    "fipi_url_open_by_sid": "https://oge.fipi.ru/bank/index.php?proj=B24AFED7DE6AB5BC461219556CCA4F9B&qid=1AAFD9"
+  },
+  {
+    "short_id": "21CE59",
+    "guid": "86BA5C4DA40D8BFA494BB2EB3141DD74",
+    "why_needed": "broken_formula",
+    "category": "mathml_only",
+    "explanation": "Это задача с MathML-формулами (ядерные реакции, изотопы). Картинка не нужна - нужен корректный рендеринг MathML (например, через MathJax). Сама задача читается через text_plain поле, но формула вида ^A_Z X отображается как \"X Z A\" без правильного индекс/верхнего индекса. Решение: использовать text_html и подключить MathJax при отображении.",
+    "fipi_url_open": "https://oge.fipi.ru/bank/index.php?proj=B24AFED7DE6AB5BC461219556CCA4F9B&qid=86BA5C4DA40D8BFA494BB2EB3141DD74",
+    "fipi_url_open_by_sid": "https://oge.fipi.ru/bank/index.php?proj=B24AFED7DE6AB5BC461219556CCA4F9B&qid=21CE59"
+  },
+  {
+    "short_id": "36C69F",
+    "guid": "BE1ADDBF38F3A76C49A38DB6C954DFB1",
+    "why_needed": "broken_formula",
+    "category": "mathml_only",
+    "explanation": "Это задача с MathML-формулами (ядерные реакции, изотопы). Картинка не нужна - нужен корректный рендеринг MathML (например, через MathJax). Сама задача читается через text_plain поле, но формула вида ^A_Z X отображается как \"X Z A\" без правильного индекс/верхнего индекса. Решение: использовать text_html и подключить MathJax при отображении.",
+    "fipi_url_open": "https://oge.fipi.ru/bank/index.php?proj=B24AFED7DE6AB5BC461219556CCA4F9B&qid=BE1ADDBF38F3A76C49A38DB6C954DFB1",
+    "fipi_url_open_by_sid": "https://oge.fipi.ru/bank/index.php?proj=B24AFED7DE6AB5BC461219556CCA4F9B&qid=36C69F"
+  },
+  {
+    "short_id": "43845E",
+    "guid": "80CFE0726510A8C4494800B75C275CF1",
+    "why_needed": "broken_formula",
+    "category": "mathml_only",
+    "explanation": "Это задача с MathML-формулами (ядерные реакции, изотопы). Картинка не нужна - нужен корректный рендеринг MathML (например, через MathJax). Сама задача читается через text_plain поле, но формула вида ^A_Z X отображается как \"X Z A\" без правильного индекс/верхнего индекса. Решение: использовать text_html и подключить MathJax при отображении.",
+    "fipi_url_open": "https://oge.fipi.ru/bank/index.php?proj=B24AFED7DE6AB5BC461219556CCA4F9B&qid=80CFE0726510A8C4494800B75C275CF1",
+    "fipi_url_open_by_sid": "https://oge.fipi.ru/bank/index.php?proj=B24AFED7DE6AB5BC461219556CCA4F9B&qid=43845E"
+  },
+  {
+    "short_id": "4B1867",
+    "guid": "D0354F589D1AA2B2485B6B72B458D957",
+    "why_needed": "broken_formula",
+    "category": "mathml_only",
+    "explanation": "Это задача с MathML-формулами (ядерные реакции, изотопы). Картинка не нужна - нужен корректный рендеринг MathML (например, через MathJax). Сама задача читается через text_plain поле, но формула вида ^A_Z X отображается как \"X Z A\" без правильного индекс/верхнего индекса. Решение: использовать text_html и подключить MathJax при отображении.",
+    "fipi_url_open": "https://oge.fipi.ru/bank/index.php?proj=B24AFED7DE6AB5BC461219556CCA4F9B&qid=D0354F589D1AA2B2485B6B72B458D957",
+    "fipi_url_open_by_sid": "https://oge.fipi.ru/bank/index.php?proj=B24AFED7DE6AB5BC461219556CCA4F9B&qid=4B1867"
+  },
+  {
+    "short_id": "659E38",
+    "guid": "EDFB8C76C2BCB97049B2557908F083C1",
+    "why_needed": "broken_formula",
+    "category": "mathml_only",
+    "explanation": "Это задача с MathML-формулами (ядерные реакции, изотопы). Картинка не нужна - нужен корректный рендеринг MathML (например, через MathJax). Сама задача читается через text_plain поле, но формула вида ^A_Z X отображается как \"X Z A\" без правильного индекс/верхнего индекса. Решение: использовать text_html и подключить MathJax при отображении.",
+    "fipi_url_open": "https://oge.fipi.ru/bank/index.php?proj=B24AFED7DE6AB5BC461219556CCA4F9B&qid=EDFB8C76C2BCB97049B2557908F083C1",
+    "fipi_url_open_by_sid": "https://oge.fipi.ru/bank/index.php?proj=B24AFED7DE6AB5BC461219556CCA4F9B&qid=659E38"
+  },
+  {
+    "short_id": "690DBD",
+    "guid": "4D72B7E2435EBA1C43DCD5700F30E10C",
+    "why_needed": "broken_formula",
+    "category": "mathml_only",
+    "explanation": "Это задача с MathML-формулами (ядерные реакции, изотопы). Картинка не нужна - нужен корректный рендеринг MathML (например, через MathJax). Сама задача читается через text_plain поле, но формула вида ^A_Z X отображается как \"X Z A\" без правильного индекс/верхнего индекса. Решение: использовать text_html и подключить MathJax при отображении.",
+    "fipi_url_open": "https://oge.fipi.ru/bank/index.php?proj=B24AFED7DE6AB5BC461219556CCA4F9B&qid=4D72B7E2435EBA1C43DCD5700F30E10C",
+    "fipi_url_open_by_sid": "https://oge.fipi.ru/bank/index.php?proj=B24AFED7DE6AB5BC461219556CCA4F9B&qid=690DBD"
+  },
+  {
+    "short_id": "70FBAD",
+    "guid": "937124963CEC8AB54F040BC1344181F5",
+    "why_needed": "broken_formula",
+    "category": "mathml_only",
+    "explanation": "Это задача с MathML-формулами (ядерные реакции, изотопы). Картинка не нужна - нужен корректный рендеринг MathML (например, через MathJax). Сама задача читается через text_plain поле, но формула вида ^A_Z X отображается как \"X Z A\" без правильного индекс/верхнего индекса. Решение: использовать text_html и подключить MathJax при отображении.",
+    "fipi_url_open": "https://oge.fipi.ru/bank/index.php?proj=B24AFED7DE6AB5BC461219556CCA4F9B&qid=937124963CEC8AB54F040BC1344181F5",
+    "fipi_url_open_by_sid": "https://oge.fipi.ru/bank/index.php?proj=B24AFED7DE6AB5BC461219556CCA4F9B&qid=70FBAD"
+  },
+  {
+    "short_id": "7C983B",
+    "guid": "E34BAF808179A3D4483A0028793FAECC",
+    "why_needed": "broken_formula",
+    "category": "mathml_only",
+    "explanation": "Это задача с MathML-формулами (ядерные реакции, изотопы). Картинка не нужна - нужен корректный рендеринг MathML (например, через MathJax). Сама задача читается через text_plain поле, но формула вида ^A_Z X отображается как \"X Z A\" без правильного индекс/верхнего индекса. Решение: использовать text_html и подключить MathJax при отображении.",
+    "fipi_url_open": "https://oge.fipi.ru/bank/index.php?proj=B24AFED7DE6AB5BC461219556CCA4F9B&qid=E34BAF808179A3D4483A0028793FAECC",
+    "fipi_url_open_by_sid": "https://oge.fipi.ru/bank/index.php?proj=B24AFED7DE6AB5BC461219556CCA4F9B&qid=7C983B"
+  },
+  {
+    "short_id": "C5E667",
+    "guid": "DA3C8DEE5ABCB8C449004D47E2E5988C",
+    "why_needed": "broken_formula",
+    "category": "mathml_only",
+    "explanation": "Это задача с MathML-формулами (ядерные реакции, изотопы). Картинка не нужна - нужен корректный рендеринг MathML (например, через MathJax). Сама задача читается через text_plain поле, но формула вида ^A_Z X отображается как \"X Z A\" без правильного индекс/верхнего индекса. Решение: использовать text_html и подключить MathJax при отображении.",
+    "fipi_url_open": "https://oge.fipi.ru/bank/index.php?proj=B24AFED7DE6AB5BC461219556CCA4F9B&qid=DA3C8DEE5ABCB8C449004D47E2E5988C",
+    "fipi_url_open_by_sid": "https://oge.fipi.ru/bank/index.php?proj=B24AFED7DE6AB5BC461219556CCA4F9B&qid=C5E667"
+  },
+  {
+    "short_id": "D1746D",
+    "guid": "D7735060630F931A49980A1EE2E89EE9",
+    "why_needed": "broken_formula",
+    "category": "mathml_only",
+    "explanation": "Это задача с MathML-формулами (ядерные реакции, изотопы). Картинка не нужна - нужен корректный рендеринг MathML (например, через MathJax). Сама задача читается через text_plain поле, но формула вида ^A_Z X отображается как \"X Z A\" без правильного индекс/верхнего индекса. Решение: использовать text_html и подключить MathJax при отображении.",
+    "fipi_url_open": "https://oge.fipi.ru/bank/index.php?proj=B24AFED7DE6AB5BC461219556CCA4F9B&qid=D7735060630F931A49980A1EE2E89EE9",
+    "fipi_url_open_by_sid": "https://oge.fipi.ru/bank/index.php?proj=B24AFED7DE6AB5BC461219556CCA4F9B&qid=D1746D"
+  },
+  {
+    "short_id": "D83B8D",
+    "guid": "F77EF4185D51B35941E8CD328E73ED3C",
+    "why_needed": "broken_formula",
+    "category": "mathml_only",
+    "explanation": "Это задача с MathML-формулами (ядерные реакции, изотопы). Картинка не нужна - нужен корректный рендеринг MathML (например, через MathJax). Сама задача читается через text_plain поле, но формула вида ^A_Z X отображается как \"X Z A\" без правильного индекс/верхнего индекса. Решение: использовать text_html и подключить MathJax при отображении.",
+    "fipi_url_open": "https://oge.fipi.ru/bank/index.php?proj=B24AFED7DE6AB5BC461219556CCA4F9B&qid=F77EF4185D51B35941E8CD328E73ED3C",
+    "fipi_url_open_by_sid": "https://oge.fipi.ru/bank/index.php?proj=B24AFED7DE6AB5BC461219556CCA4F9B&qid=D83B8D"
+  },
+  {
+    "short_id": "E15DC4",
+    "guid": "AC08573F70408247473E546BB0D89A43",
+    "why_needed": "broken_formula",
+    "category": "mathml_only",
+    "explanation": "Это задача с MathML-формулами (ядерные реакции, изотопы). Картинка не нужна - нужен корректный рендеринг MathML (например, через MathJax). Сама задача читается через text_plain поле, но формула вида ^A_Z X отображается как \"X Z A\" без правильного индекс/верхнего индекса. Решение: использовать text_html и подключить MathJax при отображении.",
+    "fipi_url_open": "https://oge.fipi.ru/bank/index.php?proj=B24AFED7DE6AB5BC461219556CCA4F9B&qid=AC08573F70408247473E546BB0D89A43",
+    "fipi_url_open_by_sid": "https://oge.fipi.ru/bank/index.php?proj=B24AFED7DE6AB5BC461219556CCA4F9B&qid=E15DC4"
+  },
+  {
+    "short_id": "E3563E",
+    "guid": "ECC8EDFED194BFC04F6FC0C816F03AE8",
+    "why_needed": "broken_formula",
+    "category": "mathml_only",
+    "explanation": "Это задача с MathML-формулами (ядерные реакции, изотопы). Картинка не нужна - нужен корректный рендеринг MathML (например, через MathJax). Сама задача читается через text_plain поле, но формула вида ^A_Z X отображается как \"X Z A\" без правильного индекс/верхнего индекса. Решение: использовать text_html и подключить MathJax при отображении.",
+    "fipi_url_open": "https://oge.fipi.ru/bank/index.php?proj=B24AFED7DE6AB5BC461219556CCA4F9B&qid=ECC8EDFED194BFC04F6FC0C816F03AE8",
+    "fipi_url_open_by_sid": "https://oge.fipi.ru/bank/index.php?proj=B24AFED7DE6AB5BC461219556CCA4F9B&qid=E3563E"
+  },
+  {
+    "short_id": "F7A41C",
+    "guid": "51A930D11B49BD2F46834A6F050B0956",
+    "why_needed": "broken_formula",
+    "category": "mathml_only",
+    "explanation": "Это задача с MathML-формулами (ядерные реакции, изотопы). Картинка не нужна - нужен корректный рендеринг MathML (например, через MathJax). Сама задача читается через text_plain поле, но формула вида ^A_Z X отображается как \"X Z A\" без правильного индекс/верхнего индекса. Решение: использовать text_html и подключить MathJax при отображении.",
+    "fipi_url_open": "https://oge.fipi.ru/bank/index.php?proj=B24AFED7DE6AB5BC461219556CCA4F9B&qid=51A930D11B49BD2F46834A6F050B0956",
+    "fipi_url_open_by_sid": "https://oge.fipi.ru/bank/index.php?proj=B24AFED7DE6AB5BC461219556CCA4F9B&qid=F7A41C"
+  }
+]

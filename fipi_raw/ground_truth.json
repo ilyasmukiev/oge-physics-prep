@@ -1,0 +1,1242 @@
+[
+  {
+    "short_id": "44D638",
+    "guid": "E0F70D4594A9ABC044D1E6B397799DEA",
+    "answer_type": "Выбор ответа из предложенных вариантов",
+    "correct": "2",
+    "tries": 2,
+    "reason": "ok"
+  },
+  {
+    "short_id": "cD6F35",
+    "guid": "ea8d712cd160e311a6ed001fc68344c9",
+    "answer_type": "Выбор ответа из предложенных вариантов",
+    "correct": "2",
+    "tries": 2,
+    "reason": "ok"
+  },
+  {
+    "short_id": "5701D2",
+    "guid": "7862357FA9F89B8744B7AB02F2D5CA3D",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "10010",
+    "tries": 3,
+    "reason": "ok"
+  },
+  {
+    "short_id": "DCE3B6",
+    "guid": "47DCAE0E909BB5504A67F5BB2F13456E",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "10010",
+    "tries": 3,
+    "reason": "ok"
+  },
+  {
+    "short_id": "5D6702",
+    "guid": "286D733E954E87BB4C6BC0878AD73FB7",
+    "answer_type": "Выбор ответа из предложенных вариантов",
+    "correct": "4",
+    "tries": 4,
+    "reason": "ok"
+  },
+  {
+    "short_id": "8F911C",
+    "guid": "5FAB15F1FCF9A33545468007396CA28D",
+    "answer_type": "Выбор ответа из предложенных вариантов",
+    "correct": "4",
+    "tries": 4,
+    "reason": "ok"
+  },
+  {
+    "short_id": "C62CDA",
+    "guid": "7A96DA2389F4A07C4416C0C6971CF8FE",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "10100",
+    "tries": 2,
+    "reason": "ok"
+  },
+  {
+    "short_id": "7A9910",
+    "guid": "532B9B80B656AC4A4C09541538B59DC4",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "01100",
+    "tries": 5,
+    "reason": "ok"
+  },
+  {
+    "short_id": "6E3260",
+    "guid": "DD2EC602F3BC9CA541D4766E26A95467",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "10001",
+    "tries": 4,
+    "reason": "ok"
+  },
+  {
+    "short_id": "C7FB7C",
+    "guid": "3AA134F4901398EE4FFA668F86BBAC10",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "01100",
+    "tries": 5,
+    "reason": "ok"
+  },
+  {
+    "short_id": "7CCDFF",
+    "guid": "131AA71F64A4AC1D42471933A0620CA7",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "00110",
+    "tries": 8,
+    "reason": "ok"
+  },
+  {
+    "short_id": "7593FD",
+    "guid": "137B8E143F8D8A0845818DE8ADB00A1E",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "00110",
+    "tries": 8,
+    "reason": "ok"
+  },
+  {
+    "short_id": "85ABF2",
+    "guid": "1F6984A6D46D9B7C40A92896CA29CAC2",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "01010",
+    "tries": 6,
+    "reason": "ok"
+  },
+  {
+    "short_id": "489436",
+    "guid": "E0DBF0EA3E8898D6461FBB1937CBF562",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "10001",
+    "tries": 4,
+    "reason": "ok"
+  },
+  {
+    "short_id": "25DF7D",
+    "guid": "367781503BCEA1C64007EAE327E631C3",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "00011",
+    "tries": 10,
+    "reason": "ok"
+  },
+  {
+    "short_id": "0D9068",
+    "guid": "D2FB728D3E3C9BC24CD736C72376C4F0",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "01010",
+    "tries": 6,
+    "reason": "ok"
+  },
+  {
+    "short_id": "CA045A",
+    "guid": "8A92908ADFDF93774367D3A767A37262",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "00011",
+    "tries": 10,
+    "reason": "ok"
+  },
+  {
+    "short_id": "6ADC16",
+    "guid": "5DD79AF85AC88BF245E477C44C822D46",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "01100",
+    "tries": 5,
+    "reason": "ok"
+  },
+  {
+    "short_id": "383c5e",
+    "guid": "8ecefa5fd060e31199f7001fc68344c9",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "00110",
+    "tries": 8,
+    "reason": "ok"
+  },
+  {
+    "short_id": "C3E144",
+    "guid": "0A0CE518A79DA3DE4BC08035E29518BE",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "00110",
+    "tries": 8,
+    "reason": "ok"
+  },
+  {
+    "short_id": "5B5554",
+    "guid": "8808484BAEA4B70049E01CA9E12CEC7E",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "00101",
+    "tries": 9,
+    "reason": "ok"
+  },
+  {
+    "short_id": "FCBF0E",
+    "guid": "21C4A18D0B9087A743235E2C7DFAF1FF",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "01010",
+    "tries": 6,
+    "reason": "ok"
+  },
+  {
+    "short_id": "27B284",
+    "guid": "F604360D59209AEF40ED9752FFC29B50",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "10100",
+    "tries": 2,
+    "reason": "ok"
+  },
+  {
+    "short_id": "FBF52B",
+    "guid": "61414817D9AC8D654FC60549F7E0C25F",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "10100",
+    "tries": 2,
+    "reason": "ok"
+  },
+  {
+    "short_id": "B2FAA9",
+    "guid": "94b169fcd160e3118366001fc68344c9",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "10010",
+    "tries": 3,
+    "reason": "ok"
+  },
+  {
+    "short_id": "45EB94",
+    "guid": "B00C843A2045B9FF414BB77CF822A234",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "10010",
+    "tries": 3,
+    "reason": "ok"
+  },
+  {
+    "short_id": "1F14E3",
+    "guid": "C5E51004176F8F0645C12F088B13D35D",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "11000",
+    "tries": 1,
+    "reason": "ok"
+  },
+  {
+    "short_id": "DEFCD3",
+    "guid": "77E1CA3CD2BFBEF44FAC57D6B8E9962B",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "00011",
+    "tries": 10,
+    "reason": "ok"
+  },
+  {
+    "short_id": "c7AA9A",
+    "guid": "ba99395cd060e31199f7001fc68344c9",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "10010",
+    "tries": 3,
+    "reason": "ok"
+  },
+  {
+    "short_id": "775176",
+    "guid": "33D835F7D6BEB7C9475ADF44C14D3057",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "01010",
+    "tries": 6,
+    "reason": "ok"
+  },
+  {
+    "short_id": "4D00FB",
+    "guid": "10427278D81CB5F34C8F85E608783687",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "10001",
+    "tries": 4,
+    "reason": "ok"
+  },
+  {
+    "short_id": "BD9C63",
+    "guid": "D4EB7A435D5AB59E4009E7FAB9CA1E6B",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "10010",
+    "tries": 3,
+    "reason": "ok"
+  },
+  {
+    "short_id": "225938",
+    "guid": "E6F86B6F328686BE4552F8BF8F8147FA",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "01001",
+    "tries": 7,
+    "reason": "ok"
+  },
+  {
+    "short_id": "4CC94F",
+    "guid": "001AABD9DE1599F14D6B6987444C2DFF",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "11000",
+    "tries": 1,
+    "reason": "ok"
+  },
+  {
+    "short_id": "8E1C1D",
+    "guid": "5F75CA5100B8A8554175349068DA86FF",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "00011",
+    "tries": 10,
+    "reason": "ok"
+  },
+  {
+    "short_id": "52DFED",
+    "guid": "C877613C741C806F4E30944354C1423B",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "10100",
+    "tries": 2,
+    "reason": "ok"
+  },
+  {
+    "short_id": "0A784C",
+    "guid": "02A39FACB9AB8BE04B5A11585D0EEC47",
+    "answer_type": "Установление соответствия",
+    "correct": "412",
+    "tries": 37,
+    "reason": "ok"
+  },
+  {
+    "short_id": "A015F7",
+    "guid": "193528FF6B9ABD7C47213BCC48F7597D",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "10010",
+    "tries": 3,
+    "reason": "ok"
+  },
+  {
+    "short_id": "9A05AE",
+    "guid": "9BC298018DA48D024B41A36DBC6082AD",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "01001",
+    "tries": 7,
+    "reason": "ok"
+  },
+  {
+    "short_id": "B85D8D",
+    "guid": "F478F73FB36B9EDC4C5278F128872175",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "11000",
+    "tries": 1,
+    "reason": "ok"
+  },
+  {
+    "short_id": "DCC11B",
+    "guid": "574AA5C2132085D4492F1F3D9EB564DF",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "10001",
+    "tries": 4,
+    "reason": "ok"
+  },
+  {
+    "short_id": "26EC70",
+    "guid": "362CDA2CAD9A8129430BADCB62990B31",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "10010",
+    "tries": 3,
+    "reason": "ok"
+  },
+  {
+    "short_id": "5E1DB8",
+    "guid": "48F5C7D94F7FA8324FD2E7F6AB78797F",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "10100",
+    "tries": 2,
+    "reason": "ok"
+  },
+  {
+    "short_id": "549150",
+    "guid": "882B05A6963584C3400FBFE5BA7FA0E3",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "11000",
+    "tries": 1,
+    "reason": "ok"
+  },
+  {
+    "short_id": "6DA91C",
+    "guid": "5DA97B0A0CADA84F4B38299510979BE8",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "00110",
+    "tries": 8,
+    "reason": "ok"
+  },
+  {
+    "short_id": "3A168E",
+    "guid": "FEC59DE9830A95F945291CFF019D2788",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "00110",
+    "tries": 8,
+    "reason": "ok"
+  },
+  {
+    "short_id": "B01D17",
+    "guid": "543527FD0E618B9F4704B7F9A65ED350",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "01100",
+    "tries": 5,
+    "reason": "ok"
+  },
+  {
+    "short_id": "59F45A",
+    "guid": "8891B0FEBC9E9F634BBB0248F319E157",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "01010",
+    "tries": 6,
+    "reason": "ok"
+  },
+  {
+    "short_id": "E54CB8",
+    "guid": "4CF08AC19A4EAD604206D66CC1BB79A4",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "00011",
+    "tries": 10,
+    "reason": "ok"
+  },
+  {
+    "short_id": "CDBE2A",
+    "guid": "6A947C594EC6B84349B2AE76CF82AB8F",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "00011",
+    "tries": 10,
+    "reason": "ok"
+  },
+  {
+    "short_id": "007804",
+    "guid": "22032FC30968B96B42F73FF082FD0DF8",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "11000",
+    "tries": 1,
+    "reason": "ok"
+  },
+  {
+    "short_id": "6B455A",
+    "guid": "8D90482995B3A9BA4FDB0789685BBFD6",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "10001",
+    "tries": 4,
+    "reason": "ok"
+  },
+  {
+    "short_id": "052807",
+    "guid": "22368F2A51A6984E46781CE314C4F15E",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "10010",
+    "tries": 3,
+    "reason": "ok"
+  },
+  {
+    "short_id": "EA3BF7",
+    "guid": "1C3E9457270182594021EBAA02875785",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "11000",
+    "tries": 1,
+    "reason": "ok"
+  },
+  {
+    "short_id": "0B8A6A",
+    "guid": "D29F49E132C7BDA542C5E64A6EC8C97E",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "10001",
+    "tries": 4,
+    "reason": "ok"
+  },
+  {
+    "short_id": "301A7A",
+    "guid": "3E9529E4598990D04714915A49AE8C9D",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "00110",
+    "tries": 8,
+    "reason": "ok"
+  },
+  {
+    "short_id": "3634CD",
+    "guid": "AE7ED0D8D82CB45640460F8F53356155",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "01010",
+    "tries": 6,
+    "reason": "ok"
+  },
+  {
+    "short_id": "4CFA11",
+    "guid": "5051A99D23EBBC5D4D8B4374E309B036",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "10001",
+    "tries": 4,
+    "reason": "ok"
+  },
+  {
+    "short_id": "1DB164",
+    "guid": "D504753DD030BA404B561EB5C5A3D0FE",
+    "answer_type": "Выбор ответа из предложенных вариантов",
+    "correct": "4",
+    "tries": 4,
+    "reason": "ok"
+  },
+  {
+    "short_id": "46E9F5",
+    "guid": "108CDB45FC7BA65C40E8D46D8DE807BB",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "01001",
+    "tries": 7,
+    "reason": "ok"
+  },
+  {
+    "short_id": "1921BB",
+    "guid": "4546B51A0932A6E6418C48786897C7BA",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "10100",
+    "tries": 2,
+    "reason": "ok"
+  },
+  {
+    "short_id": "A77918",
+    "guid": "59F33B24807F914B4198282A0BCFF833",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "01001",
+    "tries": 7,
+    "reason": "ok"
+  },
+  {
+    "short_id": "A5732D",
+    "guid": "69738E25C3D1AC394B5E7DC0F589FF09",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "00101",
+    "tries": 9,
+    "reason": "ok"
+  },
+  {
+    "short_id": "B9F400",
+    "guid": "2421B08CFFA4853C45459BCBB133CF3F",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "10010",
+    "tries": 3,
+    "reason": "ok"
+  },
+  {
+    "short_id": "BF2B8D",
+    "guid": "F47614D2BB3EA4AA4CC83BE070A1EF80",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "10001",
+    "tries": 4,
+    "reason": "ok"
+  },
+  {
+    "short_id": "09639D",
+    "guid": "B27DBE6829B5A6584E5BB36538744C93",
+    "answer_type": "Выбор ответа из предложенных вариантов",
+    "correct": "1",
+    "tries": 1,
+    "reason": "ok"
+  },
+  {
+    "short_id": "F91211",
+    "guid": "5155B6F612A7AE4649156FFC4F388FD2",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "01100",
+    "tries": 5,
+    "reason": "ok"
+  },
+  {
+    "short_id": "247712",
+    "guid": "5663037DDF3C8C3B4B071C5CA1D0F2C1",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "10001",
+    "tries": 4,
+    "reason": "ok"
+  },
+  {
+    "short_id": "2C146F",
+    "guid": "D615A086B17CB9784C24372E870861A8",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "00110",
+    "tries": 8,
+    "reason": "ok"
+  },
+  {
+    "short_id": "3BC98D",
+    "guid": "FE7A4BA01AA3A2E14B5E6524F2B9D229",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "10001",
+    "tries": 4,
+    "reason": "ok"
+  },
+  {
+    "short_id": "BF4C0A",
+    "guid": "24901ADD52E4BE5B4A048F86C9647EFA",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "01100",
+    "tries": 5,
+    "reason": "ok"
+  },
+  {
+    "short_id": "F78C8C",
+    "guid": "F1AF3A7B514DBDE948D79C4A798FAE2B",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "00101",
+    "tries": 9,
+    "reason": "ok"
+  },
+  {
+    "short_id": "0CAB57",
+    "guid": "8239A40F27D388E24619C79B85163E93",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "01001",
+    "tries": 7,
+    "reason": "ok"
+  },
+  {
+    "short_id": "F30746",
+    "guid": "01D2E30E59ED93954838134D6B2E4AAB",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "01010",
+    "tries": 6,
+    "reason": "ok"
+  },
+  {
+    "short_id": "6839B5",
+    "guid": "4D8EFB6DFAC29B0C4FDAF7C1341C46E0",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "10001",
+    "tries": 4,
+    "reason": "ok"
+  },
+  {
+    "short_id": "B04F64",
+    "guid": "D400214D97728BEF4DDA8DDC590190C1",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "00101",
+    "tries": 9,
+    "reason": "ok"
+  },
+  {
+    "short_id": "DD988A",
+    "guid": "F79B7F6DA753BC6B4DD9CE31E0C2A6C4",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "01010",
+    "tries": 6,
+    "reason": "ok"
+  },
+  {
+    "short_id": "B56AE1",
+    "guid": "C45D892F2873871A4F77E45758ABFBAA",
+    "answer_type": "Выбор ответа из предложенных вариантов",
+    "correct": "4",
+    "tries": 4,
+    "reason": "ok"
+  },
+  {
+    "short_id": "D06F28",
+    "guid": "67FD211A2789AC764C4D991C9EA695FA",
+    "answer_type": "Выбор ответа из предложенных вариантов",
+    "correct": "1",
+    "tries": 1,
+    "reason": "ok"
+  },
+  {
+    "short_id": "DC9046",
+    "guid": "07DBA24B63C6892149EB29000DD8994C",
+    "answer_type": "Установление соответствия",
+    "correct": "125",
+    "tries": 3,
+    "reason": "ok"
+  },
+  {
+    "short_id": "CE93A9",
+    "guid": "9ABBCE563583A7CB492EA4C6645C5811",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "10010",
+    "tries": 3,
+    "reason": "ok"
+  },
+  {
+    "short_id": "DA30ED",
+    "guid": "C77E9299ED2DA29B46CA7C7993B54D4B",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "00110",
+    "tries": 8,
+    "reason": "ok"
+  },
+  {
+    "short_id": "F21B1E",
+    "guid": "51C56461514389F044AE4C34C4D8D9FC",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "10100",
+    "tries": 2,
+    "reason": "ok"
+  },
+  {
+    "short_id": "FCD322",
+    "guid": "6167AEC10613AD7D44696CA23245779E",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "01100",
+    "tries": 5,
+    "reason": "ok"
+  },
+  {
+    "short_id": "8EB29E",
+    "guid": "BFC4C6C18C3B84584650506CFACBDCE1",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "01100",
+    "tries": 5,
+    "reason": "ok"
+  },
+  {
+    "short_id": "1559E5",
+    "guid": "C5888BAC34AEA0D946EA2FEB8B683492",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "01100",
+    "tries": 5,
+    "reason": "ok"
+  },
+  {
+    "short_id": "658302",
+    "guid": "2D6F8E8D28AD977A49A5B18451771646",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "00011",
+    "tries": 10,
+    "reason": "ok"
+  },
+  {
+    "short_id": "BAC646",
+    "guid": "04DA9DDFBAB18351495126B7B43127E7",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "11000",
+    "tries": 1,
+    "reason": "ok"
+  },
+  {
+    "short_id": "65EA2B",
+    "guid": "6D4C89C1ED0FBB8F4A5D65283ED6A0B8",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "10010",
+    "tries": 3,
+    "reason": "ok"
+  },
+  {
+    "short_id": "54DCF4",
+    "guid": "18070AA5DBD1A04C46BD5B793CBEE5DC",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "01100",
+    "tries": 5,
+    "reason": "ok"
+  },
+  {
+    "short_id": "E7317D",
+    "guid": "3C7E35D16A9B8A8E4023621F622BD294",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "11000",
+    "tries": 1,
+    "reason": "ok"
+  },
+  {
+    "short_id": "32FD9C",
+    "guid": "BEA16750A51F947E497ECD4A7368A71E",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "00110",
+    "tries": 8,
+    "reason": "ok"
+  },
+  {
+    "short_id": "B60B15",
+    "guid": "5482D40D0A2186004A08443097A0D43A",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "00110",
+    "tries": 8,
+    "reason": "ok"
+  },
+  {
+    "short_id": "5C7855",
+    "guid": "8883AF6138C59A48475E7E350E325EDF",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "10001",
+    "tries": 4,
+    "reason": "ok"
+  },
+  {
+    "short_id": "05D595",
+    "guid": "B28788D08AAE81BD47D3C9368EBB8076",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "00011",
+    "tries": 10,
+    "reason": "ok"
+  },
+  {
+    "short_id": "6CA903",
+    "guid": "2DE9ABF1D381B3F0467440936D5B2F6E",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "00110",
+    "tries": 8,
+    "reason": "ok"
+  },
+  {
+    "short_id": "e0c149",
+    "guid": "0cba25e7c379e311b474001fc68344c9",
+    "answer_type": "Выбор ответа из предложенных вариантов",
+    "correct": "1",
+    "tries": 1,
+    "reason": "ok"
+  },
+  {
+    "short_id": "B0995e",
+    "guid": "84cb2be9c379e311b474001fc68344c9",
+    "answer_type": "Выбор ответа из предложенных вариантов",
+    "correct": "4",
+    "tries": 4,
+    "reason": "ok"
+  },
+  {
+    "short_id": "5193e6",
+    "guid": "c8db5ee9c379e311b474001fc68344c9",
+    "answer_type": "Выбор ответа из предложенных вариантов",
+    "correct": "1",
+    "tries": 1,
+    "reason": "ok"
+  },
+  {
+    "short_id": "eB7e14",
+    "guid": "5c034ce6c379e311b474001fc68344c9",
+    "answer_type": "Выбор ответа из предложенных вариантов",
+    "correct": "3",
+    "tries": 3,
+    "reason": "ok"
+  },
+  {
+    "short_id": "6A34B6",
+    "guid": "4DDE907F156BA04C437B8D11C8B821BF",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "01010",
+    "tries": 6,
+    "reason": "ok"
+  },
+  {
+    "short_id": "7A3172",
+    "guid": "336E95E531CEBB754DB94F6702FCC348",
+    "answer_type": "Выбор ответа из предложенных вариантов",
+    "correct": "2",
+    "tries": 2,
+    "reason": "ok"
+  },
+  {
+    "short_id": "59526D",
+    "guid": "d878b6e9c379e311b474001fc68344c9",
+    "answer_type": "Выбор ответа из предложенных вариантов",
+    "correct": "1",
+    "tries": 1,
+    "reason": "ok"
+  },
+  {
+    "short_id": "B6FB83",
+    "guid": "f4e1d4e6c379e311b474001fc68344c9",
+    "answer_type": "Выбор ответа из предложенных вариантов",
+    "correct": "1",
+    "tries": 1,
+    "reason": "ok"
+  },
+  {
+    "short_id": "e0620F",
+    "guid": "2c1d26e6c379e311b474001fc68344c9",
+    "answer_type": "Выбор ответа из предложенных вариантов",
+    "correct": "2",
+    "tries": 2,
+    "reason": "ok"
+  },
+  {
+    "short_id": "C7C549",
+    "guid": "0ABA38ADE8DA994A4CC6E3313E80D958",
+    "answer_type": "Выбор ответа из предложенных вариантов",
+    "correct": "3",
+    "tries": 3,
+    "reason": "ok"
+  },
+  {
+    "short_id": "B5203C",
+    "guid": "E4A682DCC2E19BD4450F4C5E3DE6C370",
+    "answer_type": "Выбор ответа из предложенных вариантов",
+    "correct": "4",
+    "tries": 4,
+    "reason": "ok"
+  },
+  {
+    "short_id": "54A42D",
+    "guid": "687900e7c379e311b474001fc68344c9",
+    "answer_type": "Выбор ответа из предложенных вариантов",
+    "correct": "4",
+    "tries": 4,
+    "reason": "ok"
+  },
+  {
+    "short_id": "57D1AB",
+    "guid": "984735ebc379e311b474001fc68344c9",
+    "answer_type": "Выбор ответа из предложенных вариантов",
+    "correct": "4",
+    "tries": 4,
+    "reason": "ok"
+  },
+  {
+    "short_id": "5A0eF8",
+    "guid": "18f29ceac379e311b474001fc68344c9",
+    "answer_type": "Выбор ответа из предложенных вариантов",
+    "correct": "1",
+    "tries": 1,
+    "reason": "ok"
+  },
+  {
+    "short_id": "e42056",
+    "guid": "8cd602ebc379e311b474001fc68344c9",
+    "answer_type": "Выбор ответа из предложенных вариантов",
+    "correct": "4",
+    "tries": 4,
+    "reason": "ok"
+  },
+  {
+    "short_id": "Be4Fe5",
+    "guid": "c480c1e5c379e311b474001fc68344c9",
+    "answer_type": "Выбор ответа из предложенных вариантов",
+    "correct": "4",
+    "tries": 4,
+    "reason": "ok"
+  },
+  {
+    "short_id": "B98eD1",
+    "guid": "745fbce8c379e311b474001fc68344c9",
+    "answer_type": "Выбор ответа из предложенных вариантов",
+    "correct": "4",
+    "tries": 4,
+    "reason": "ok"
+  },
+  {
+    "short_id": "710910",
+    "guid": "53225B91550DA04D4695DE12C10E32E8",
+    "answer_type": "Выбор ответа из предложенных вариантов",
+    "correct": "4",
+    "tries": 4,
+    "reason": "ok"
+  },
+  {
+    "short_id": "0DB6B1",
+    "guid": "42547de7c379e311b474001fc68344c9",
+    "answer_type": "Выбор ответа из предложенных вариантов",
+    "correct": "4",
+    "tries": 4,
+    "reason": "ok"
+  },
+  {
+    "short_id": "1C7467",
+    "guid": "D533A0AD7FBAA67A477FAF09A3997904",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "10010",
+    "tries": 3,
+    "reason": "ok"
+  },
+  {
+    "short_id": "3030B7",
+    "guid": "4E3E22FDF30686894AA1501965BB493B",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "00011",
+    "tries": 10,
+    "reason": "ok"
+  },
+  {
+    "short_id": "D8BABD",
+    "guid": "4774F9FF8DA99DD047EB43FF1AB1D881",
+    "answer_type": "Выбор ответа из предложенных вариантов",
+    "correct": "1",
+    "tries": 1,
+    "reason": "ok"
+  },
+  {
+    "short_id": "40713A",
+    "guid": "E0932581240C891D43B4D8899112B33D",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "00101",
+    "tries": 9,
+    "reason": "ok"
+  },
+  {
+    "short_id": "4E5E17",
+    "guid": "5038CCD87D818A3A4D4CD5E27D317394",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "00110",
+    "tries": 8,
+    "reason": "ok"
+  },
+  {
+    "short_id": "7F5336",
+    "guid": "E3D81E229B4FAA044ACA023719AB7D91",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "11000",
+    "tries": 1,
+    "reason": "ok"
+  },
+  {
+    "short_id": "574AF4",
+    "guid": "180039930383A21F41E941C957B8791A",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "01010",
+    "tries": 6,
+    "reason": "ok"
+  },
+  {
+    "short_id": "6D6680",
+    "guid": "FD2D7DE3612CAAB943BC3B4DCCB5FE77",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "10010",
+    "tries": 3,
+    "reason": "ok"
+  },
+  {
+    "short_id": "683EE6",
+    "guid": "CDDEFC032BDD9733406E1CFE96974389",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "11000",
+    "tries": 1,
+    "reason": "ok"
+  },
+  {
+    "short_id": "23CEC6",
+    "guid": "A6DAEC5721E29FB04A25115CAB62A8F4",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "00110",
+    "tries": 8,
+    "reason": "ok"
+  },
+  {
+    "short_id": "AD555F",
+    "guid": "891878132C089ACA4BF63BBADFDF6B66",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "01010",
+    "tries": 6,
+    "reason": "ok"
+  },
+  {
+    "short_id": "3E6EF8",
+    "guid": "1EFDCCA19167ACF1461D2BDC048E4788",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "10010",
+    "tries": 3,
+    "reason": "ok"
+  },
+  {
+    "short_id": "4B47F4",
+    "guid": "100043D1C4EA8B994F768FB3354726BA",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "00110",
+    "tries": 8,
+    "reason": "ok"
+  },
+  {
+    "short_id": "07211B",
+    "guid": "524635E922849EDA497745B80AF002C1",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "10100",
+    "tries": 2,
+    "reason": "ok"
+  },
+  {
+    "short_id": "61B41E",
+    "guid": "5DC45099A866AF964D1671AA32C815D6",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "01100",
+    "tries": 5,
+    "reason": "ok"
+  },
+  {
+    "short_id": "D5A1B1",
+    "guid": "4759852F55298536486A4880D154F9CE",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "01010",
+    "tries": 6,
+    "reason": "ok"
+  },
+  {
+    "short_id": "E3F45E",
+    "guid": "8CC1E0C3CB6BAEC44E02A9D50B34C747",
+    "answer_type": "Установление соответствия",
+    "correct": "421",
+    "tries": 40,
+    "reason": "ok"
+  },
+  {
+    "short_id": "F68244",
+    "guid": "010FD698CC8DB04940294B62E1FE7FA9",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "10001",
+    "tries": 4,
+    "reason": "ok"
+  },
+  {
+    "short_id": "A09148",
+    "guid": "09FB2512FCD7A1794F7470D8F80F9217",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "00110",
+    "tries": 8,
+    "reason": "ok"
+  },
+  {
+    "short_id": "682C9D",
+    "guid": "BD76FAFC9201A7554028DB7532E9D5D8",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "00110",
+    "tries": 8,
+    "reason": "ok"
+  },
+  {
+    "short_id": "0EE008",
+    "guid": "22FCC24F1345ADBB415759C71D8C6EEA",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "01010",
+    "tries": 6,
+    "reason": "ok"
+  },
+  {
+    "short_id": "492BEF",
+    "guid": "C016B4B4FA6192D9497C05F56ACE7A91",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "01010",
+    "tries": 6,
+    "reason": "ok"
+  },
+  {
+    "short_id": "679141",
+    "guid": "0D5B3531438F8D194FC0646E8198260D",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "10100",
+    "tries": 2,
+    "reason": "ok"
+  },
+  {
+    "short_id": "A8D134",
+    "guid": "E907F5C4E91993F9400342EF7E7293BB",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "01010",
+    "tries": 6,
+    "reason": "ok"
+  },
+  {
+    "short_id": "93A3B3",
+    "guid": "4BE9EE383504BD2A41109ED0F2AF0D58",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "00011",
+    "tries": 10,
+    "reason": "ok"
+  },
+  {
+    "short_id": "6FD942",
+    "guid": "0D671B8FFEDA9DD04BE59CCE5F2FB3C2",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "00101",
+    "tries": 9,
+    "reason": "ok"
+  },
+  {
+    "short_id": "8DD025",
+    "guid": "6F87720F45758AD84FB4DEED51E73F20",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "00011",
+    "tries": 10,
+    "reason": "ok"
+  },
+  {
+    "short_id": "3E9BF5",
+    "guid": "1E8BC44B4B4CA6A640BF253EE756DBB9",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "01010",
+    "tries": 6,
+    "reason": "ok"
+  },
+  {
+    "short_id": "E1BC72",
+    "guid": "3C645AFBB2AB939745016E85312190F6",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "10100",
+    "tries": 2,
+    "reason": "ok"
+  },
+  {
+    "short_id": "D075AC",
+    "guid": "97A3286342F99EF2429D7698166A3170",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "00101",
+    "tries": 9,
+    "reason": "ok"
+  },
+  {
+    "short_id": "522CC4",
+    "guid": "A8066A13F656AC52403FC8436BE471BB",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "10010",
+    "tries": 3,
+    "reason": "ok"
+  },
+  {
+    "short_id": "5096E5",
+    "guid": "C88B2DCD9DB98C5141E6BFA68D81E934",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "00101",
+    "tries": 9,
+    "reason": "ok"
+  },
+  {
+    "short_id": "5ABAEB",
+    "guid": "C84499AB459E8EDB4130F2749B2B6600",
+    "answer_type": "Выбор ответов из предложенных вариантов",
+    "correct": "10010",
+    "tries": 3,
+    "reason": "ok"
+  },
+  {
+    "short_id": "E7C6F2",
+    "guid": "1C6A3D9A621EA5DA415E1F613E6E3743",
+    "answer_type": "Расстановка терминов",
+    "correct": null,
+    "tries": 200,
+    "reason": "exhausted"
+  },
+  {
+    "short_id": "75A6B6",
+    "guid": "43D98D254117A8524183A8D21DDA4A52",
+    "answer_type": "Расстановка терминов",
+    "correct": null,
+    "tries": 200,
+    "reason": "exhausted"
+  },
+  {
+    "short_id": "48F625",
+    "guid": "6081FD862C8C8774437F7B47C25575C2",
+    "answer_type": "Расстановка терминов",
+    "correct": null,
+    "tries": 200,
+    "reason": "exhausted"
+  },
+  {
+    "short_id": "D8CF39",
+    "guid": "E7BAF144DEC0B85042F3199379E801B2",
+    "answer_type": "Расстановка терминов",
+    "correct": null,
+    "tries": 200,
+    "reason": "exhausted"
+  },
+  {
+    "short_id": "2EEF49",
+    "guid": "06BCC1F88401ADAC452DA02F21C41A57",
+    "answer_type": "Расстановка терминов",
+    "correct": null,
+    "tries": 200,
+    "reason": "exhausted"
+  },
+  {
+    "short_id": "16A317",
+    "guid": "5539DE3DA2C78FD54480C22BC611CE1E",
+    "answer_type": "Расстановка терминов",
+    "correct": null,
+    "tries": 200,
+    "reason": "exhausted"
+  },
+  {
+    "short_id": "7907C5",
+    "guid": "A382B3804C1592B14A75C7FE73024C55",
+    "answer_type": "Расстановка терминов",
+    "correct": null,
+    "tries": 200,
+    "reason": "exhausted"
+  }
+]

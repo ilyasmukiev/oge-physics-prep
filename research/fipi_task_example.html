@@ -1,0 +1,1008 @@
+<!DOCTYPE html>
+<html XMLNS:m="http://www.w3.org/1998/Math/MathML">
+<head>
+<meta http-equiv="X-UA-Compatible" content="IE=edge" /><LINK href="../../styles.css" rel="STYLESHEET" type="text/css">
+<LINK href="../../xmodules/os/img/_styles.css?v=1.04" rel="STYLESHEET" type="text/css">
+<script type="text/javascript" src="../../lib/mml/mathjax-4-config.js"></script><script type="text/javascript" src="../../lib/mml/mathjax-4/mml-chtml.js"></script><script type="text/javascript" src="../../lib/t3utils.js?v=2.04"></script><script type="text/javascript">var home_directory="../../";</script><meta http-equiv="Content-Type" content="text/html; charset=windows-1251">
+<META NAME="Document-state" CONTENT="Dynamic"><META HTTP-EQUIV="pragma" CONTENT="no-cache"><META HTTP-EQUIV="expires" CONTENT="0"><meta http-equiv="X-UA-Compatible" content="IE=10"/><link rel='shortcut icon' href='img/icon.png'><style>@media print {.noprint {display:none !important;}}</style><title>Открытый банк тестовых заданий</title>
+</head>
+<body class='questions-container' style='font-size:11pt'>
+		<script language="javascript">
+        var abort_answer_senging;
+		function onButtonClick(formid='')
+		{
+			var aform=document.getElementById('checkform'+formid);
+            abort_answer_senging = false;
+            if (formid)
+                eval('setAnswer'+formid+'(aform);');
+            else
+			    setAnswer(aform);
+            if (abort_answer_senging) return;
+			;
+			//aform.submit();
+            if (aform.setBtn)
+                aform.setBtn.disabled=true;
+		}
+		function onResetClick(formid = '')
+		{
+			var aform=document.getElementById('checkform'+formid);
+			var aEl = document.createElement('input');
+			aEl.type = 'hidden';
+			aEl.name = 'reset';
+			aEl.value = 1;
+			aform.appendChild(aEl);
+			
+;
+			aform.submit();
+		}
+
+		function noAction()
+		{
+		}
+
+		</script>
+        <style type="text/css">
+			.img_scroll_container { height: 400px; overflow-y: scroll; text-align: center; width:100%;}
+			.img_scroll_container img { width: 700px }
+            .printbody .img_scroll_container { height: auto; overflow-y: hidden; }
+            .printbody .img_scroll_container img { width: 650px }
+            .active-distractor:hover{cursor:pointer; background-color: #f2f2f2;}
+            .active-distractor.checked-distractor{background-color: #e8e8e8;}
+		</style>
+		<script language="javascript">
+		var qguid='';
+		var qfiles_location='../../';
+
+		function ShowPictureQ(s,hint)
+		{
+			while ((p=s.indexOf(". "))>0)
+			s=s.substring(0,p+1)+s.substring(p+2);
+			document.write('<IMG SRC="'+qfiles_location+s+'" ALIGN=ABSMIDDLE alt="'+hint+'" border="0"> ');
+		}
+
+		function ShowPictureQBL(s,hint,h,bl)
+		{
+			while ((p=s.indexOf(". "))>0)
+			s=s.substring(0,p+1)+s.substring(p+2);
+			var vspace=h/2-bl;
+			if (vspace<0) vspace=-vspace;
+			document.write('<IMG SRC="'+qfiles_location+s+'" ALIGN=MIDDLE border="0" alt="'+hint+'" VSPACE='+(vspace)+' STYLE="position:relative; top:'+(h/2-bl)+'px;">');
+		}
+
+
+		
+		function ShowPictureQ2WH(s,s2,hint,w,h)
+		{
+            if (s.indexOf('.flv')>0 ||s.indexOf('.mp4')>0 ||s.indexOf('.swf')>0)
+                s='../../show_media.php?m='+encodeURIComponent(s)+'&w='+w+'&h='+h;
+
+			w=w+40;
+			h=h+30;
+
+						document.write('<a href="javascript:var wnd=window.open(\''+qfiles_location+s+'\',\'\',\',status=1,resizable=1,menubar=0,scrollbars=1,width='+w+', height='+h+',left='+((screen.width-w)/2)+',top='+((screen.height-h)/2)+'\');wnd.focus();"><IMG BORDER=0 SRC="'+qfiles_location+s2+'" ALIGN=ABSMIDDLE style="cursor:pointer" alt="'+hint+'"></a> ');
+			//alert('вставил картинку!');
+		}
+
+		function ShowPictureQ3WH(s,s2,s3,hint,w,h)
+		{
+			ShowPictureQ2WH(s,s2,hint,w,h);
+		}
+
+		function ShowPictureQ2(s,s2,hint)
+		{
+			ShowPictureQ2WH(s,s2,hint,600,400);
+		};
+
+		function invertImage(img, s, s2)
+		{
+			if (img.src.indexOf(s)>0) img.src=qfiles_location+s2; else img.src=qfiles_location+s;
+		}
+
+		function ShowPictureQ3(s,s2,hint)
+		{
+			while ((p=s.indexOf(". "))>0)
+			s=s.substring(0,p+1)+s.substring(p+2);
+            var onclick=(s.indexOf('.jpg')>0||s.indexOf('.png')>0||s.indexOf('.gif')>0 ?'onclick="invertImage(this, \''+s+'\', \''+s2+'\')"':'');
+			document.write('<IMG SRC="'+qfiles_location+s2+'" '+onclick+' ALIGN=ABSMIDDLE style="cursor:pointer" alt="'+hint+'" border="0"> ');
+		};
+
+		function showXGraphic(xml)
+		{
+			document.write("<object classid=\"CLSID:A40BD42C-2DF9-4DB6-AE58-6411A05C7827\" ID=GraphX, width=258, height=410 ><param name=DEsignMode value=1><param name=\"Buffer\" value='<?xml version=\"1.0\"?>"+xml+"'></object>");
+		}
+		/*
+function ShowPictureQGX2(img,xml)
+{
+w=500;
+h=400;
+document.write('<IMG BORDER=0 SRC="'+qfiles_location+img+'" ALIGN=ABSMIDDLE>');
+}
+*/
+		function ShowPictureQGX2(img,xml)
+		{
+			w=500;
+			h=400;
+			document.write('<a href="javascript:var wnd=window.open(\'../../showxgprahic.php?qguid='+qguid+'&xml='+xml+'\',\'\',\',status=1,resizable=1,menubar=0,scrollbars=1,width='+w+', height='+h+',left='+((screen.width-w)/2)+',top='+((screen.height-h)/2)+'\');wnd.focus();"><IMG BORDER=0 SRC="'+qfiles_location+img+'" ALIGN=ABSMIDDLE style="cursor:pointer"></a> ');
+		}
+
+		</script>
+		<script language='JavaScript'>
+var files_location='';
+var files_abs_location='';
+var space_after_img=true;
+function ShowPicture(s)
+{document.write('<IMG SRC="'+files_location+s+'" ALIGN=absmiddle border=0>'+(space_after_img?' ':''));}
+function ShowPicture2(s,s2,w,h)
+{if (w>800) w=800;
+ if (h>600) h=600;
+ align='ABSMIDDLE'; 
+document.write('<a href="javascript:var wnd=window.open(\''+files_location+s+'\',\'_blank\',\'resizable=1,menubar=0,scrollbars=1,width='+(w+40)+',height='+(h+20)+',left='+((screen.width-w-40)/2)+',top='+((screen.height-h-20)/2)+'\');wnd.focus();"><IMG BORDER=0 SRC="'+files_location+s2+'" ALIGN='+align+'></a>'+(space_after_img?' ':''));}
+function ShowPicture2S(objsrc,imgsrc,datasrc,w,h)
+{ShowPicture2(objsrc,imgsrc,w,h);}
+function ShowPictureBL(s,bl)
+{document.write('<IMG SRC="'+files_location+s+'" ALIGN=MIDDLE VSPACE='+bl+' STYLE="position:relative; top:-'+(bl)+'px;" border=0>');}
+function ShowPictureBL2(s,bl,h)
+{ var vspace=h/2-bl;
+  		if (vspace<0) vspace=-vspace;
+document.write('<IMG SRC="'+files_location+s+'" ALIGN=MIDDLE VSPACE='+((vspace))+' STYLE="position:relative; top:'+(h/2-bl-1)+'px;" border=0>');}
+function ShowPictureGX(img,xml)
+		{
+		w=500;
+		h=400;
+		document.write('<a href="javascript:var wnd=window.open(\'../../showxgprahic.php?xml='+files_abs_location+xml+'\',\'\',\',status=1,resizable=1,menubar=1,scrollbars=1,width='+w+', height='+h+',left='+((screen.width-w)/2)+',top='+((screen.height-h)/2)+'\');wnd.focus();"><IMG BORDER=0 SRC="'+files_location+img+'" ALIGN=ABSMIDDLE style="cursor:pointer"></a> ');
+		}function TraceLink(indx,n)
+{ if (n.charAt(0)=='{')
+  		{
+			var guid=n.substring(1,9)+n.substring(10,14)+n.substring(15,19)+n.substring(20,24)+n.substring(25,37);
+			showdocbyguid(guid);
+  		}
+  		else
+  		{var wnd=window.open('../../tracelink.php?project_guid=B24AFED7DE6AB5BC461219556CCA4F9B&cdf='+n,'link_wnd','toolbar=1,resizable=1,menubar=0, location=0,scrollbars=1,width=416,height=350,left=0,top=0');
+wnd.focus();
+ }
+}
+function showdocbyguid(guid)
+{var wnd=window.open('../../tracelink.php?project_guid=B24AFED7DE6AB5BC461219556CCA4F9B&doc_guid='+guid.toUpperCase(),'link_wnd','toolbar=1,resizable=1,menubar=0, location=0,scrollbars=1,width=416,height=350,left=0,top=0');
+wnd.focus();
+}
+function delFile(fguid)
+{
+if (confirm('Удалить файл?'))
+  location.href='delete.php?proj=B24AFED7DE6AB5BC461219556CCA4F9B&md=qprint&fguid='+fguid}
+function ShowFlash(url)
+{
+			w='100%'; h='100%';
+			url='../../'+files_location+url;
+			document.write('<object tabindex=0 ID=ilFlash classid=CLSID:D27CDB6E-AE6D-11cf-96B8-444553540000 width='+w+' height='+h+' codebase="http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,0,0">'+
+		'<param name=movie value="'+url+'"><PARAM play=true><PARAM SWLIVECONNECT=true><PARAM MENU=true><PARAM LOOP=false>'+
+		'<PARAM NAME=scale VALUE=noScale><embed src="'+url+'" quality=high bgcolor=#FFFFFF  width='+w+' height='+h+' scale=noScale type="application/x-shockwave-flash" pluginspage="http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Version=ShockWaveFlash"></embed></object>');}
+	function showXGraphic(xml)
+		{
+		//alert("<object classid=\"CLSID:A40BD42C-2DF9-4DB6-AE58-6411A05C7827\" ID=GraphX, width=258, height=410 ><param name=DEsignMode value=0><param name=\"Buffer\" value='<?xml version=\"1.0\"?>"+xml+"'></object>");
+		document.write("<object classid=\"CLSID:A40BD42C-2DF9-4DB6-AE58-6411A05C7827\" ID=GraphX, width=258, height=410 ><param name=DEsignMode value=0><param name=\"Buffer\" value='<?xml version=\"1.0\"?>"+xml+"'></object>");
+		}
+	</script><script type='text/javascript'>
+	var solvedQst = localStorage.getItem("OS:B24AFED7DE6AB5BC461219556CCA4F9B:SOLVED");
+	solvedQst = solvedQst ? new Set(solvedQst.split(",")): new Set();
+	var favQst = localStorage.getItem("OS:B24AFED7DE6AB5BC461219556CCA4F9B:FAV");
+	favQst = favQst ? new Set(favQst.split(",")): new Set();
+
+
+
+var request = createAJAXRequest();
+
+function toggleQFavour(qblock) {    var fvbtn = document.getElementById(qblock).getElementsByClassName('favorite-button');
+    toggleFavour(fvbtn[0]);
+}
+
+function toggleFavour(btn) {	btn.classList.toggle('is-favorite');
+    btn.title = btn.classList.contains('is-favorite')?'В Избранном':'Добавить в Избранное';}
+
+function setToStr(set) {	if (browser.isIE) {		let str = '';
+		set.forEach(function(elem){
+		    str += elem + (str?",":"")
+ 	 	});
+ 	 	return str;	} else {		return Array.from(set).join(",")	}}
+
+
+function changeFavour(btn, qst) {	if (btn.classList.contains('is-favorite'))
+	    favQst.delete(qst);
+    else
+        favQst.add(qst);
+    localStorage.setItem("OS:B24AFED7DE6AB5BC461219556CCA4F9B:FAV", setToStr(favQst));
+	toggleFavour(btn);}
+
+function changeStatus(qst, panel){
+    let answer = solvedQst.has(qst)? '0': '1';
+	if (answer == '0')		solvedQst.delete(qst);
+    else
+        solvedQst.add(qst);
+    localStorage.setItem("OS:B24AFED7DE6AB5BC461219556CCA4F9B:SOLVED", setToStr(solvedQst));
+    setQSolved(panel, answer)
+}
+
+
+
+function checkButtonClick(form, setanswer, panel) {
+	form = document.getElementById(form);
+	setanswer(form);
+    if (!request.inProcess) {
+        request.open('POST', 'solve.php', true);
+        request.onreadystatechange = checkSolutionDone;
+        request.inProcess = true;
+        request.panel = panel;
+
+        var formData = new FormData(form);
+        formData.append("ajax", "1");
+        formData.append("proj", "B24AFED7DE6AB5BC461219556CCA4F9B")
+
+		if (browser.isIE)
+			request.qst = form.guid.value;
+		else
+	        request.qst = formData.get("guid");
+
+        request.send(formData);
+
+        panel.getElementsByClassName('task-status')[0].innerHTML = "<img class='loader' src='img/loading_spinner.gif'>";    }
+}
+
+function checkSolutionDone() {    if (request.readyState==4)  {
+        request.inProcess = false;
+        answer = "0";
+        if (request.status==200) {
+            answer = request.responseText;
+        }
+        if (answer!='1' && answer!='2' && answer!='3') {
+        	answer = "0";
+        }
+        qst = request.qst;
+
+        if (answer == '0' || answer == '2')
+    		solvedQst.delete(qst);
+        else
+            solvedQst.add(qst);
+        localStorage.setItem("OS:B24AFED7DE6AB5BC461219556CCA4F9B:SOLVED", setToStr(solvedQst));
+        setQSolved(request.panel, answer);
+    }
+}
+
+function setQSolved(block, answer) {	if (typeof(block) === 'string')
+	    block = document.getElementById(block);
+	var statusNode = block.getElementsByClassName('task-status')[0];
+    statusNode.className= "task-status task-status-" + answer ;
+    if (answer=='1')
+        statusNode.innerHTML = "РЕШЕНО";
+    else if (answer=='2')
+        statusNode.innerHTML = "НЕВЕРНО";
+    else if (answer=='3')
+        statusNode.innerHTML = "ВЕРНО";
+    else
+        statusNode.innerHTML = "НЕ РЕШЕНО";}
+
+</script>
+
+ <div class="qblock" id='q4DD048'> 	    <div id="hint" class="hint" name="hint">Выберите правильный ответ.</div>
+	    		<form action='javascript:noAction()' name='checkform4DD048' id='checkform4DD048' method="get"		>
+		<input type="Hidden" name="guid" value="00f772e6c379e311b474001fc68344c9">
+		<script language='JavaScript'> 
+ function setAnswer4DD048(aform)
+ {;}
+
+
+			function selectVariant4DD048(n) {
+				for (i=1; i<=4; i++) {
+					element=document.getElementById('checkform4DD048').elements['answer'+i];
+					element.checked=(i==n);
+					var tr = element.parentNode.parentNode;
+					if (i==n) {						if (!tr.classList.contains('checked-distractor'))
+					        tr.classList.add('checked-distractor');
+			        } else {
+    					tr.classList.remove('checked-distractor');
+    	            }
+				}
+			}
+			</script>
+<TABLE WIDTH="100%" border='0' bgcolor='gray' cellspacing='1' cellpadding=2>
+  <TR><TD valign=top width=100% bgcolor="#FAFBCA" class='cell_0'>  <p class=MsoListParagraphCxSpFirst>На границе воздух-стекло световой луч частично отражается, частично преломляется (см. рисунок).</p> <p class=MsoListParagraphCxSpMiddle>&nbsp;</p> <p class=MsoListParagraphCxSpLast align=center><script language='javascript'> ShowPictureQ('docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/00f772e6c379e311b474001fc68344c9/xs3qstsrc00f772e6c379e311b474001fc68344c9_4_1737723781.jpg');</script></p> <p class=MsoNormal>&nbsp;</p> <p class=MsoNormal>Угол преломления равен примерно</p>  </TD></TR>
+  <TR bgcolor="#FFFFFF"><TD>
+	  <TABLE WIDTH="100%" class='submit-outblock'>
+	  	<TR><TD class='varinats-block'><a name="variants"></a><br><div><table width="100%" cellpadding=3 class="distractors-table"><tr   class='active-distractor' onclick='selectVariant4DD048(1)'><td width=0><input type="radio" id="answer1"  name="answer" value="1" ></td><td width=0>&nbsp;<b>1)</b>&nbsp;</td><td width="100%" align=left><p class=MsoNormal>20°</p></td></tr><tr   class='active-distractor' onclick='selectVariant4DD048(2)'><td width=0><input type="radio" id="answer2"  name="answer" value="2" ></td><td width=0>&nbsp;<b>2)</b>&nbsp;</td><td width="100%" align=left><p class=MsoNormal>40°</p></td></tr><tr   class='active-distractor' onclick='selectVariant4DD048(3)'><td width=0><input type="radio" id="answer3"  name="answer" value="3" ></td><td width=0>&nbsp;<b>3)</b>&nbsp;</td><td width="100%" align=left><p class=MsoNormal>50°</p></td></tr><tr   class='active-distractor' onclick='selectVariant4DD048(4)'><td width=0><input type="radio" id="answer4"  name="answer" value="4" ></td><td width=0>&nbsp;<b>4)</b>&nbsp;</td><td width="100%" align=left><p class=MsoNormal>70°</p></td></tr></table></div><br></TD></TR>
+	  	<TR><TD class='submit-block'></TD></TR>
+	  </TABLE>
+  </TD></TR></TABLE>	</form>
+	<form name='chkcodeform'>
+			<input type='hidden' name='guid' value='00f772e6c379e311b474001fc68344c9'>
+			<input type='hidden' name='answer' value="">
+			<input type='hidden' name='chkcode' value=''>
+		</form> </div> <div id='i4DD048'>
+    <div class="separator"></div>
+    <div class="task-header-panel">
+        <div class="info-button" onclick='this.parentNode.classList.toggle("show-info")'>i</div>
+        <div class="task-info-panel">
+            <div class="task-info-title">
+                <span>СВОЙСТВА ЗАДАНИЯ</span>
+                <span class="task-info-title-close-button" onclick='this.parentNode.parentNode.parentNode.classList.toggle("show-info")'></span>
+            </div>
+            <div class="task-info-content">
+                <table><tbody>
+                    <tr><td class="param-name">КЭС:</td><td class="param-row"><div>3 ЭЛЕКТРОМАГНИТНЫЕ ЯВЛЕНИЯ</div></td></tr>                                                                                <tr><td class="param-name">Тип ответа:</td><td>Выбор ответа из предложенных вариантов</td></tr>                                      </tbody></table>
+            </div>
+        </div>
+        <div class="id-text">Номер: <span class="canselect">4DD048</span></div>
+        <div class="favorite-button" title="Добавить в Избранное" onclick="changeFavour(this,'00f772e6c379e311b474001fc68344c9')"></div>
+                         <div class="answer-panel">
+             <span class="status-title-text hidden-xs">Статус задания:</span>
+             <span class="task-status task-status-0">НЕ РЕШЕНО</span>
+             <span class="answer-button" onclick="checkButtonClick('checkform4DD048', setAnswer4DD048, this.parentNode)">Ответить</span>
+        </div>
+
+    </div>
+</div>	    <script type='text/javascript'>
+	        if (favQst.has("00f772e6c379e311b474001fc68344c9"))
+	            toggleQFavour('i4DD048');
+	        if (solvedQst.has("00f772e6c379e311b474001fc68344c9"))
+	            setQSolved('i4DD048', '1');
+	    </script>
+	     <div class="qblock" id='qF02544'> 	    <div id="hint" class="hint" name="hint">Выберите правильный ответ.</div>
+	    		<form action='javascript:noAction()' name='checkformF02544' id='checkformF02544' method="get"		>
+		<input type="Hidden" name="guid" value="0106286C310EBC454F450F379891EA91">
+		<script language='JavaScript'> 
+ function setAnswerF02544(aform)
+ {;}
+
+
+			function selectVariantF02544(n) {
+				for (i=1; i<=4; i++) {
+					element=document.getElementById('checkformF02544').elements['answer'+i];
+					element.checked=(i==n);
+					var tr = element.parentNode.parentNode;
+					if (i==n) {						if (!tr.classList.contains('checked-distractor'))
+					        tr.classList.add('checked-distractor');
+			        } else {
+    					tr.classList.remove('checked-distractor');
+    	            }
+				}
+			}
+			</script>
+<TABLE WIDTH="100%" border='0' bgcolor='gray' cellspacing='1' cellpadding=2>
+  <TR><TD valign=top width=100% bgcolor="#FAFBCA" class='cell_0'>  <p class=MsoNormal>Необходимо экспериментально установить, зависит ли период колебаний пружинного маятника от массы груза. Какую из указанных на рисунке пар маятников можно использовать для этой цели?</p> <p class=MsoNormal><span>&nbsp;</span></p> <p class=MsoNormal align=center><script language='javascript'> ShowPictureQ('docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/0106286C310EBC454F450F379891EA91/xs3qstsrc0106286C310EBC454F450F379891EA91_4_1737720346.jpg');</script></p>  </TD></TR>
+  <TR bgcolor="#FFFFFF"><TD>
+	  <TABLE WIDTH="100%" class='submit-outblock'>
+	  	<TR><TD class='varinats-block'><a name="variants"></a><br><div><table width="100%" cellpadding=3 class="distractors-table"><tr   class='active-distractor' onclick='selectVariantF02544(1)'><td width=0><input type="radio" id="answer1"  name="answer" value="1" ></td><td width=0>&nbsp;<b>1)</b>&nbsp;</td><td width="100%" align=left><p class="MsoNormal">А и Г<span></span></p></td></tr><tr   class='active-distractor' onclick='selectVariantF02544(2)'><td width=0><input type="radio" id="answer2"  name="answer" value="2" ></td><td width=0>&nbsp;<b>2)</b>&nbsp;</td><td width="100%" align=left><p class="MsoNormal">Б и В<span></span></p></td></tr><tr   class='active-distractor' onclick='selectVariantF02544(3)'><td width=0><input type="radio" id="answer3"  name="answer" value="3" ></td><td width=0>&nbsp;<b>3)</b>&nbsp;</td><td width="100%" align=left><p class="MsoNormal">Б и Г<span></span></p></td></tr><tr   class='active-distractor' onclick='selectVariantF02544(4)'><td width=0><input type="radio" id="answer4"  name="answer" value="4" ></td><td width=0>&nbsp;<b>4)</b>&nbsp;</td><td width="100%" align=left><p class="MsoNormal">А и Б<span></span></p></td></tr></table></div><br></TD></TR>
+	  	<TR><TD class='submit-block'></TD></TR>
+	  </TABLE>
+  </TD></TR></TABLE>	</form>
+	<form name='chkcodeform'>
+			<input type='hidden' name='guid' value='0106286C310EBC454F450F379891EA91'>
+			<input type='hidden' name='answer' value="">
+			<input type='hidden' name='chkcode' value=''>
+		</form> </div> <div id='iF02544'>
+    <div class="separator"></div>
+    <div class="task-header-panel">
+        <div class="info-button" onclick='this.parentNode.classList.toggle("show-info")'>i</div>
+        <div class="task-info-panel">
+            <div class="task-info-title">
+                <span>СВОЙСТВА ЗАДАНИЯ</span>
+                <span class="task-info-title-close-button" onclick='this.parentNode.parentNode.parentNode.classList.toggle("show-info")'></span>
+            </div>
+            <div class="task-info-content">
+                <table><tbody>
+                    <tr><td class="param-name">КЭС:</td><td class="param-row"><div>1 МЕХАНИЧЕСКИЕ ЯВЛЕНИЯ</div></td></tr>                                                                                <tr><td class="param-name">Тип ответа:</td><td>Выбор ответа из предложенных вариантов</td></tr>                                      </tbody></table>
+            </div>
+        </div>
+        <div class="id-text">Номер: <span class="canselect">F02544</span></div>
+        <div class="favorite-button" title="Добавить в Избранное" onclick="changeFavour(this,'0106286C310EBC454F450F379891EA91')"></div>
+                         <div class="answer-panel">
+             <span class="status-title-text hidden-xs">Статус задания:</span>
+             <span class="task-status task-status-0">НЕ РЕШЕНО</span>
+             <span class="answer-button" onclick="checkButtonClick('checkformF02544', setAnswerF02544, this.parentNode)">Ответить</span>
+        </div>
+
+    </div>
+</div>	    <script type='text/javascript'>
+	        if (favQst.has("0106286C310EBC454F450F379891EA91"))
+	            toggleQFavour('iF02544');
+	        if (solvedQst.has("0106286C310EBC454F450F379891EA91"))
+	            setQSolved('iF02544', '1');
+	    </script>
+	     <div class="qblock" id='q041346'> 	    <div id="hint" class="hint" name="hint">Выберите правильный ответ.</div>
+	    		<form action='javascript:noAction()' name='checkform041346' id='checkform041346' method="get"		>
+		<input type="Hidden" name="guid" value="02d50e26d160e311a6ed001fc68344c9">
+		<script language='JavaScript'> 
+ function setAnswer041346(aform)
+ {;}
+
+
+			function selectVariant041346(n) {
+				for (i=1; i<=4; i++) {
+					element=document.getElementById('checkform041346').elements['answer'+i];
+					element.checked=(i==n);
+					var tr = element.parentNode.parentNode;
+					if (i==n) {						if (!tr.classList.contains('checked-distractor'))
+					        tr.classList.add('checked-distractor');
+			        } else {
+    					tr.classList.remove('checked-distractor');
+    	            }
+				}
+			}
+			</script>
+<TABLE WIDTH="100%" border='0' bgcolor='gray' cellspacing='1' cellpadding=2>
+  <TR><TD valign=top width=100% bgcolor="#FAFBCA" class='cell_0'>  <p class=MsoNormal>Температуру больного измеряют с помощью медицинского термометра, представленного на рисунке. Запишите результат измерения, учитывая, что абсолютная погрешность измерения равна цене деления термометра.</p> <p class=MsoNormal>&nbsp;</p> <p class=MsoNormal align=center><span>&nbsp;</span></p> <p class=MsoNormal align=center><script language='javascript'> ShowPictureQ('docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/02d50e26d160e311a6ed001fc68344c9/xs3qstsrc02d50e26d160e311a6ed001fc68344c9_10_1737723798.png');</script></p>  </TD></TR>
+  <TR bgcolor="#FFFFFF"><TD>
+	  <TABLE WIDTH="100%" class='submit-outblock'>
+	  	<TR><TD class='varinats-block'><a name="variants"></a><br><div><table width="100%" cellpadding=3 class="distractors-table"><tr   class='active-distractor' onclick='selectVariant041346(1)'><td width=0><input type="radio" id="answer1"  name="answer" value="1" ></td><td width=0>&nbsp;<b>1)</b>&nbsp;</td><td width="100%" align=left><p class="MsoNormal"><a name="b006744_15_opt1">&nbsp;(39</a> &plusmn; 1) &deg;С<span></span></p></td></tr><tr   class='active-distractor' onclick='selectVariant041346(2)'><td width=0><input type="radio" id="answer2"  name="answer" value="2" ></td><td width=0>&nbsp;<b>2)</b>&nbsp;</td><td width="100%" align=left><p class="MsoNormal"><a name="b006756_15_opt2">&nbsp;(39,5 &plusmn; 0,5) &deg;С</a><span><o:p></o:p></span></p></td></tr><tr   class='active-distractor' onclick='selectVariant041346(3)'><td width=0><input type="radio" id="answer3"  name="answer" value="3" ></td><td width=0>&nbsp;<b>3)</b>&nbsp;</td><td width="100%" align=left><p class="MsoNormal"><a name="b006773_15_opt3">&nbsp;(39,6 &plusmn; 0,1) &deg;С</a><span><o:p></o:p></span></p></td></tr><tr   class='active-distractor' onclick='selectVariant041346(4)'><td width=0><input type="radio" id="answer4"  name="answer" value="4" ></td><td width=0>&nbsp;<b>4)</b>&nbsp;</td><td width="100%" align=left><p class="MsoNormal"><a name="b006791_15_opt4">&nbsp;(39,60 &plusmn; 0,05) &deg;С</a><span><o:p></o:p></span></p></td></tr></table></div><br></TD></TR>
+	  	<TR><TD class='submit-block'></TD></TR>
+	  </TABLE>
+  </TD></TR></TABLE>	</form>
+	<form name='chkcodeform'>
+			<input type='hidden' name='guid' value='02d50e26d160e311a6ed001fc68344c9'>
+			<input type='hidden' name='answer' value="">
+			<input type='hidden' name='chkcode' value=''>
+		</form> </div> <div id='i041346'>
+    <div class="separator"></div>
+    <div class="task-header-panel">
+        <div class="info-button" onclick='this.parentNode.classList.toggle("show-info")'>i</div>
+        <div class="task-info-panel">
+            <div class="task-info-title">
+                <span>СВОЙСТВА ЗАДАНИЯ</span>
+                <span class="task-info-title-close-button" onclick='this.parentNode.parentNode.parentNode.classList.toggle("show-info")'></span>
+            </div>
+            <div class="task-info-content">
+                <table><tbody>
+                    <tr><td class="param-name">КЭС:</td><td class="param-row"><div>2 ТЕПЛОВЫЕ ЯВЛЕНИЯ</div></td></tr>                                                                                <tr><td class="param-name">Тип ответа:</td><td>Выбор ответа из предложенных вариантов</td></tr>                                      </tbody></table>
+            </div>
+        </div>
+        <div class="id-text">Номер: <span class="canselect">041346</span></div>
+        <div class="favorite-button" title="Добавить в Избранное" onclick="changeFavour(this,'02d50e26d160e311a6ed001fc68344c9')"></div>
+                         <div class="answer-panel">
+             <span class="status-title-text hidden-xs">Статус задания:</span>
+             <span class="task-status task-status-0">НЕ РЕШЕНО</span>
+             <span class="answer-button" onclick="checkButtonClick('checkform041346', setAnswer041346, this.parentNode)">Ответить</span>
+        </div>
+
+    </div>
+</div>	    <script type='text/javascript'>
+	        if (favQst.has("02d50e26d160e311a6ed001fc68344c9"))
+	            toggleQFavour('i041346');
+	        if (solvedQst.has("02d50e26d160e311a6ed001fc68344c9"))
+	            setQSolved('i041346', '1');
+	    </script>
+	     <div class="qblock" id='qC7C549'> 	    <div id="hint" class="hint" name="hint">Выберите правильный ответ.</div>
+	    		<form action='javascript:noAction()' name='checkformC7C549' id='checkformC7C549' method="get"		>
+		<input type="Hidden" name="guid" value="0ABA38ADE8DA994A4CC6E3313E80D958">
+		<script language='JavaScript'> 
+ function setAnswerC7C549(aform)
+ {;}
+
+
+			function selectVariantC7C549(n) {
+				for (i=1; i<=4; i++) {
+					element=document.getElementById('checkformC7C549').elements['answer'+i];
+					element.checked=(i==n);
+					var tr = element.parentNode.parentNode;
+					if (i==n) {						if (!tr.classList.contains('checked-distractor'))
+					        tr.classList.add('checked-distractor');
+			        } else {
+    					tr.classList.remove('checked-distractor');
+    	            }
+				}
+			}
+			</script>
+<TABLE WIDTH="100%" border='0' bgcolor='gray' cellspacing='1' cellpadding=2>
+  <TR><TD valign=top width=100% bgcolor="#FAFBCA" class='cell_0'>  <p class=MsoNormal><span>Прибор на рисунке подключён в режиме вольтметра. Запишите результат измерения напряжения, с учётом абсолютной погрешности измерения, которая равна цене деления шкалы прибора.</span></p> <p class=MsoNormal align=center><span><script language='javascript'> ShowPictureQ('docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/0ABA38ADE8DA994A4CC6E3313E80D958/xs3qstsrc0ABA38ADE8DA994A4CC6E3313E80D958_16_1733749539.jpg');</script></span></p>  </TD></TR>
+  <TR bgcolor="#FFFFFF"><TD>
+	  <TABLE WIDTH="100%" class='submit-outblock'>
+	  	<TR><TD class='varinats-block'><a name="variants"></a><br><div><table width="100%" cellpadding=3 class="distractors-table"><tr   class='active-distractor' onclick='selectVariantC7C549(1)'><td width=0><input type="radio" id="answer1"  name="answer" value="1" ></td><td width=0>&nbsp;<b>1)</b>&nbsp;</td><td width="100%" align=left><p class="MsoNormalCxSpMiddle">(6,5 ± 0,1) В</p></td></tr><tr   class='active-distractor' onclick='selectVariantC7C549(2)'><td width=0><input type="radio" id="answer2"  name="answer" value="2" ></td><td width=0>&nbsp;<b>2)</b>&nbsp;</td><td width="100%" align=left><p class="MsoNormalCxSpMiddle">(7,0 ± 0,5) В</p></td></tr><tr   class='active-distractor' onclick='selectVariantC7C549(3)'><td width=0><input type="radio" id="answer3"  name="answer" value="3" ></td><td width=0>&nbsp;<b>3)</b>&nbsp;</td><td width="100%" align=left><p class="MsoNormalCxSpMiddle">(14,0 ± 0,5) В</p></td></tr><tr   class='active-distractor' onclick='selectVariantC7C549(4)'><td width=0><input type="radio" id="answer4"  name="answer" value="4" ></td><td width=0>&nbsp;<b>4)</b>&nbsp;</td><td width="100%" align=left><p class="MsoNormalCxSpMiddle">(14,8 ± 0,1) В</p></td></tr></table></div><br></TD></TR>
+	  	<TR><TD class='submit-block'></TD></TR>
+	  </TABLE>
+  </TD></TR></TABLE>	</form>
+	<form name='chkcodeform'>
+			<input type='hidden' name='guid' value='0ABA38ADE8DA994A4CC6E3313E80D958'>
+			<input type='hidden' name='answer' value="">
+			<input type='hidden' name='chkcode' value=''>
+		</form> </div> <div id='iC7C549'>
+    <div class="separator"></div>
+    <div class="task-header-panel">
+        <div class="info-button" onclick='this.parentNode.classList.toggle("show-info")'>i</div>
+        <div class="task-info-panel">
+            <div class="task-info-title">
+                <span>СВОЙСТВА ЗАДАНИЯ</span>
+                <span class="task-info-title-close-button" onclick='this.parentNode.parentNode.parentNode.classList.toggle("show-info")'></span>
+            </div>
+            <div class="task-info-content">
+                <table><tbody>
+                    <tr><td class="param-name">КЭС:</td><td class="param-row"><div>3 ЭЛЕКТРОМАГНИТНЫЕ ЯВЛЕНИЯ</div></td></tr>                                                                                <tr><td class="param-name">Тип ответа:</td><td>Выбор ответа из предложенных вариантов</td></tr>                                      </tbody></table>
+            </div>
+        </div>
+        <div class="id-text">Номер: <span class="canselect">C7C549</span></div>
+        <div class="favorite-button" title="Добавить в Избранное" onclick="changeFavour(this,'0ABA38ADE8DA994A4CC6E3313E80D958')"></div>
+                         <div class="answer-panel">
+             <span class="status-title-text hidden-xs">Статус задания:</span>
+             <span class="task-status task-status-0">НЕ РЕШЕНО</span>
+             <span class="answer-button" onclick="checkButtonClick('checkformC7C549', setAnswerC7C549, this.parentNode)">Ответить</span>
+        </div>
+
+    </div>
+</div>	    <script type='text/javascript'>
+	        if (favQst.has("0ABA38ADE8DA994A4CC6E3313E80D958"))
+	            toggleQFavour('iC7C549');
+	        if (solvedQst.has("0ABA38ADE8DA994A4CC6E3313E80D958"))
+	            setQSolved('iC7C549', '1');
+	    </script>
+	     <div class="qblock" id='qe0c149'> 	    <div id="hint" class="hint" name="hint">Выберите правильный ответ.</div>
+	    		<form action='javascript:noAction()' name='checkforme0c149' id='checkforme0c149' method="get"		>
+		<input type="Hidden" name="guid" value="0cba25e7c379e311b474001fc68344c9">
+		<script language='JavaScript'> 
+ function setAnswere0c149(aform)
+ {;}
+
+
+			function selectVariante0c149(n) {
+				for (i=1; i<=4; i++) {
+					element=document.getElementById('checkforme0c149').elements['answer'+i];
+					element.checked=(i==n);
+					var tr = element.parentNode.parentNode;
+					if (i==n) {						if (!tr.classList.contains('checked-distractor'))
+					        tr.classList.add('checked-distractor');
+			        } else {
+    					tr.classList.remove('checked-distractor');
+    	            }
+				}
+			}
+			</script>
+<TABLE WIDTH="100%" border='0' bgcolor='gray' cellspacing='1' cellpadding=2>
+  <TR><TD valign=top width=100% bgcolor="#FAFBCA" class='cell_0'>  <p class=MsoNormal>Запишите результат измерения электрического напряжения (см. рисунок), учитывая, что абсолютная погрешность измерения равна цене деления вольтметра.</p> <p class=MsoNormal align=center><span>&nbsp;</span></p> <p class=MsoNormal align=center><script language='javascript'> ShowPictureQ('docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/0cba25e7c379e311b474001fc68344c9/xs3qstsrc0cba25e7c379e311b474001fc68344c9_4_1737723815.jpg');</script></p>  </TD></TR>
+  <TR bgcolor="#FFFFFF"><TD>
+	  <TABLE WIDTH="100%" class='submit-outblock'>
+	  	<TR><TD class='varinats-block'><a name="variants"></a><br><div><table width="100%" cellpadding=3 class="distractors-table"><tr   class='active-distractor' onclick='selectVariante0c149(1)'><td width=0><input type="radio" id="answer1"  name="answer" value="1" ></td><td width=0>&nbsp;<b>1)</b>&nbsp;</td><td width="100%" align=left><P class=Distractor><SPAN>(1,4 ± 0,1) В</SPAN></P></td></tr><tr   class='active-distractor' onclick='selectVariante0c149(2)'><td width=0><input type="radio" id="answer2"  name="answer" value="2" ></td><td width=0>&nbsp;<b>2)</b>&nbsp;</td><td width="100%" align=left><P class=Distractor><SPAN>(1,4 ± 0,5) В</SPAN></P></td></tr><tr   class='active-distractor' onclick='selectVariante0c149(3)'><td width=0><input type="radio" id="answer3"  name="answer" value="3" ></td><td width=0>&nbsp;<b>3)</b>&nbsp;</td><td width="100%" align=left><P class=Distractor><SPAN>(2,4 ± 0,1) В</SPAN></P></td></tr><tr   class='active-distractor' onclick='selectVariante0c149(4)'><td width=0><input type="radio" id="answer4"  name="answer" value="4" ></td><td width=0>&nbsp;<b>4)</b>&nbsp;</td><td width="100%" align=left><P class=Distractor><SPAN>(2,8 ± 0,2) В</SPAN></P></td></tr></table></div><br></TD></TR>
+	  	<TR><TD class='submit-block'></TD></TR>
+	  </TABLE>
+  </TD></TR></TABLE>	</form>
+	<form name='chkcodeform'>
+			<input type='hidden' name='guid' value='0cba25e7c379e311b474001fc68344c9'>
+			<input type='hidden' name='answer' value="">
+			<input type='hidden' name='chkcode' value=''>
+		</form> </div> <div id='ie0c149'>
+    <div class="separator"></div>
+    <div class="task-header-panel">
+        <div class="info-button" onclick='this.parentNode.classList.toggle("show-info")'>i</div>
+        <div class="task-info-panel">
+            <div class="task-info-title">
+                <span>СВОЙСТВА ЗАДАНИЯ</span>
+                <span class="task-info-title-close-button" onclick='this.parentNode.parentNode.parentNode.classList.toggle("show-info")'></span>
+            </div>
+            <div class="task-info-content">
+                <table><tbody>
+                    <tr><td class="param-name">КЭС:</td><td class="param-row"><div>3 ЭЛЕКТРОМАГНИТНЫЕ ЯВЛЕНИЯ</div></td></tr>                                                                                <tr><td class="param-name">Тип ответа:</td><td>Выбор ответа из предложенных вариантов</td></tr>                                      </tbody></table>
+            </div>
+        </div>
+        <div class="id-text">Номер: <span class="canselect">e0c149</span></div>
+        <div class="favorite-button" title="Добавить в Избранное" onclick="changeFavour(this,'0cba25e7c379e311b474001fc68344c9')"></div>
+                         <div class="answer-panel">
+             <span class="status-title-text hidden-xs">Статус задания:</span>
+             <span class="task-status task-status-0">НЕ РЕШЕНО</span>
+             <span class="answer-button" onclick="checkButtonClick('checkforme0c149', setAnswere0c149, this.parentNode)">Ответить</span>
+        </div>
+
+    </div>
+</div>	    <script type='text/javascript'>
+	        if (favQst.has("0cba25e7c379e311b474001fc68344c9"))
+	            toggleQFavour('ie0c149');
+	        if (solvedQst.has("0cba25e7c379e311b474001fc68344c9"))
+	            setQSolved('ie0c149', '1');
+	    </script>
+	     <div class="qblock" id='q6E7F4C'> 	    <div id="hint" class="hint" name="hint">Выберите правильный ответ.</div>
+	    		<form action='javascript:noAction()' name='checkform6E7F4C' id='checkform6E7F4C' method="get"		>
+		<input type="Hidden" name="guid" value="0DA3C1001044A6D14D2E333B0F885319">
+		<script language='JavaScript'> 
+ function setAnswer6E7F4C(aform)
+ {;}
+
+
+			function selectVariant6E7F4C(n) {
+				for (i=1; i<=4; i++) {
+					element=document.getElementById('checkform6E7F4C').elements['answer'+i];
+					element.checked=(i==n);
+					var tr = element.parentNode.parentNode;
+					if (i==n) {						if (!tr.classList.contains('checked-distractor'))
+					        tr.classList.add('checked-distractor');
+			        } else {
+    					tr.classList.remove('checked-distractor');
+    	            }
+				}
+			}
+			</script>
+<TABLE WIDTH="100%" border='0' bgcolor='gray' cellspacing='1' cellpadding=2>
+  <TR><TD valign=top width=100% bgcolor="#FAFBCA" class='cell_0'><p class="Basis">Существует много способов (физических и химических) для
+  разделения смесей. На рисунке представлен один из физических способов
+  разделения смесей.</p>
+  <p class="Basis" align="center" style="text-align:center"><script language="JavaScript">ShowPictureQ("docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/0DA3C1001044A6D14D2E333B0F885319/innerimg0.gif","");</script></p>
+  <p class="Basis">Можно ли с помощью магнита разделить смесь медной и
+  железной стружек?</p></TD></TR>
+  <TR bgcolor="#FFFFFF"><TD>
+	  <TABLE WIDTH="100%" class='submit-outblock'>
+	  	<TR><TD class='varinats-block'><a name="variants"></a><br><div><table width="100%" cellpadding=3 class="distractors-table"><tr   class='active-distractor' onclick='selectVariant6E7F4C(1)'><td width=0><input type="radio" id="answer1"  name="answer" value="1" ></td><td width=0>&nbsp;<b>1)</b>&nbsp;</td><td width="100%" align=left><p class=MsoNormal><a name="_GoBack"></a>Можно, так как при одинаковом размере медные стружки более тяжёлые, и поэтому к магниту притянутся только железные.</p></td></tr><tr   class='active-distractor' onclick='selectVariant6E7F4C(2)'><td width=0><input type="radio" id="answer2"  name="answer" value="2" ></td><td width=0>&nbsp;<b>2)</b>&nbsp;</td><td width="100%" align=left><p class=MsoNormal><a name="_GoBack"></a>Можно, так как в магнитном поле магнита только железные стружки намагнитятся и притянутся к нему.</p></td></tr><tr   class='active-distractor' onclick='selectVariant6E7F4C(3)'><td width=0><input type="radio" id="answer3"  name="answer" value="3" ></td><td width=0>&nbsp;<b>3)</b>&nbsp;</td><td width="100%" align=left><p class=MsoNormal><a name="_GoBack"></a>Нельзя, так как в магнитном поле магнита все металлические стружки намагнитятся и притянутся к нему.</p></td></tr><tr   class='active-distractor' onclick='selectVariant6E7F4C(4)'><td width=0><input type="radio" id="answer4"  name="answer" value="4" ></td><td width=0>&nbsp;<b>4)</b>&nbsp;</td><td width="100%" align=left><p class=MsoNormal><a name="_GoBack"></a>Нельзя ответить однозначно, так как стружки могут намагнититься<br> по-разному.</p></td></tr></table></div><br></TD></TR>
+	  	<TR><TD class='submit-block'></TD></TR>
+	  </TABLE>
+  </TD></TR></TABLE>	</form>
+	<form name='chkcodeform'>
+			<input type='hidden' name='guid' value='0DA3C1001044A6D14D2E333B0F885319'>
+			<input type='hidden' name='answer' value="">
+			<input type='hidden' name='chkcode' value=''>
+		</form> </div> <div id='i6E7F4C'>
+    <div class="separator"></div>
+    <div class="task-header-panel">
+        <div class="info-button" onclick='this.parentNode.classList.toggle("show-info")'>i</div>
+        <div class="task-info-panel">
+            <div class="task-info-title">
+                <span>СВОЙСТВА ЗАДАНИЯ</span>
+                <span class="task-info-title-close-button" onclick='this.parentNode.parentNode.parentNode.classList.toggle("show-info")'></span>
+            </div>
+            <div class="task-info-content">
+                <table><tbody>
+                    <tr><td class="param-name">КЭС:</td><td class="param-row"><div>3.13 Магнитное поле постоянного магнита. Взаимодействие постоянных магнитов</div></td></tr>                                                                                <tr><td class="param-name">Тип ответа:</td><td>Выбор ответа из предложенных вариантов</td></tr>                                      </tbody></table>
+            </div>
+        </div>
+        <div class="id-text">Номер: <span class="canselect">6E7F4C</span></div>
+        <div class="favorite-button" title="Добавить в Избранное" onclick="changeFavour(this,'0DA3C1001044A6D14D2E333B0F885319')"></div>
+                         <div class="answer-panel">
+             <span class="status-title-text hidden-xs">Статус задания:</span>
+             <span class="task-status task-status-0">НЕ РЕШЕНО</span>
+             <span class="answer-button" onclick="checkButtonClick('checkform6E7F4C', setAnswer6E7F4C, this.parentNode)">Ответить</span>
+        </div>
+
+    </div>
+</div>	    <script type='text/javascript'>
+	        if (favQst.has("0DA3C1001044A6D14D2E333B0F885319"))
+	            toggleQFavour('i6E7F4C');
+	        if (solvedQst.has("0DA3C1001044A6D14D2E333B0F885319"))
+	            setQSolved('i6E7F4C', '1');
+	    </script>
+	     <div class="qblock" id='q315847'> 	    <div id="hint" class="hint" name="hint">Выберите правильный ответ.</div>
+	    		<form action='javascript:noAction()' name='checkform315847' id='checkform315847' method="get"		>
+		<input type="Hidden" name="guid" value="0E385F187056AEFC44031A825FDF9D44">
+		<script language='JavaScript'> 
+ function setAnswer315847(aform)
+ {;}
+
+
+			function selectVariant315847(n) {
+				for (i=1; i<=4; i++) {
+					element=document.getElementById('checkform315847').elements['answer'+i];
+					element.checked=(i==n);
+					var tr = element.parentNode.parentNode;
+					if (i==n) {						if (!tr.classList.contains('checked-distractor'))
+					        tr.classList.add('checked-distractor');
+			        } else {
+    					tr.classList.remove('checked-distractor');
+    	            }
+				}
+			}
+			</script>
+<TABLE WIDTH="100%" border='0' bgcolor='gray' cellspacing='1' cellpadding=2>
+  <TR><TD valign=top width=100% bgcolor="#FAFBCA" class='cell_0'>  <table class=MsoNormalTable border=0 cellspacing=0 cellpadding=0 align=right> <tr> <td width=241 valign=top> <p class=MsoNormal><script language='javascript'> ShowPictureQ('docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/0E385F187056AEFC44031A825FDF9D44/xs3qstsrc0E385F187056AEFC44031A825FDF9D44_3_1706788445.jpg');</script></p> <p class=MsoNormal>&nbsp;</p> </td> </tr> </table> <p class=MsoNormal>Для насаживания топора на топорище (рукоятку топора) по топорищу резко ударяют молотком (см. рисунок). Какое явление используют в данном случае?</p> <p class=MsoNormal align=center>&nbsp;</p> <p class=MsoNormal>&nbsp;</p> <p class=MsoNormal>&nbsp;</p>  </TD></TR>
+  <TR bgcolor="#FFFFFF"><TD>
+	  <TABLE WIDTH="100%" class='submit-outblock'>
+	  	<TR><TD class='varinats-block'><a name="variants"></a><br><div><table width="100%" cellpadding=3 class="distractors-table"><tr   class='active-distractor' onclick='selectVariant315847(1)'><td width=0><input type="radio" id="answer1"  name="answer" value="1" ></td><td width=0>&nbsp;<b>1)</b>&nbsp;</td><td width="100%" align=left><P class=Distractor><SPAN>колебания</SPAN></P></td></tr><tr   class='active-distractor' onclick='selectVariant315847(2)'><td width=0><input type="radio" id="answer2"  name="answer" value="2" ></td><td width=0>&nbsp;<b>2)</b>&nbsp;</td><td width="100%" align=left><P class=Distractor><SPAN>инерция</SPAN></P></td></tr><tr   class='active-distractor' onclick='selectVariant315847(3)'><td width=0><input type="radio" id="answer3"  name="answer" value="3" ></td><td width=0>&nbsp;<b>3)</b>&nbsp;</td><td width="100%" align=left><P class=Distractor><SPAN>реактивное движение</SPAN></P></td></tr><tr   class='active-distractor' onclick='selectVariant315847(4)'><td width=0><input type="radio" id="answer4"  name="answer" value="4" ></td><td width=0>&nbsp;<b>4)</b>&nbsp;</td><td width="100%" align=left><P class=Distractor><SPAN>сопротивление воздуха</SPAN></P></td></tr></table></div><br></TD></TR>
+	  	<TR><TD class='submit-block'></TD></TR>
+	  </TABLE>
+  </TD></TR></TABLE>	</form>
+	<form name='chkcodeform'>
+			<input type='hidden' name='guid' value='0E385F187056AEFC44031A825FDF9D44'>
+			<input type='hidden' name='answer' value="">
+			<input type='hidden' name='chkcode' value=''>
+		</form> </div> <div id='i315847'>
+    <div class="separator"></div>
+    <div class="task-header-panel">
+        <div class="info-button" onclick='this.parentNode.classList.toggle("show-info")'>i</div>
+        <div class="task-info-panel">
+            <div class="task-info-title">
+                <span>СВОЙСТВА ЗАДАНИЯ</span>
+                <span class="task-info-title-close-button" onclick='this.parentNode.parentNode.parentNode.classList.toggle("show-info")'></span>
+            </div>
+            <div class="task-info-content">
+                <table><tbody>
+                    <tr><td class="param-name">КЭС:</td><td class="param-row"><div>1.9 Явление инерции. Первый закон Ньютона.</div></td></tr>                                                                                <tr><td class="param-name">Тип ответа:</td><td>Выбор ответа из предложенных вариантов</td></tr>                                      </tbody></table>
+            </div>
+        </div>
+        <div class="id-text">Номер: <span class="canselect">315847</span></div>
+        <div class="favorite-button" title="Добавить в Избранное" onclick="changeFavour(this,'0E385F187056AEFC44031A825FDF9D44')"></div>
+                         <div class="answer-panel">
+             <span class="status-title-text hidden-xs">Статус задания:</span>
+             <span class="task-status task-status-0">НЕ РЕШЕНО</span>
+             <span class="answer-button" onclick="checkButtonClick('checkform315847', setAnswer315847, this.parentNode)">Ответить</span>
+        </div>
+
+    </div>
+</div>	    <script type='text/javascript'>
+	        if (favQst.has("0E385F187056AEFC44031A825FDF9D44"))
+	            toggleQFavour('i315847');
+	        if (solvedQst.has("0E385F187056AEFC44031A825FDF9D44"))
+	            setQSolved('i315847', '1');
+	    </script>
+	     <div class="qblock" id='q364F4e'> 	    <div id="hint" class="hint" name="hint">Выберите правильный ответ.</div>
+	    		<form action='javascript:noAction()' name='checkform364F4e' id='checkform364F4e' method="get"		>
+		<input type="Hidden" name="guid" value="0ec0d1e7c379e311b474001fc68344c9">
+		<script language='JavaScript'> 
+ function setAnswer364F4e(aform)
+ {;}
+
+
+			function selectVariant364F4e(n) {
+				for (i=1; i<=4; i++) {
+					element=document.getElementById('checkform364F4e').elements['answer'+i];
+					element.checked=(i==n);
+					var tr = element.parentNode.parentNode;
+					if (i==n) {						if (!tr.classList.contains('checked-distractor'))
+					        tr.classList.add('checked-distractor');
+			        } else {
+    					tr.classList.remove('checked-distractor');
+    	            }
+				}
+			}
+			</script>
+<TABLE WIDTH="100%" border='0' bgcolor='gray' cellspacing='1' cellpadding=2>
+  <TR><TD valign=top width=100% bgcolor="#FAFBCA" class='cell_0'>  <p class=MsoNormal>Запишите результат измерения атмосферного давления с помощью барометра-анероида (см. рисунок), учитывая, что абсолютная погрешность измерения равна цене деления.</p> <p class=MsoNormal><span>&nbsp;</span></p> <p class=MsoNormal align=center><script language='javascript'> ShowPictureQ('docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/0ec0d1e7c379e311b474001fc68344c9/xs3qstsrc0ec0d1e7c379e311b474001fc68344c9_4_1737723834.jpg');</script></p>  </TD></TR>
+  <TR bgcolor="#FFFFFF"><TD>
+	  <TABLE WIDTH="100%" class='submit-outblock'>
+	  	<TR><TD class='varinats-block'><a name="variants"></a><br><div><table width="100%" cellpadding=3 class="distractors-table"><tr   class='active-distractor' onclick='selectVariant364F4e(1)'><td width=0><input type="radio" id="answer1"  name="answer" value="1" ></td><td width=0>&nbsp;<b>1)</b>&nbsp;</td><td width="100%" align=left><p class="MsoNormal">(750 &plusmn; 5) мм рт. ст.<span></span></p></td></tr><tr   class='active-distractor' onclick='selectVariant364F4e(2)'><td width=0><input type="radio" id="answer2"  name="answer" value="2" ></td><td width=0>&nbsp;<b>2)</b>&nbsp;</td><td width="100%" align=left><p class="MsoNormal">(755 &plusmn; 1) мм рт. ст<span></span></p></td></tr><tr   class='active-distractor' onclick='selectVariant364F4e(3)'><td width=0><input type="radio" id="answer3"  name="answer" value="3" ></td><td width=0>&nbsp;<b>3)</b>&nbsp;</td><td width="100%" align=left><p class="MsoNormal">(107 &plusmn; 1) мм рт. ст<span></span></p></td></tr><tr   class='active-distractor' onclick='selectVariant364F4e(4)'><td width=0><input type="radio" id="answer4"  name="answer" value="4" ></td><td width=0>&nbsp;<b>4)</b>&nbsp;</td><td width="100%" align=left><p class="MsoNormal">(100,7 &plusmn; 0,1) мм рт. ст.<span></span></p></td></tr></table></div><br></TD></TR>
+	  	<TR><TD class='submit-block'></TD></TR>
+	  </TABLE>
+  </TD></TR></TABLE>	</form>
+	<form name='chkcodeform'>
+			<input type='hidden' name='guid' value='0ec0d1e7c379e311b474001fc68344c9'>
+			<input type='hidden' name='answer' value="">
+			<input type='hidden' name='chkcode' value=''>
+		</form> </div> <div id='i364F4e'>
+    <div class="separator"></div>
+    <div class="task-header-panel">
+        <div class="info-button" onclick='this.parentNode.classList.toggle("show-info")'>i</div>
+        <div class="task-info-panel">
+            <div class="task-info-title">
+                <span>СВОЙСТВА ЗАДАНИЯ</span>
+                <span class="task-info-title-close-button" onclick='this.parentNode.parentNode.parentNode.classList.toggle("show-info")'></span>
+            </div>
+            <div class="task-info-content">
+                <table><tbody>
+                    <tr><td class="param-name">КЭС:</td><td class="param-row"><div>1 МЕХАНИЧЕСКИЕ ЯВЛЕНИЯ</div></td></tr>                                                                                <tr><td class="param-name">Тип ответа:</td><td>Выбор ответа из предложенных вариантов</td></tr>                                      </tbody></table>
+            </div>
+        </div>
+        <div class="id-text">Номер: <span class="canselect">364F4e</span></div>
+        <div class="favorite-button" title="Добавить в Избранное" onclick="changeFavour(this,'0ec0d1e7c379e311b474001fc68344c9')"></div>
+                         <div class="answer-panel">
+             <span class="status-title-text hidden-xs">Статус задания:</span>
+             <span class="task-status task-status-0">НЕ РЕШЕНО</span>
+             <span class="answer-button" onclick="checkButtonClick('checkform364F4e', setAnswer364F4e, this.parentNode)">Ответить</span>
+        </div>
+
+    </div>
+</div>	    <script type='text/javascript'>
+	        if (favQst.has("0ec0d1e7c379e311b474001fc68344c9"))
+	            toggleQFavour('i364F4e');
+	        if (solvedQst.has("0ec0d1e7c379e311b474001fc68344c9"))
+	            setQSolved('i364F4e', '1');
+	    </script>
+	     <div class="qblock" id='q884544'> 	    <div id="hint" class="hint" name="hint">Выберите правильный ответ.</div>
+	    		<form action='javascript:noAction()' name='checkform884544' id='checkform884544' method="get"		>
+		<input type="Hidden" name="guid" value="0F00F8DF28869330484E69E0C02B7577">
+		<script language='JavaScript'> 
+ function setAnswer884544(aform)
+ {;}
+
+
+			function selectVariant884544(n) {
+				for (i=1; i<=4; i++) {
+					element=document.getElementById('checkform884544').elements['answer'+i];
+					element.checked=(i==n);
+					var tr = element.parentNode.parentNode;
+					if (i==n) {						if (!tr.classList.contains('checked-distractor'))
+					        tr.classList.add('checked-distractor');
+			        } else {
+    					tr.classList.remove('checked-distractor');
+    	            }
+				}
+			}
+			</script>
+<TABLE WIDTH="100%" border='0' bgcolor='gray' cellspacing='1' cellpadding=2>
+  <TR><TD valign=top width=100% bgcolor="#FAFBCA" class='cell_0'>  <p class=MsoNormal>В теплоизолированной картонной трубке длиной 1 м находится небольшое количество свинцовой дроби. Трубку в вертикальной плоскости переворачивают <i><span lang=EN-US>n</span></i> раз из одного вертикального положения в другое (переворачивают на 180°). Дробь падает и нагревается. Если такой опыт провести с алюминиевой дробью той же массы, то повышение температуры у&nbsp;алюминиевой дроби будет примерно в 7 раз меньше, чем у свинцовой. С&nbsp;чем это связано?</p>  </TD></TR>
+  <TR bgcolor="#FFFFFF"><TD>
+	  <TABLE WIDTH="100%" class='submit-outblock'>
+	  	<TR><TD class='varinats-block'><a name="variants"></a><br><div><table width="100%" cellpadding=3 class="distractors-table"><tr   class='active-distractor' onclick='selectVariant884544(1)'><td width=0><input type="radio" id="answer1"  name="answer" value="1" ></td><td width=0>&nbsp;<b>1)</b>&nbsp;</td><td width="100%" align=left><p class="Distractor">Плотность свинца больше плотности алюминия.</p></td></tr><tr   class='active-distractor' onclick='selectVariant884544(2)'><td width=0><input type="radio" id="answer2"  name="answer" value="2" ></td><td width=0>&nbsp;<b>2)</b>&nbsp;</td><td width="100%" align=left><p class=MsoNormal>Удельная теплоёмкость свинца меньше удельной теплоёмкости алюминия.</p></td></tr><tr   class='active-distractor' onclick='selectVariant884544(3)'><td width=0><input type="radio" id="answer3"  name="answer" value="3" ></td><td width=0>&nbsp;<b>3)</b>&nbsp;</td><td width="100%" align=left><p class="Distractor">Теплопроводность свинца больше теплопроводности алюминия. </p></td></tr><tr   class='active-distractor' onclick='selectVariant884544(4)'><td width=0><input type="radio" id="answer4"  name="answer" value="4" ></td><td width=0>&nbsp;<b>4)</b>&nbsp;</td><td width="100%" align=left><p class="Distractor">Масса свинцовой дроби больше.</p></td></tr></table></div><br></TD></TR>
+	  	<TR><TD class='submit-block'></TD></TR>
+	  </TABLE>
+  </TD></TR></TABLE>	</form>
+	<form name='chkcodeform'>
+			<input type='hidden' name='guid' value='0F00F8DF28869330484E69E0C02B7577'>
+			<input type='hidden' name='answer' value="">
+			<input type='hidden' name='chkcode' value=''>
+		</form> </div> <div id='i884544'>
+    <div class="separator"></div>
+    <div class="task-header-panel">
+        <div class="info-button" onclick='this.parentNode.classList.toggle("show-info")'>i</div>
+        <div class="task-info-panel">
+            <div class="task-info-title">
+                <span>СВОЙСТВА ЗАДАНИЯ</span>
+                <span class="task-info-title-close-button" onclick='this.parentNode.parentNode.parentNode.classList.toggle("show-info")'></span>
+            </div>
+            <div class="task-info-content">
+                <table><tbody>
+                    <tr><td class="param-name">КЭС:</td><td class="param-row"><div>2.8 Нагревание и охлаждение тел. Количество теплоты. Удельная теплоёмкость:</div></td></tr>                                                                                <tr><td class="param-name">Тип ответа:</td><td>Выбор ответа из предложенных вариантов</td></tr>                                      </tbody></table>
+            </div>
+        </div>
+        <div class="id-text">Номер: <span class="canselect">884544</span></div>
+        <div class="favorite-button" title="Добавить в Избранное" onclick="changeFavour(this,'0F00F8DF28869330484E69E0C02B7577')"></div>
+                         <div class="answer-panel">
+             <span class="status-title-text hidden-xs">Статус задания:</span>
+             <span class="task-status task-status-0">НЕ РЕШЕНО</span>
+             <span class="answer-button" onclick="checkButtonClick('checkform884544', setAnswer884544, this.parentNode)">Ответить</span>
+        </div>
+
+    </div>
+</div>	    <script type='text/javascript'>
+	        if (favQst.has("0F00F8DF28869330484E69E0C02B7577"))
+	            toggleQFavour('i884544');
+	        if (solvedQst.has("0F00F8DF28869330484E69E0C02B7577"))
+	            setQSolved('i884544', '1');
+	    </script>
+	     <div class="qblock" id='q439EF7'> 	    <div id="hint" class="hint" name="hint">Выберите правильный ответ.</div>
+	    		<form action='javascript:noAction()' name='checkform439EF7' id='checkform439EF7' method="get"		>
+		<input type="Hidden" name="guid" value="103BEC3C4733BD234515BBB3B64237FA">
+		<script language='JavaScript'> 
+ function setAnswer439EF7(aform)
+ {;}
+
+
+			function selectVariant439EF7(n) {
+				for (i=1; i<=4; i++) {
+					element=document.getElementById('checkform439EF7').elements['answer'+i];
+					element.checked=(i==n);
+					var tr = element.parentNode.parentNode;
+					if (i==n) {						if (!tr.classList.contains('checked-distractor'))
+					        tr.classList.add('checked-distractor');
+			        } else {
+    					tr.classList.remove('checked-distractor');
+    	            }
+				}
+			}
+			</script>
+<TABLE WIDTH="100%" border='0' bgcolor='gray' cellspacing='1' cellpadding=2>
+  <TR><TD valign=top width=100% bgcolor="#FAFBCA" class='cell_0'>  <table class="MsoTableGrid" border="0" cellspacing="0" cellpadding="0" align="right"> <tr> <td width="268" valign="top"> <p class="MsoNormal" ><script language='javascript'> ShowPictureQ('docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/103BEC3C4733BD234515BBB3B64237FA/xs3qstsrc7F6C30971D9091524C90E9B309CC76F7_1_1616499080.gif');</script></p> </td> </tr> </table> <p class="MsoNormal">На горлышко банки устанавливают бумажное кольцо, на которое кладут небольшой грузик. При помощи карандаша кольцо резко выбивают в сторону. При этом грузик падает в банку (см.&nbsp;рисунок). Какое явление демонстрирует данный опыт?</p> <p class="MsoNormal">&nbsp;</p> <p class="MsoNormal">&nbsp;</p>  </TD></TR>
+  <TR bgcolor="#FFFFFF"><TD>
+	  <TABLE WIDTH="100%" class='submit-outblock'>
+	  	<TR><TD class='varinats-block'><a name="variants"></a><br><div><table width="100%" cellpadding=3 class="distractors-table"><tr   class='active-distractor' onclick='selectVariant439EF7(1)'><td width=0><input type="radio" id="answer1"  name="answer" value="1" ></td><td width=0>&nbsp;<b>1)</b>&nbsp;</td><td width="100%" align=left><P class=Distractor><SPAN>колебания</SPAN></P></td></tr><tr   class='active-distractor' onclick='selectVariant439EF7(2)'><td width=0><input type="radio" id="answer2"  name="answer" value="2" ></td><td width=0>&nbsp;<b>2)</b>&nbsp;</td><td width="100%" align=left><P class=Distractor><SPAN>инерция</SPAN></P></td></tr><tr   class='active-distractor' onclick='selectVariant439EF7(3)'><td width=0><input type="radio" id="answer3"  name="answer" value="3" ></td><td width=0>&nbsp;<b>3)</b>&nbsp;</td><td width="100%" align=left><P class=Distractor><SPAN>реактивное движение</SPAN></P></td></tr><tr   class='active-distractor' onclick='selectVariant439EF7(4)'><td width=0><input type="radio" id="answer4"  name="answer" value="4" ></td><td width=0>&nbsp;<b>4)</b>&nbsp;</td><td width="100%" align=left><P class=Distractor><SPAN>сопротивление воздуха</SPAN></P></td></tr></table></div><br></TD></TR>
+	  	<TR><TD class='submit-block'></TD></TR>
+	  </TABLE>
+  </TD></TR></TABLE>	</form>
+	<form name='chkcodeform'>
+			<input type='hidden' name='guid' value='103BEC3C4733BD234515BBB3B64237FA'>
+			<input type='hidden' name='answer' value="">
+			<input type='hidden' name='chkcode' value=''>
+		</form> </div> <div id='i439EF7'>
+    <div class="separator"></div>
+    <div class="task-header-panel">
+        <div class="info-button" onclick='this.parentNode.classList.toggle("show-info")'>i</div>
+        <div class="task-info-panel">
+            <div class="task-info-title">
+                <span>СВОЙСТВА ЗАДАНИЯ</span>
+                <span class="task-info-title-close-button" onclick='this.parentNode.parentNode.parentNode.classList.toggle("show-info")'></span>
+            </div>
+            <div class="task-info-content">
+                <table><tbody>
+                    <tr><td class="param-name">КЭС:</td><td class="param-row"><div>1.9 Явление инерции. Первый закон Ньютона.</div></td></tr>                                                                                <tr><td class="param-name">Тип ответа:</td><td>Выбор ответа из предложенных вариантов</td></tr>                                      </tbody></table>
+            </div>
+        </div>
+        <div class="id-text">Номер: <span class="canselect">439EF7</span></div>
+        <div class="favorite-button" title="Добавить в Избранное" onclick="changeFavour(this,'103BEC3C4733BD234515BBB3B64237FA')"></div>
+                         <div class="answer-panel">
+             <span class="status-title-text hidden-xs">Статус задания:</span>
+             <span class="task-status task-status-0">НЕ РЕШЕНО</span>
+             <span class="answer-button" onclick="checkButtonClick('checkform439EF7', setAnswer439EF7, this.parentNode)">Ответить</span>
+        </div>
+
+    </div>
+</div>	    <script type='text/javascript'>
+	        if (favQst.has("103BEC3C4733BD234515BBB3B64237FA"))
+	            toggleQFavour('i439EF7');
+	        if (solvedQst.has("103BEC3C4733BD234515BBB3B64237FA"))
+	            setQSolved('i439EF7', '1');
+	    </script>
+	    
+<div id='bottom_marker'></div>
+
+<script type='text/javascript'>
+function setSize() {  if (window.parent) {
+    window.parent.setQCount(193);
+    //var rect = document.body.getBoundingClientRect();
+    //window.parent.setContainerSize(rect.bottom - rect.top);
+    //window.parent.setContainerSize(Math.max(
+    //      document.body.offsetHeight, document.documentElement.offsetHeight,
+    //      document.body.clientHeight, document.documentElement.clientHeight)
+    //);
+    resizeContainer();
+  }
+}
+
+var cWidth = document.body.offsetWidth;
+
+function resizeContainer(){
+    var rect = document.getElementById('bottom_marker').getBoundingClientRect(); //document.body.lastChild.getBoundingClientRect();
+    window.parent.setContainerSize(rect.bottom);}
+
+function windowResize() {
+    if (cWidth != document.body.offsetWidth) {    	cWidth = document.body.offsetWidth;
+    	resizeContainer();
+    }}
+
+if (window.parent) {
+    window.parent.setQCount(193, 1, 10);
+    
+    if (MathJax) {
+        MathJax.Hub.Register.StartupHook("End",function () { setSize(); setTimeout(resizeContainer, 1000) });
+    }
+
+	if (window.addEventListener)
+        window.addEventListener('resize', windowResize);
+    else if (window.attachEvent)
+        window.attachEvent('onresize', windowResize);
+}
+
+</script>
+<SCRIPT language=JavaScript src="../../lib/bdetect.js" type=text/javascript></SCRIPT>
+
+<script language='JavaScript'>
+var crtm="1778961280";
+function SubmitForm(aform,pgname)
+{
+var aEl = document.createElement('input');
+if (!browser.isMac || !browser.isIE)
+  aEl.type = 'hidden';
+aEl.style.display = 'none';
+aEl.name = 'crtm';
+aEl.value = crtm;
+aform.appendChild(aEl);
+aform.action=pgname;
+aform.submit();
+
+}
+function GetPageName(pgname,extparams){
+if (pgname=='') pgname='/bank/questions.php';
+if (extparams=='')
+	pgname=pgname+"?crtm="+crtm;
+else	pgname=pgname+"?crtm="+crtm+"&"+extparams;
+return pgname;}
+function ShowPage(pgname,extparams,wndname,wndparam){
+if (wndname=='') {
+
+  location.href=GetPageName(pgname,extparams);
+
+  }
+  else
+ {if (wndparam=='')
+wnd=window.open(GetPageName(pgname,extparams),wndname);
+else wnd=window.open(GetPageName(pgname,extparams),wndname,wndparam);
+wnd.focus();}
+}
+</script>
+<script language='javascript'>
+                function onXS3DocumectLoad() {setSize();
+ }
+
+		if (window.addEventListener)
+            window.addEventListener('load', onXS3DocumectLoad);
+        else if (window.attachEvent)
+            window.attachEvent('onload', onXS3DocumectLoad);
+        else
+            window.onload = onXS3DocumectLoad;
+ </script><script language='javascript'>
+                function onXS3DocumectUnload(e) {
+			    	document.cookie = "md_auto=qprint; path=/; SameSite=Lax";
+			   		//return false;
+		    }
+		if (window.addEventListener)
+            window.addEventListener('beforeunload', onXS3DocumectUnload);
+        else if (window.attachEvent)
+            window.attachEvent('onbeforeunload', onXS3DocumectUnload);
+        else
+            window.onbeforeunload = onXS3DocumectUnload;
+        </script></body>
+</html>

@@ -1,0 +1,158 @@
+[
+  {
+    "short_id": "6E7F4C",
+    "guid": "0DA3C1001044A6D14D2E333B0F885319",
+    "image_paths": [
+      "images/0DA3C1001044A6D14D2E333B0F885319/innerimg0.gif"
+    ],
+    "method_used": "html_inline_img",
+    "why_needed": "missing_image"
+  },
+  {
+    "short_id": "A43B73",
+    "guid": "39EE048F4C6C9A7E4D8A590E0F0A7AE9",
+    "image_paths": [
+      "images/39EE048F4C6C9A7E4D8A590E0F0A7AE9/innerimg0.gif"
+    ],
+    "method_used": "html_inline_img",
+    "why_needed": "missing_image"
+  },
+  {
+    "short_id": "EA8EBC",
+    "guid": "4CAF9C09C50DAF564FE8B9F4498EFE5C",
+    "image_paths": [
+      "images/4CAF9C09C50DAF564FE8B9F4498EFE5C/innerimg0.gif"
+    ],
+    "method_used": "html_inline_img",
+    "why_needed": "missing_image"
+  },
+  {
+    "short_id": "FECCD5",
+    "guid": "718ACA640F67A41D47BFBE5B5F6C720B",
+    "image_paths": [
+      "images/718ACA640F67A41D47BFBE5B5F6C720B/innerimg0.jpg"
+    ],
+    "method_used": "html_inline_img",
+    "why_needed": "missing_image"
+  },
+  {
+    "short_id": "5E1F99",
+    "guid": "B8B5C1561481A06E4A088689143384BB",
+    "image_paths": [
+      "images/B8B5C1561481A06E4A088689143384BB/innerimg0.gif"
+    ],
+    "method_used": "html_inline_img",
+    "why_needed": "missing_image"
+  },
+  {
+    "short_id": "DAC30E",
+    "guid": "27CA9E183881A6074819513E289EF473",
+    "image_paths": [
+      "images/27CA9E183881A6074819513E289EF473/innerimg0.gif"
+    ],
+    "method_used": "html_inline_img",
+    "why_needed": "missing_image"
+  },
+  {
+    "short_id": "658302",
+    "guid": "2D6F8E8D28AD977A49A5B18451771646",
+    "image_paths": [
+      "images/2D6F8E8D28AD977A49A5B18451771646/innerimg0.gif"
+    ],
+    "method_used": "html_inline_img",
+    "why_needed": "missing_image"
+  },
+  {
+    "short_id": "D5C97B",
+    "guid": "374A8BD75357BA4F415FDDE3353CA554",
+    "image_paths": [
+      "images/374A8BD75357BA4F415FDDE3353CA554/innerimg0.gif"
+    ],
+    "method_used": "html_inline_img",
+    "why_needed": "missing_image"
+  },
+  {
+    "short_id": "2321A3",
+    "guid": "96E6E5FCB786B22846F461C2177E7F2A",
+    "image_paths": [
+      "images/96E6E5FCB786B22846F461C2177E7F2A/innerimg0.gif"
+    ],
+    "method_used": "html_inline_img",
+    "why_needed": "missing_image"
+  },
+  {
+    "short_id": "BF2B8D",
+    "guid": "F47614D2BB3EA4AA4CC83BE070A1EF80",
+    "image_paths": [
+      "images/F47614D2BB3EA4AA4CC83BE070A1EF80/innerimg0.gif",
+      "images/F47614D2BB3EA4AA4CC83BE070A1EF80/innerimg1.gif"
+    ],
+    "method_used": "html_inline_img",
+    "why_needed": "missing_image"
+  },
+  {
+    "short_id": "59A4F0",
+    "guid": "1829B07BDDA6B0FC41FA9BDB65599760",
+    "image_paths": [
+      "images/1829B07BDDA6B0FC41FA9BDB65599760/xs3docsrc385A8E27649DB53E43CA5E8812DEDB56_12_1737710849.png"
+    ],
+    "method_used": "fetch_by_sid_qid",
+    "why_needed": "missing_image"
+  },
+  {
+    "short_id": "0B8B06",
+    "guid": "22DF4498BF11BB8F41DBD808C4075A41",
+    "image_paths": [
+      "images/22DF4498BF11BB8F41DBD808C4075A41/xs3docsrc45C1E9BA91B7AE78498EA31291986FA8_9_1737709083.jpg"
+    ],
+    "method_used": "fetch_by_sid_qid",
+    "why_needed": "missing_image"
+  },
+  {
+    "short_id": "F6571B",
+    "guid": "5148D3BAE02086DC4945D3CFDB314D69",
+    "image_paths": [
+      "images/5148D3BAE02086DC4945D3CFDB314D69/xs3docsrc55568AF36628BC504A05830E8CAC91CA_9_1737722609.jpg"
+    ],
+    "method_used": "fetch_by_sid_qid",
+    "why_needed": "missing_image"
+  },
+  {
+    "short_id": "DDDA91",
+    "guid": "B75779D136F6A6744B39399CE4009B7A",
+    "image_paths": [
+      "images/B75779D136F6A6744B39399CE4009B7A/xs3docsrc5E54568C5E2B88054936F55876FF01D4_11_1737702945.png"
+    ],
+    "method_used": "fetch_by_sid_qid",
+    "why_needed": "missing_image"
+  },
+  {
+    "short_id": "C334D1",
+    "guid": "7A5EE03A1D0F8660477DDADE9FB8E05E",
+    "image_paths": [
+      "images/7A5EE03A1D0F8660477DDADE9FB8E05E/xs3docsrc5EC983CDE473998A4B064AECFFF3F605_9_1737722653.jpg"
+    ],
+    "method_used": "fetch_by_sid_qid",
+    "why_needed": "missing_image"
+  },
+  {
+    "short_id": "95BABF",
+    "guid": "4B148913006C91444E3D012824833EFC",
+    "image_paths": [
+      "images/4B148913006C91444E3D012824833EFC/xs3docsrc8A0D4B7797439BFB4DA478FDFA4E8AB9_11_1737707593.png",
+      "images/4B148913006C91444E3D012824833EFC/xs3docsrc8A0D4B7797439BFB4DA478FDFA4E8AB9_12_1737707593.png"
+    ],
+    "method_used": "fetch_by_sid_qid",
+    "why_needed": "missing_image"
+  },
+  {
+    "short_id": "19BA45",
+    "guid": "0584B953530AAF4B4C6A22EECE523756",
+    "image_paths": [
+      "images/0584B953530AAF4B4C6A22EECE523756/xs3docsrcB7D2D74E5546BC554A4CC2E71744EC5B_4_1737722590.jpg",
+      "images/0584B953530AAF4B4C6A22EECE523756/xs3docsrcB7D2D74E5546BC554A4CC2E71744EC5B_5_1737722590.jpg"
+    ],
+    "method_used": "fetch_by_sid_qid",
+    "why_needed": "missing_image"
+  }
+]

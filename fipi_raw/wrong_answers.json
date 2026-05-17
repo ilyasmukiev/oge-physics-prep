@@ -1,0 +1,2096 @@
+[
+  {
+    "short_id": "81A1C7",
+    "guid": "AF39551C5C66971E439422807672F6D5",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "1.1",
+      "1.2"
+    ],
+    "kes_topics": [
+      "1.1 Механическое движение. Материальная точка. Система отсчёта. Относительность движения",
+      "1.2 Равномерное и неравномерное движение. Средняя скорость. Формула для вычисления средней скорости:"
+    ],
+    "section_names": [
+      "Механические явления"
+    ],
+    "agent_answer_raw": "0,01 м/с",
+    "variants_count": 1,
+    "source_batch": "batch_p1_01_solved.json",
+    "candidates": [
+      "0.01",
+      "0,01"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "0.01",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "B0FC45",
+    "guid": "04812AE43ED49BB54F13B41BD5A197DB",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "1.1",
+      "1.2"
+    ],
+    "kes_topics": [
+      "1.1 Механическое движение. Материальная точка. Система отсчёта. Относительность движения",
+      "1.2 Равномерное и неравномерное движение. Средняя скорость. Формула для вычисления средней скорости:"
+    ],
+    "section_names": [
+      "Механические явления"
+    ],
+    "agent_answer_raw": "5 м",
+    "variants_count": 1,
+    "source_batch": "batch_p1_08_solved.json",
+    "candidates": [
+      "5"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "5",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "76A9B4",
+    "guid": "4309DB1824CEA3594485B5DB9BFD1437",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "1.10"
+    ],
+    "kes_topics": [
+      "1.10 Второй закон Ньютона. Сонаправленность вектора ускорения тела и вектора силы, действующей на тело"
+    ],
+    "section_names": [
+      "Механические явления"
+    ],
+    "agent_answer_raw": "3",
+    "variants_count": 1,
+    "source_batch": "batch_p1_06_solved.json",
+    "candidates": [
+      "3"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "3",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "D5C97B",
+    "guid": "374A8BD75357BA4F415FDDE3353CA554",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "1.12"
+    ],
+    "kes_topics": [
+      "1.12 Трение покоя и трение скольжения. Формула для вычисления модуля силы трения скольжения."
+    ],
+    "section_names": [
+      "Механические явления"
+    ],
+    "agent_answer_raw": "0,2",
+    "variants_count": 1,
+    "source_batch": "batch_p1_02_solved.json",
+    "candidates": [
+      "0.2",
+      "0,2"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "0.2",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "A83ADB",
+    "guid": "794EF9BDAE0AA76A4D6A400BD60086AD",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "1.13"
+    ],
+    "kes_topics": [
+      "1.13 Деформация тела. Упругие и неупругие деформации. Закон упругой деформации (закон Гука):"
+    ],
+    "section_names": [
+      "Механические явления"
+    ],
+    "agent_answer_raw": "667 Н/м",
+    "variants_count": 1,
+    "source_batch": "batch_p1_01_solved.json",
+    "candidates": [
+      "667"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "667",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "F30512",
+    "guid": "5162E843E800863E4D4D1415ED03BCDC",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "1.13"
+    ],
+    "kes_topics": [
+      "1.13 Деформация тела. Упругие и неупругие деформации. Закон упругой деформации (закон Гука):"
+    ],
+    "section_names": [
+      "Механические явления"
+    ],
+    "agent_answer_raw": "500",
+    "variants_count": 1,
+    "source_batch": "batch_p1_04_solved.json",
+    "candidates": [
+      "500"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "500",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "78675F",
+    "guid": "831DF3BAAE8C97D34F5755AB693F7192",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "1.13"
+    ],
+    "kes_topics": [
+      "1.13 Деформация тела. Упругие и неупругие деформации. Закон упругой деформации (закон Гука):"
+    ],
+    "section_names": [
+      "Механические явления"
+    ],
+    "agent_answer_raw": "0,2 Н",
+    "variants_count": 1,
+    "source_batch": "batch_p1_08_solved.json",
+    "candidates": [
+      "0.2",
+      "0,2"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "0.2",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "AA8F40",
+    "guid": "092F91EE04ADA9EB4E0BD3CBB492FB94",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "1.18"
+    ],
+    "kes_topics": [
+      "1.18 Кинетическая и потенциальная энергия. Формула для вычисления кинетической энергии. Теорема о кинетической энергии. Формула для вычисления потенциальной энергии тела, поднятого над Землёй."
+    ],
+    "section_names": [
+      "Механические явления"
+    ],
+    "agent_answer_raw": "3,6 Дж",
+    "variants_count": 1,
+    "source_batch": "batch_p1_03_solved.json",
+    "candidates": [
+      "3.6",
+      "3,6"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "3.6",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "E7C6F2",
+    "guid": "1C6A3D9A621EA5DA415E1F613E6E3743",
+    "answer_type": "Расстановка терминов",
+    "kes_codes": [
+      "1.19"
+    ],
+    "kes_topics": [
+      "1.19 Механическая энергия. Закон сохранения механической энергии. Формула для закона сохранения механической энергии в отсутствие сил трения. Превращение механической энергии при наличии силы трения"
+    ],
+    "section_names": [
+      "Механические явления"
+    ],
+    "agent_answer_raw": "2256",
+    "variants_count": 1,
+    "source_batch": "batch_p1_04_solved.json",
+    "candidates": [
+      "2256",
+      "2 2 5 6"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "2256",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "75A6B6",
+    "guid": "43D98D254117A8524183A8D21DDA4A52",
+    "answer_type": "Расстановка терминов",
+    "kes_codes": [
+      "1.19"
+    ],
+    "kes_topics": [
+      "1.19 Механическая энергия. Закон сохранения механической энергии. Формула для закона сохранения механической энергии в отсутствие сил трения. Превращение механической энергии при наличии силы трения"
+    ],
+    "section_names": [
+      "Механические явления"
+    ],
+    "agent_answer_raw": "3365",
+    "variants_count": 1,
+    "source_batch": "batch_p1_07_solved.json",
+    "candidates": [
+      "3365",
+      "3 3 6 5"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "3365",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "50D772",
+    "guid": "38672348C8AAB65543DDD27B142901AC",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "1.21"
+    ],
+    "kes_topics": [
+      "1.21 Давление твёрдого тела. Формула для вычисления давления твёрдого тела. Давление газа. Атмосферное давление. Гидростатическое давление внутри жидкости. Формула для вычисления давления внутри жидкости:"
+    ],
+    "section_names": [
+      "Механические явления"
+    ],
+    "agent_answer_raw": "2 раза",
+    "variants_count": 1,
+    "source_batch": "batch_p1_01_solved.json",
+    "candidates": [
+      "2"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "2",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "1BE1BE",
+    "guid": "45CC459297D3BBAD4264DC0137741DD8",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "1.21"
+    ],
+    "kes_topics": [
+      "1.21 Давление твёрдого тела. Формула для вычисления давления твёрдого тела. Давление газа. Атмосферное давление. Гидростатическое давление внутри жидкости. Формула для вычисления давления внутри жидкости:"
+    ],
+    "section_names": [
+      "Механические явления"
+    ],
+    "agent_answer_raw": "31",
+    "variants_count": 1,
+    "source_batch": "batch_p1_04_solved.json",
+    "candidates": [
+      "31"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "31",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "290412",
+    "guid": "5662B0002186AFB34EDA70FB28D60E20",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "1.21"
+    ],
+    "kes_topics": [
+      "1.21 Давление твёрдого тела. Формула для вычисления давления твёрдого тела. Давление газа. Атмосферное давление. Гидростатическое давление внутри жидкости. Формула для вычисления давления внутри жидкости:"
+    ],
+    "section_names": [
+      "Механические явления"
+    ],
+    "agent_answer_raw": "960 мм рт. ст.",
+    "variants_count": 1,
+    "source_batch": "batch_p1_05_solved.json",
+    "candidates": [
+      "960"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "960",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "6EE170",
+    "guid": "3D2CC58EE0F4803740C2C314D39D41EC",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "1.21"
+    ],
+    "kes_topics": [
+      "1.21 Давление твёрдого тела. Формула для вычисления давления твёрдого тела. Давление газа. Атмосферное давление. Гидростатическое давление внутри жидкости. Формула для вычисления давления внутри жидкости:"
+    ],
+    "section_names": [
+      "Механические явления"
+    ],
+    "agent_answer_raw": "4",
+    "variants_count": 1,
+    "source_batch": "batch_p1_06_solved.json",
+    "candidates": [
+      "4"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "4",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "12F090",
+    "guid": "B5216287316383D549749A42437EB0DB",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "1.21"
+    ],
+    "kes_topics": [
+      "1.21 Давление твёрдого тела. Формула для вычисления давления твёрдого тела. Давление газа. Атмосферное давление. Гидростатическое давление внутри жидкости. Формула для вычисления давления внутри жидкости:"
+    ],
+    "section_names": [
+      "Механические явления"
+    ],
+    "agent_answer_raw": "880 мм рт. ст",
+    "variants_count": 1,
+    "source_batch": "batch_p1_07_solved.json",
+    "candidates": [
+      "880"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "880",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "43CC02",
+    "guid": "206AEA43E5698FB3449ABDB8DACA4F38",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "1.21"
+    ],
+    "kes_topics": [
+      "1.21 Давление твёрдого тела. Формула для вычисления давления твёрдого тела. Давление газа. Атмосферное давление. Гидростатическое давление внутри жидкости. Формула для вычисления давления внутри жидкости:"
+    ],
+    "section_names": [
+      "Механические явления"
+    ],
+    "agent_answer_raw": "33",
+    "variants_count": 1,
+    "source_batch": "batch_p1_08_solved.json",
+    "candidates": [
+      "33"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "33",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "48F625",
+    "guid": "6081FD862C8C8774437F7B47C25575C2",
+    "answer_type": "Расстановка терминов",
+    "kes_codes": [
+      "1.23"
+    ],
+    "kes_topics": [
+      "1.23 Закон Архимеда. Формула для определения выталкивающей силы, действующей на тело, погружённое в жидкость или газ. Условие плавания тела. Плавание судов и воздухоплавание"
+    ],
+    "section_names": [
+      "Механические явления"
+    ],
+    "agent_answer_raw": "2657",
+    "variants_count": 1,
+    "source_batch": "batch_p1_06_solved.json",
+    "candidates": [
+      "2657",
+      "2 6 5 7"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "2657",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "D8CF39",
+    "guid": "E7BAF144DEC0B85042F3199379E801B2",
+    "answer_type": "Расстановка терминов",
+    "kes_codes": [
+      "1.23"
+    ],
+    "kes_topics": [
+      "1.23 Закон Архимеда. Формула для определения выталкивающей силы, действующей на тело, погружённое в жидкость или газ. Условие плавания тела. Плавание судов и воздухоплавание"
+    ],
+    "section_names": [
+      "Механические явления"
+    ],
+    "agent_answer_raw": "2447",
+    "variants_count": 1,
+    "source_batch": "batch_p1_07_solved.json",
+    "candidates": [
+      "2447",
+      "2 4 4 7"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "2447",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "37F4D7",
+    "guid": "7E3130A12FF58AA046FEA26A207DEF6F",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "1.24",
+      "1.27",
+      "1.28"
+    ],
+    "kes_topics": [
+      "1.24 Механические колебания. Амплитуда, период и частота колебаний. Формула, связывающая частоту и период колебаний:",
+      "1.27 Механические волны. Продольные и поперечные волны. Длина волны и скорость распространения волны:",
+      "1.28 Звук. Громкость и высота звука. Отражение звуковой волны на границе двух сред. Инфразвук и ультразвук"
+    ],
+    "section_names": [
+      "Механические явления"
+    ],
+    "agent_answer_raw": "0,25",
+    "variants_count": 1,
+    "source_batch": "batch_p1_02_solved.json",
+    "candidates": [
+      "0,25",
+      "0.25"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "0,25",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "CCA707",
+    "guid": "2A39A31A154FB1DC4D51340C9FC99CE5",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "1.3"
+    ],
+    "kes_topics": [
+      "1.3 Равномерное прямолинейное движение. Зависимость координаты тела от времени в случае равномерного прямолинейного движения. Графики зависимости от времени для проекции скорости, проекции перемещения, пути, координаты при равномерном прямолинейном движении"
+    ],
+    "section_names": [
+      "Механические явления"
+    ],
+    "agent_answer_raw": "10 м",
+    "variants_count": 1,
+    "source_batch": "batch_p1_01_solved.json",
+    "candidates": [
+      "10"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "10",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "18D7F2",
+    "guid": "1567F378DE7F8927452FAECE712FCDFC",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "1.3"
+    ],
+    "kes_topics": [
+      "1.3 Равномерное прямолинейное движение. Зависимость координаты тела от времени в случае равномерного прямолинейного движения. Графики зависимости от времени для проекции скорости, проекции перемещения, пути, координаты при равномерном прямолинейном движении"
+    ],
+    "section_names": [
+      "Механические явления"
+    ],
+    "agent_answer_raw": "9 м",
+    "variants_count": 1,
+    "source_batch": "batch_p1_01_solved.json",
+    "candidates": [
+      "9"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "9",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "269E46",
+    "guid": "06DBDC1DF27A93214C8F1ED08C385ECC",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "1.3"
+    ],
+    "kes_topics": [
+      "1.3 Равномерное прямолинейное движение. Зависимость координаты тела от времени в случае равномерного прямолинейного движения. Графики зависимости от времени для проекции скорости, проекции перемещения, пути, координаты при равномерном прямолинейном движении"
+    ],
+    "section_names": [
+      "Механические явления"
+    ],
+    "agent_answer_raw": "20 м",
+    "variants_count": 1,
+    "source_batch": "batch_p1_02_solved.json",
+    "candidates": [
+      "20"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "20",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "B656C0",
+    "guid": "A428DDC64341ABE047A8985A19833634",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "1.3"
+    ],
+    "kes_topics": [
+      "1.3 Равномерное прямолинейное движение. Зависимость координаты тела от времени в случае равномерного прямолинейного движения. Графики зависимости от времени для проекции скорости, проекции перемещения, пути, координаты при равномерном прямолинейном движении"
+    ],
+    "section_names": [
+      "Механические явления"
+    ],
+    "agent_answer_raw": "5 м",
+    "variants_count": 1,
+    "source_batch": "batch_p1_04_solved.json",
+    "candidates": [
+      "5"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "5",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "CD1E01",
+    "guid": "2A557C1619B7A4FE4F1F380E0228AD6E",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "1.3"
+    ],
+    "kes_topics": [
+      "1.3 Равномерное прямолинейное движение. Зависимость координаты тела от времени в случае равномерного прямолинейного движения. Графики зависимости от времени для проекции скорости, проекции перемещения, пути, координаты при равномерном прямолинейном движении"
+    ],
+    "section_names": [
+      "Механические явления"
+    ],
+    "agent_answer_raw": "12",
+    "variants_count": 1,
+    "source_batch": "batch_p1_08_solved.json",
+    "candidates": [
+      "12"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "12",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "8C0CE6",
+    "guid": "CFD2AA0DFEE0829E4C970BE2C61C4E1E",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "1.7"
+    ],
+    "kes_topics": [
+      "1.7 Масса. Плотность вещества. Формула для вычисления плотности."
+    ],
+    "section_names": [
+      "Механические явления"
+    ],
+    "agent_answer_raw": "2,0 г/см³",
+    "variants_count": 1,
+    "source_batch": "batch_p1_05_solved.json",
+    "candidates": [
+      "2.0",
+      "2,0"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "2.0",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "7B5DA4",
+    "guid": "930847ED2B5CAE5841BCC496C6F0C9AC",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "1.7"
+    ],
+    "kes_topics": [
+      "1.7 Масса. Плотность вещества. Формула для вычисления плотности."
+    ],
+    "section_names": [
+      "Механические явления"
+    ],
+    "agent_answer_raw": "1,0 г/см³",
+    "variants_count": 1,
+    "source_batch": "batch_p1_05_solved.json",
+    "candidates": [
+      "1.0",
+      "1,0"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "1.0",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "AC0FC6",
+    "guid": "A9D2A11B4DE5B4714B914B0739A707D9",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "1.7"
+    ],
+    "kes_topics": [
+      "1.7 Масса. Плотность вещества. Формула для вычисления плотности."
+    ],
+    "section_names": [
+      "Механические явления"
+    ],
+    "agent_answer_raw": "54 г",
+    "variants_count": 1,
+    "source_batch": "batch_p1_07_solved.json",
+    "candidates": [
+      "54"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "54",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "45A8A5",
+    "guid": "90898F70405A9B6E464258A13A46AD91",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "1.7"
+    ],
+    "kes_topics": [
+      "1.7 Масса. Плотность вещества. Формула для вычисления плотности."
+    ],
+    "section_names": [
+      "Механические явления"
+    ],
+    "agent_answer_raw": "2",
+    "variants_count": 1,
+    "source_batch": "batch_p1_07_solved.json",
+    "candidates": [
+      "2"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "2",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "8853FD",
+    "guid": "1F78FE2418D594634F199A3CC36F61FC",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "2.12"
+    ],
+    "kes_topics": [
+      "2.12 Плавление и кристаллизация. Изменение внутренней энергии при плавлении и кристаллизации. Удельная теплота плавления."
+    ],
+    "section_names": [
+      "Тепловые явления"
+    ],
+    "agent_answer_raw": "60000 Дж/кг",
+    "variants_count": 1,
+    "source_batch": "batch_p1_01_solved.json",
+    "candidates": [
+      "60000"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "60000",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "91C45E",
+    "guid": "8BCA50C7CC6291EB4A2DFB4EB9A35F6C",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "2.12"
+    ],
+    "kes_topics": [
+      "2.12 Плавление и кристаллизация. Изменение внутренней энергии при плавлении и кристаллизации. Удельная теплота плавления."
+    ],
+    "section_names": [
+      "Тепловые явления"
+    ],
+    "agent_answer_raw": "10000",
+    "variants_count": 1,
+    "source_batch": "batch_p1_02_solved.json",
+    "candidates": [
+      "10000"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "10000",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "1B44C6",
+    "guid": "A5D0401EC4CE9C86496F825006BA5309",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "2.12"
+    ],
+    "kes_topics": [
+      "2.12 Плавление и кристаллизация. Изменение внутренней энергии при плавлении и кристаллизации. Удельная теплота плавления."
+    ],
+    "section_names": [
+      "Тепловые явления"
+    ],
+    "agent_answer_raw": "150",
+    "variants_count": 1,
+    "source_batch": "batch_p1_03_solved.json",
+    "candidates": [
+      "150"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "150",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "3DFCF9",
+    "guid": "1EB17AE3C96EBC5E40155A7CAFC7D302",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "2.12"
+    ],
+    "kes_topics": [
+      "2.12 Плавление и кристаллизация. Изменение внутренней энергии при плавлении и кристаллизации. Удельная теплота плавления."
+    ],
+    "section_names": [
+      "Тепловые явления"
+    ],
+    "agent_answer_raw": "150000",
+    "variants_count": 1,
+    "source_batch": "batch_p1_03_solved.json",
+    "candidates": [
+      "150000"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "150000",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "D22349",
+    "guid": "07B66E01E4E3A03542D77F8C60C189AF",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "2.12"
+    ],
+    "kes_topics": [
+      "2.12 Плавление и кристаллизация. Изменение внутренней энергии при плавлении и кристаллизации. Удельная теплота плавления."
+    ],
+    "section_names": [
+      "Тепловые явления"
+    ],
+    "agent_answer_raw": "2·10⁵ Дж/кг",
+    "variants_count": 1,
+    "source_batch": "batch_p1_04_solved.json",
+    "candidates": [
+      "2"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "2",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "F425A6",
+    "guid": "91D6081C8E1BAC324F06970089CEC1AF",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "2.12"
+    ],
+    "kes_topics": [
+      "2.12 Плавление и кристаллизация. Изменение внутренней энергии при плавлении и кристаллизации. Удельная теплота плавления."
+    ],
+    "section_names": [
+      "Тепловые явления"
+    ],
+    "agent_answer_raw": "42",
+    "variants_count": 1,
+    "source_batch": "batch_p1_06_solved.json",
+    "candidates": [
+      "42"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "42",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "8C34A1",
+    "guid": "9F5EA0A6CBAA98CC479D7731CA69349F",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "2.12"
+    ],
+    "kes_topics": [
+      "2.12 Плавление и кристаллизация. Изменение внутренней энергии при плавлении и кристаллизации. Удельная теплота плавления."
+    ],
+    "section_names": [
+      "Тепловые явления"
+    ],
+    "agent_answer_raw": "25",
+    "variants_count": 1,
+    "source_batch": "batch_p1_06_solved.json",
+    "candidates": [
+      "25"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "25",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "36C3CA",
+    "guid": "AE9ADE58D326AD014681DEBC637306EC",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "2.5"
+    ],
+    "kes_topics": [
+      "2.5 Тепловое равновесие"
+    ],
+    "section_names": [
+      "Тепловые явления"
+    ],
+    "agent_answer_raw": "129 °С",
+    "variants_count": 1,
+    "source_batch": "batch_p1_04_solved.json",
+    "candidates": [
+      "129"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "129",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "05B852",
+    "guid": "82648F2FD1E6A17946A4BFE59399CF2E",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "2.6"
+    ],
+    "kes_topics": [
+      "2.6 Внутренняя энергия. Работа и теплопередача как способы изменения внутренней энергии"
+    ],
+    "section_names": [
+      "Тепловые явления"
+    ],
+    "agent_answer_raw": "300 кДж",
+    "variants_count": 1,
+    "source_batch": "batch_p1_01_solved.json",
+    "candidates": [
+      "300"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "300",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "52A1A7",
+    "guid": "983965879315A3214661A47043013E64",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "2.8"
+    ],
+    "kes_topics": [
+      "2.8 Нагревание и охлаждение тел. Количество теплоты. Удельная теплоёмкость:"
+    ],
+    "section_names": [
+      "Тепловые явления"
+    ],
+    "agent_answer_raw": "2 кг",
+    "variants_count": 1,
+    "source_batch": "batch_p1_01_solved.json",
+    "candidates": [
+      "2"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "2",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "B5C6B2",
+    "guid": "446A8D0F5137B626458A82F5434FA49E",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "2.8"
+    ],
+    "kes_topics": [
+      "2.8 Нагревание и охлаждение тел. Количество теплоты. Удельная теплоёмкость:"
+    ],
+    "section_names": [
+      "Тепловые явления"
+    ],
+    "agent_answer_raw": "200 Дж/(кг·°С)",
+    "variants_count": 1,
+    "source_batch": "batch_p1_02_solved.json",
+    "candidates": [
+      "200"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "200",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "CD2520",
+    "guid": "6A26787EF1E299324A47E2467FE9C5EA",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "2.8"
+    ],
+    "kes_topics": [
+      "2.8 Нагревание и охлаждение тел. Количество теплоты. Удельная теплоёмкость:"
+    ],
+    "section_names": [
+      "Тепловые явления"
+    ],
+    "agent_answer_raw": "21",
+    "variants_count": 1,
+    "source_batch": "batch_p1_06_solved.json",
+    "candidates": [
+      "21"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "21",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "593DEE",
+    "guid": "C8CEB707DC8C9A884A8C527D8CEF84C4",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "2.8"
+    ],
+    "kes_topics": [
+      "2.8 Нагревание и охлаждение тел. Количество теплоты. Удельная теплоёмкость:"
+    ],
+    "section_names": [
+      "Тепловые явления"
+    ],
+    "agent_answer_raw": "400 Дж/(кг·°С)",
+    "variants_count": 1,
+    "source_batch": "batch_p1_08_solved.json",
+    "candidates": [
+      "400"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "400",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "0B1E53",
+    "guid": "82E54C67BC02A4794E7D5D8857F24871",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "3.12"
+    ],
+    "kes_topics": [
+      "3.12 Опыт Эрстеда. Магнитное поле прямого проводника с током. Линии магнитной индукции"
+    ],
+    "section_names": [
+      "Электромагнитные явления"
+    ],
+    "agent_answer_raw": "2",
+    "variants_count": 1,
+    "source_batch": "batch_p1_02_solved.json",
+    "candidates": [
+      "2"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "2",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "3B7716",
+    "guid": "5ED3435896C08B9A4C32DA381F48E707",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "3.12"
+    ],
+    "kes_topics": [
+      "3.12 Опыт Эрстеда. Магнитное поле прямого проводника с током. Линии магнитной индукции"
+    ],
+    "section_names": [
+      "Электромагнитные явления"
+    ],
+    "agent_answer_raw": "90 градусов",
+    "variants_count": 1,
+    "source_batch": "batch_p1_02_solved.json",
+    "candidates": [
+      "90"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "90",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "7E9E20",
+    "guid": "632BCC9CEB05B8A0416AB99F0C1F3CB6",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "3.12"
+    ],
+    "kes_topics": [
+      "3.12 Опыт Эрстеда. Магнитное поле прямого проводника с током. Линии магнитной индукции"
+    ],
+    "section_names": [
+      "Электромагнитные явления"
+    ],
+    "agent_answer_raw": "3",
+    "variants_count": 1,
+    "source_batch": "batch_p1_07_solved.json",
+    "candidates": [
+      "3"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "3",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "6EDCEB",
+    "guid": "CD47CA9707B59B7B4008CAAE30BB5188",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "3.12"
+    ],
+    "kes_topics": [
+      "3.12 Опыт Эрстеда. Магнитное поле прямого проводника с током. Линии магнитной индукции"
+    ],
+    "section_names": [
+      "Электромагнитные явления"
+    ],
+    "agent_answer_raw": "21",
+    "variants_count": 1,
+    "source_batch": "batch_p1_08_solved.json",
+    "candidates": [
+      "21"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "21",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "2EEF49",
+    "guid": "06BCC1F88401ADAC452DA02F21C41A57",
+    "answer_type": "Расстановка терминов",
+    "kes_codes": [
+      "3.13"
+    ],
+    "kes_topics": [
+      "3.13 Магнитное поле постоянного магнита. Взаимодействие постоянных магнитов"
+    ],
+    "section_names": [
+      "Электромагнитные явления"
+    ],
+    "agent_answer_raw": "1456",
+    "variants_count": 1,
+    "source_batch": "batch_p1_02_solved.json",
+    "candidates": [
+      "1456",
+      "1 4 5 6"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "1456",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "6C8AC1",
+    "guid": "AD5FA9B1D3FBB96C4E43C2690FED1DB4",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "3.21"
+    ],
+    "kes_topics": [
+      "3.21 Закон отражения света. Плоское зеркало"
+    ],
+    "section_names": [
+      "Электромагнитные явления"
+    ],
+    "agent_answer_raw": "2",
+    "variants_count": 1,
+    "source_batch": "batch_p1_03_solved.json",
+    "candidates": [
+      "2"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "2",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "A7F2E7",
+    "guid": "C931365E67D0AED64F8A998A5829BC82",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "3.22"
+    ],
+    "kes_topics": [
+      "3.22 Преломление света. Закон преломления света"
+    ],
+    "section_names": [
+      "Электромагнитные явления"
+    ],
+    "agent_answer_raw": "1",
+    "variants_count": 1,
+    "source_batch": "batch_p1_05_solved.json",
+    "candidates": [
+      "1"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "1",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "0A32B5",
+    "guid": "428E966A458ABADF47A6E441442C1CD0",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "3.24"
+    ],
+    "kes_topics": [
+      "3.24 Линза. Ход лучей в линзе. Фокусное расстояние линзы. Оптическая сила линзы"
+    ],
+    "section_names": [
+      "Электромагнитные явления"
+    ],
+    "agent_answer_raw": "2",
+    "variants_count": 1,
+    "source_batch": "batch_p1_01_solved.json",
+    "candidates": [
+      "2"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "2",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "465498",
+    "guid": "B0F8D03351F19E054670C38A6476ABB0",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "3.24"
+    ],
+    "kes_topics": [
+      "3.24 Линза. Ход лучей в линзе. Фокусное расстояние линзы. Оптическая сила линзы"
+    ],
+    "section_names": [
+      "Электромагнитные явления"
+    ],
+    "agent_answer_raw": "4 дптр",
+    "variants_count": 1,
+    "source_batch": "batch_p1_01_solved.json",
+    "candidates": [
+      "4"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "4",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "E5A3AF",
+    "guid": "9C198ED8982C91074589C7145B096996",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "3.24"
+    ],
+    "kes_topics": [
+      "3.24 Линза. Ход лучей в линзе. Фокусное расстояние линзы. Оптическая сила линзы"
+    ],
+    "section_names": [
+      "Электромагнитные явления"
+    ],
+    "agent_answer_raw": "12,5 дптр",
+    "variants_count": 1,
+    "source_batch": "batch_p1_02_solved.json",
+    "candidates": [
+      "12,5",
+      "12.5"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "12,5",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "E77C38",
+    "guid": "ECF33A87C5BEA90342BCCA6F1BC6185D",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "3.24"
+    ],
+    "kes_topics": [
+      "3.24 Линза. Ход лучей в линзе. Фокусное расстояние линзы. Оптическая сила линзы"
+    ],
+    "section_names": [
+      "Электромагнитные явления"
+    ],
+    "agent_answer_raw": "5 дптр",
+    "variants_count": 1,
+    "source_batch": "batch_p1_03_solved.json",
+    "candidates": [
+      "5"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "5",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "7FC50C",
+    "guid": "23AA1870622E932E4AADC3FEB43E588B",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "3.24"
+    ],
+    "kes_topics": [
+      "3.24 Линза. Ход лучей в линзе. Фокусное расстояние линзы. Оптическая сила линзы"
+    ],
+    "section_names": [
+      "Электромагнитные явления"
+    ],
+    "agent_answer_raw": "2,5 дптр",
+    "variants_count": 1,
+    "source_batch": "batch_p1_04_solved.json",
+    "candidates": [
+      "2.5",
+      "2,5"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "2.5",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "42F198",
+    "guid": "B0F16582593F9217492454B206913EB9",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "3.24"
+    ],
+    "kes_topics": [
+      "3.24 Линза. Ход лучей в линзе. Фокусное расстояние линзы. Оптическая сила линзы"
+    ],
+    "section_names": [
+      "Электромагнитные явления"
+    ],
+    "agent_answer_raw": "3",
+    "variants_count": 1,
+    "source_batch": "batch_p1_04_solved.json",
+    "candidates": [
+      "3"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "3",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "3F2BF3",
+    "guid": "1EE614CFA51ABBE24D70F0C733A16026",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "3.24"
+    ],
+    "kes_topics": [
+      "3.24 Линза. Ход лучей в линзе. Фокусное расстояние линзы. Оптическая сила линзы"
+    ],
+    "section_names": [
+      "Электромагнитные явления"
+    ],
+    "agent_answer_raw": "4",
+    "variants_count": 1,
+    "source_batch": "batch_p1_05_solved.json",
+    "candidates": [
+      "4"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "4",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "881410",
+    "guid": "5F25F0D239ADA917463BD23554F04F63",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "3.24"
+    ],
+    "kes_topics": [
+      "3.24 Линза. Ход лучей в линзе. Фокусное расстояние линзы. Оптическая сила линзы"
+    ],
+    "section_names": [
+      "Электромагнитные явления"
+    ],
+    "agent_answer_raw": "5 дптр",
+    "variants_count": 1,
+    "source_batch": "batch_p1_07_solved.json",
+    "candidates": [
+      "5"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "5",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "E519EB",
+    "guid": "CC458BC4C8BAA8EC4E750EBBD1A12EE9",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "3.24"
+    ],
+    "kes_topics": [
+      "3.24 Линза. Ход лучей в линзе. Фокусное расстояние линзы. Оптическая сила линзы"
+    ],
+    "section_names": [
+      "Электромагнитные явления"
+    ],
+    "agent_answer_raw": "40 см",
+    "variants_count": 1,
+    "source_batch": "batch_p1_07_solved.json",
+    "candidates": [
+      "40"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "40",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "16A317",
+    "guid": "5539DE3DA2C78FD54480C22BC611CE1E",
+    "answer_type": "Расстановка терминов",
+    "kes_codes": [
+      "3.5"
+    ],
+    "kes_topics": [
+      "3.5 Носители электрических зарядов. Действие электрического поля на электрические заряды. Проводники и диэлектрики"
+    ],
+    "section_names": [
+      "Электромагнитные явления"
+    ],
+    "agent_answer_raw": "8264",
+    "variants_count": 1,
+    "source_batch": "batch_p1_04_solved.json",
+    "candidates": [
+      "8264",
+      "8 2 6 4"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "8264",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "83107A",
+    "guid": "3F95E2FCED53AC9D44E7090C91ABBCAF",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "3.7"
+    ],
+    "kes_topics": [
+      "3.7 Электрическое сопротивление. Удельное электрическое сопротивление"
+    ],
+    "section_names": [
+      "Электромагнитные явления"
+    ],
+    "agent_answer_raw": "4",
+    "variants_count": 1,
+    "source_batch": "batch_p1_08_solved.json",
+    "candidates": [
+      "4"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "4",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "19303B",
+    "guid": "E54EB23AD43BBF3340B4AAAA2425FCE1",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "3.8",
+      "3.9"
+    ],
+    "kes_topics": [
+      "3.8 Закон Ома для участка электрической цепи",
+      "3.9 Последовательное соединение проводников. Параллельное соединение проводников равного сопротивления. Смешанные соединения проводников"
+    ],
+    "section_names": [
+      "Электромагнитные явления"
+    ],
+    "agent_answer_raw": "1,5 В",
+    "variants_count": 1,
+    "source_batch": "batch_p1_01_solved.json",
+    "candidates": [
+      "1,5",
+      "1.5"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "1,5",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "882BF2",
+    "guid": "1F66F4985DBBB0754BE69A50448248D0",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "3.8",
+      "3.9"
+    ],
+    "kes_topics": [
+      "3.8 Закон Ома для участка электрической цепи",
+      "3.9 Последовательное соединение проводников. Параллельное соединение проводников равного сопротивления. Смешанные соединения проводников"
+    ],
+    "section_names": [
+      "Электромагнитные явления"
+    ],
+    "agent_answer_raw": "1,5 В",
+    "variants_count": 1,
+    "source_batch": "batch_p1_03_solved.json",
+    "candidates": [
+      "1,5",
+      "1.5"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "1,5",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "7907C5",
+    "guid": "A382B3804C1592B14A75C7FE73024C55",
+    "answer_type": "Расстановка терминов",
+    "kes_codes": [
+      "3.8",
+      "3.9"
+    ],
+    "kes_topics": [
+      "3.8 Закон Ома для участка электрической цепи",
+      "3.9 Последовательное соединение проводников. Параллельное соединение проводников равного сопротивления. Смешанные соединения проводников"
+    ],
+    "section_names": [
+      "Электромагнитные явления"
+    ],
+    "agent_answer_raw": "2475",
+    "variants_count": 1,
+    "source_batch": "batch_p1_03_solved.json",
+    "candidates": [
+      "2475",
+      "2 4 7 5"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "2475",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "69B4C9",
+    "guid": "ADB4B050587A9BF54360855975C5E164",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "3.8",
+      "3.9"
+    ],
+    "kes_topics": [
+      "3.8 Закон Ома для участка электрической цепи",
+      "3.9 Последовательное соединение проводников. Параллельное соединение проводников равного сопротивления. Смешанные соединения проводников"
+    ],
+    "section_names": [
+      "Электромагнитные явления"
+    ],
+    "agent_answer_raw": "1",
+    "variants_count": 1,
+    "source_batch": "batch_p1_03_solved.json",
+    "candidates": [
+      "1"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "1",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "38DAED",
+    "guid": "CE77F9B179CFBE0B4EA136825076AE92",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "3.8",
+      "3.9"
+    ],
+    "kes_topics": [
+      "3.8 Закон Ома для участка электрической цепи",
+      "3.9 Последовательное соединение проводников. Параллельное соединение проводников равного сопротивления. Смешанные соединения проводников"
+    ],
+    "section_names": [
+      "Электромагнитные явления"
+    ],
+    "agent_answer_raw": "2 А",
+    "variants_count": 1,
+    "source_batch": "batch_p1_03_solved.json",
+    "candidates": [
+      "2"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "2",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "D38070",
+    "guid": "372FE29FD7F0A50B44B4C39FD7CE7D4B",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "3.8",
+      "3.9"
+    ],
+    "kes_topics": [
+      "3.8 Закон Ома для участка электрической цепи",
+      "3.9 Последовательное соединение проводников. Параллельное соединение проводников равного сопротивления. Смешанные соединения проводников"
+    ],
+    "section_names": [
+      "Электромагнитные явления"
+    ],
+    "agent_answer_raw": "1 А",
+    "variants_count": 1,
+    "source_batch": "batch_p1_05_solved.json",
+    "candidates": [
+      "1"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "1",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "248D00",
+    "guid": "262F0754244BA9D543F842EBAF46C55A",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "3.8",
+      "3.9"
+    ],
+    "kes_topics": [
+      "3.8 Закон Ома для участка электрической цепи",
+      "3.9 Последовательное соединение проводников. Параллельное соединение проводников равного сопротивления. Смешанные соединения проводников"
+    ],
+    "section_names": [
+      "Электромагнитные явления"
+    ],
+    "agent_answer_raw": "2 Ом",
+    "variants_count": 1,
+    "source_batch": "batch_p1_05_solved.json",
+    "candidates": [
+      "2"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "2",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "1118A8",
+    "guid": "95F55F593527AAE9499D150893AED9A4",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "3.8",
+      "3.9"
+    ],
+    "kes_topics": [
+      "3.8 Закон Ома для участка электрической цепи",
+      "3.9 Последовательное соединение проводников. Параллельное соединение проводников равного сопротивления. Смешанные соединения проводников"
+    ],
+    "section_names": [
+      "Электромагнитные явления"
+    ],
+    "agent_answer_raw": "2 А",
+    "variants_count": 1,
+    "source_batch": "batch_p1_07_solved.json",
+    "candidates": [
+      "2"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "2",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "F13BEE",
+    "guid": "C1CE54A3ADE687034792474299DCD5A4",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "3.8",
+      "3.9"
+    ],
+    "kes_topics": [
+      "3.8 Закон Ома для участка электрической цепи",
+      "3.9 Последовательное соединение проводников. Параллельное соединение проводников равного сопротивления. Смешанные соединения проводников"
+    ],
+    "section_names": [
+      "Электромагнитные явления"
+    ],
+    "agent_answer_raw": "1",
+    "variants_count": 1,
+    "source_batch": "batch_p1_07_solved.json",
+    "candidates": [
+      "1"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "1",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "682DCC",
+    "guid": "ADA6F7923985B67D466D480BC627910C",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "4.1"
+    ],
+    "kes_topics": [
+      "4.1 Радиоактивность. Альфа-, бета-, гамма-излучения. Реакции альфа- и бета-распада"
+    ],
+    "section_names": [
+      "Квантовые явления"
+    ],
+    "agent_answer_raw": "24",
+    "variants_count": 1,
+    "source_batch": "batch_p1_01_solved.json",
+    "candidates": [
+      "24"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "24",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "AE6E1A",
+    "guid": "599DCCB2A9E38B674F7DE1360DF7D44D",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "4.1"
+    ],
+    "kes_topics": [
+      "4.1 Радиоактивность. Альфа-, бета-, гамма-излучения. Реакции альфа- и бета-распада"
+    ],
+    "section_names": [
+      "Квантовые явления"
+    ],
+    "agent_answer_raw": "228",
+    "variants_count": 1,
+    "source_batch": "batch_p1_01_solved.json",
+    "candidates": [
+      "228"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "228",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "D12B7A",
+    "guid": "379654197D4E81744A4BB6C35AA4910D",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "4.1"
+    ],
+    "kes_topics": [
+      "4.1 Радиоактивность. Альфа-, бета-, гамма-излучения. Реакции альфа- и бета-распада"
+    ],
+    "section_names": [
+      "Квантовые явления"
+    ],
+    "agent_answer_raw": "141",
+    "variants_count": 1,
+    "source_batch": "batch_p1_04_solved.json",
+    "candidates": [
+      "141"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "141",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "EF05FF",
+    "guid": "1C12189202AFBB4E4B708137B59DD59A",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "4.1"
+    ],
+    "kes_topics": [
+      "4.1 Радиоактивность. Альфа-, бета-, гамма-излучения. Реакции альфа- и бета-распада"
+    ],
+    "section_names": [
+      "Квантовые явления"
+    ],
+    "agent_answer_raw": "218",
+    "variants_count": 1,
+    "source_batch": "batch_p1_05_solved.json",
+    "candidates": [
+      "218"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "218",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "4F4AC3",
+    "guid": "A0E019B43368B4B641D4BC3439E2F629",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "4.1"
+    ],
+    "kes_topics": [
+      "4.1 Радиоактивность. Альфа-, бета-, гамма-излучения. Реакции альфа- и бета-распада"
+    ],
+    "section_names": [
+      "Квантовые явления"
+    ],
+    "agent_answer_raw": "5",
+    "variants_count": 1,
+    "source_batch": "batch_p1_07_solved.json",
+    "candidates": [
+      "5"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "5",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "575474",
+    "guid": "3808305A3BEB8E8A40D96C19B99CEC34",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "4.1"
+    ],
+    "kes_topics": [
+      "4.1 Радиоактивность. Альфа-, бета-, гамма-излучения. Реакции альфа- и бета-распада"
+    ],
+    "section_names": [
+      "Квантовые явления"
+    ],
+    "agent_answer_raw": "209",
+    "variants_count": 1,
+    "source_batch": "batch_p1_07_solved.json",
+    "candidates": [
+      "209"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "209",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "F01A38",
+    "guid": "E1F5299EEED4930545A6E4A3CAB25D9F",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "4.3"
+    ],
+    "kes_topics": [
+      "4.3 Состав атомного ядра. Изотопы"
+    ],
+    "section_names": [
+      "Квантовые явления"
+    ],
+    "agent_answer_raw": "126",
+    "variants_count": 1,
+    "source_batch": "batch_p1_02_solved.json",
+    "candidates": [
+      "126"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "126",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "EA3D46",
+    "guid": "0CDE97E43B5CB70D460A702CD54567A4",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "4.3"
+    ],
+    "kes_topics": [
+      "4.3 Состав атомного ядра. Изотопы"
+    ],
+    "section_names": [
+      "Квантовые явления"
+    ],
+    "agent_answer_raw": "12",
+    "variants_count": 1,
+    "source_batch": "batch_p1_03_solved.json",
+    "candidates": [
+      "12"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "12",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "8426CA",
+    "guid": "AF960D94007BAF3F4B62BC339BD40180",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "4.3"
+    ],
+    "kes_topics": [
+      "4.3 Состав атомного ядра. Изотопы"
+    ],
+    "section_names": [
+      "Квантовые явления"
+    ],
+    "agent_answer_raw": "20",
+    "variants_count": 1,
+    "source_batch": "batch_p1_04_solved.json",
+    "candidates": [
+      "20"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "20",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "1986F0",
+    "guid": "152FBDDA7486915748CFA7172B4956D6",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "4.3"
+    ],
+    "kes_topics": [
+      "4.3 Состав атомного ядра. Изотопы"
+    ],
+    "section_names": [
+      "Квантовые явления"
+    ],
+    "agent_answer_raw": "26",
+    "variants_count": 1,
+    "source_batch": "batch_p1_06_solved.json",
+    "candidates": [
+      "26"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "26",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "401D98",
+    "guid": "B0F5277C26C98506413CACE4A95FAF15",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "4.3"
+    ],
+    "kes_topics": [
+      "4.3 Состав атомного ядра. Изотопы"
+    ],
+    "section_names": [
+      "Квантовые явления"
+    ],
+    "agent_answer_raw": "6",
+    "variants_count": 1,
+    "source_batch": "batch_p1_08_solved.json",
+    "candidates": [
+      "6"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "6",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "113DDF",
+    "guid": "751E576F911AAE84455DD49FD3E2B41F",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "4.3"
+    ],
+    "kes_topics": [
+      "4.3 Состав атомного ядра. Изотопы"
+    ],
+    "section_names": [
+      "Квантовые явления"
+    ],
+    "agent_answer_raw": "10",
+    "variants_count": 1,
+    "source_batch": "batch_p1_08_solved.json",
+    "candidates": [
+      "10"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "10",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "C8296F",
+    "guid": "DA16FB3C75A5B0D142135AD431B445FF",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "4.5"
+    ],
+    "kes_topics": [
+      "4.5 Ядерные реакции. Законы сохранения зарядового и массового чисел"
+    ],
+    "section_names": [
+      "Квантовые явления"
+    ],
+    "agent_answer_raw": "3",
+    "variants_count": 1,
+    "source_batch": "batch_p1_03_solved.json",
+    "candidates": [
+      "3"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "3",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  },
+  {
+    "short_id": "9D23F9",
+    "guid": "1BB67EF1770DA7A14E7C83FC089C11B9",
+    "answer_type": "Краткий ответ",
+    "kes_codes": [
+      "4.5"
+    ],
+    "kes_topics": [
+      "4.5 Ядерные реакции. Законы сохранения зарядового и массового чисел"
+    ],
+    "section_names": [
+      "Квантовые явления"
+    ],
+    "agent_answer_raw": "8",
+    "variants_count": 1,
+    "source_batch": "batch_p1_05_solved.json",
+    "candidates": [
+      "8"
+    ],
+    "is_correct": false,
+    "is_skipped": false,
+    "used_answer": "8",
+    "fipi_response": "2",
+    "reason": "wrong (resp=2)"
+  }
+]

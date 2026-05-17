@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html XMLNS:m="http://www.w3.org/1998/Math/MathML">
+<head>
+<meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="viewport" content="width=device-width, initial-scale=1.0"><LINK href="../../styles.css" rel="STYLESHEET" type="text/css">
+<LINK href="../../xmodules/os/img/_styles.css?v=1.04" rel="STYLESHEET" type="text/css">
+<script type="text/javascript" src="../../lib/mml/mathjax-4-config.js"></script><script type="text/javascript" src="../../lib/mml/mathjax-4/mml-chtml.js"></script><script type="text/javascript" src="../../lib/t3utils.js?v=2.04"></script><script type="text/javascript">var home_directory="../../";</script><meta http-equiv="Content-Type" content="text/html; charset=windows-1251">
+<META NAME="Document-state" CONTENT="Dynamic"><META HTTP-EQUIV="pragma" CONTENT="no-cache"><META HTTP-EQUIV="expires" CONTENT="0"><meta http-equiv="X-UA-Compatible" content="IE=10"/><link rel='shortcut icon' href='img/icon.png'><style>@media print {.noprint {display:none !important;}}</style><title>Открытый банк тестовых заданий</title>
+</head>
+<body style='font-size:11pt'>
+
+<div class='container-fluid'>
+
+<header>
+    <div class="header-container-resizable">
+     <div class="header-panel">
+         <div class="header-block">
+             <a class="header-icon" href="index.php">
+                 <img src="img/icon.png" tabindex="0">
+             </a>
+         </div>
+         <div class="header-block header-title">
+             <div class="header-text-top">Федеральный институт педагогических измерений</div>
+             <div class="header-text-botton">ОТКРЫТЫЙ БАНК ТЕСТОВЫХ ЗАДАНИЙ</div>
+         </div>
+     </div>
+    </div>
+</header>
+
+<main>
+<div class="top-block">
+<div class="proj-nav-panel">
+    <a class="header-icon" href="index.php?crproj=B24AFED7DE6AB5BC461219556CCA4F9B">Открытый банк заданий ОГЭ&nbsp;|&nbsp;Физика</a>
+</div>
+
+<div class="filter-title-panel" id="qfilters_block">
+    <div class="filter-title-inner">
+        <span class="filter-button img-link" onclick="toggleFilters()">
+            <i class="filter-button-arrow"></i>
+            <span class="filter-title-text">ПОДБОР ЗАДАНИЙ</span>
+        </span>
+        <span class="filter-title-text-right" id="qcount_block"></span>
+    </div>
+    <div class='filter-panel'>
+    <form id="filters_request" target="questions_container" action="questions.php" method="post">
+    <input type=hidden name=search value=1>
+    <input type=hidden name=pagesize value=10>
+    <input type=hidden name=proj value="B24AFED7DE6AB5BC461219556CCA4F9B">
+    <input type=hidden name=theme><input type=hidden name=qlevel><input type=hidden name=qkind>
+    <input type=hidden name=qsstruct><input type=hidden name=qpos>
+    <input type=hidden name=qid><input type=hidden name=zid>
+    <input type=hidden name=solved><input type=hidden name=favorite><input type=hidden name=blind>
+        </form>
+    <form id='filters'>
+        <div class='filter-title'>Разделы КЭС</div>
+        <div><div><label><input type='checkbox' name='theme' value='1'> МЕХАНИЧЕСКИЕ ЯВЛЕНИЯ</label></div><div><label><input type='checkbox' name='theme' value='2'> ТЕПЛОВЫЕ ЯВЛЕНИЯ</label></div><div><label><input type='checkbox' name='theme' value='3'> ЭЛЕКТРОМАГНИТНЫЕ ЯВЛЕНИЯ</label></div><div><label><input type='checkbox' name='theme' value='4'> КВАНТОВЫЕ ЯВЛЕНИЯ</label></div></div>
+        <div class='filter-title'>Темы КЭС</div>
+        <div class="dropdown">
+        <button class="dropdown-toggle btn btn-default btn-block" type="button" onclick="this.parentNode.classList.toggle('open')">Выбор<span class="caret"></span></button>
+        <ul class="dropdown-menu"><li class='dropdown-item dropdown-header'>1 МЕХАНИЧЕСКИЕ ЯВЛЕНИЯ</li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='1.1'> 1.1 Механическое движение. Материальная точка. Система отсчёта. Относительность движения</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='1.2'> 1.2 Равномерное и неравномерное движение. Средняя скорость. Формула для вычисления средней скорости:</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='1.3'> 1.3 Равномерное прямолинейное движение. Зависимость координаты тела от времени в случае равномерного прямолинейного движения. Графики зависимости от времени для проекции скорости, проекции перемещения, пути, координаты при равномерном прямолинейном движении</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='1.4'> 1.4 Зависимость координаты тела от времени в случае равноускоренного прямолинейного движения. Формулы для проекции перемещения, проекции скорости и проекции ускорения при равноускоренном прямолинейном движении. Графики зависимости от времени для проекции ускорения, проекции скорости, проекции перемещения, координаты при равноускоренном прямолинейном движении</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='1.5'> 1.5 Свободное падение. Формулы, описывающие свободное падение тела по вертикали (движение тела вниз или вверх относительно поверхности Земли). Графики зависимости от времени для проекции ускорения, проекции скорости и координаты при свободном падении тела по вертикали</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='1.6'> 1.6 Скорость равномерного движения тела по окружности. Направление скорости. Формула для вычисления скорости через радиус окружности и период обращения. Центростремительное ускорение. Направление центростремительного ускорения. Формула для вычисления ускорения. Формула, связывающая период и частоту обращения.</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='1.7'> 1.7 Масса. Плотность вещества. Формула для вычисления плотности.</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='1.8'> 1.8 Сила – векторная физическая величина. Сложение сил.</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='1.9'> 1.9 Явление инерции. Первый закон Ньютона.</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='1.10'> 1.10 Второй закон Ньютона. Сонаправленность вектора ускорения тела и вектора силы, действующей на тело</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='1.11'> 1.11 Взаимодействие тел. Третий закон Ньютона.</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='1.12'> 1.12 Трение покоя и трение скольжения. Формула для вычисления модуля силы трения скольжения.</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='1.13'> 1.13 Деформация тела. Упругие и неупругие деформации. Закон упругой деформации (закон Гука):</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='1.14'> 1.14 Всемирное тяготение. Закон всемирного тяготения. Сила тяжести. Ускорение свободного падения. Формула для вычисления силы тяжести вблизи поверхности Земли. Движение планет вокруг Солнца. Первая космическая скорость. Невесомость и перегрузки</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='1.15'> 1.15 Импульс тела – векторная физическая величина. Импульс системы тел. Изменение импульса. Импульс силы</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='1.16'> 1.16 Закон сохранения импульса для замкнутой системы тел. Реактивное движение</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='1.17'> 1.17 Механическая работа. Формула для вычисления работы силы. Механическая мощность</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='1.18'> 1.18 Кинетическая и потенциальная энергия. Формула для вычисления кинетической энергии. Теорема о кинетической энергии. Формула для вычисления потенциальной энергии тела, поднятого над Землёй.</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='1.19'> 1.19 Механическая энергия. Закон сохранения механической энергии. Формула для закона сохранения механической энергии в отсутствие сил трения. Превращение механической энергии при наличии силы трения</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='1.20'> 1.20 Простые механизмы. «Золотое правило» механики. Рычаг. Момент силы. Условие равновесия рычага. Подвижный и неподвижный блоки. КПД простых механизмов</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='1.21'> 1.21 Давление твёрдого тела. Формула для вычисления давления твёрдого тела. Давление газа. Атмосферное давление. Гидростатическое давление внутри жидкости. Формула для вычисления давления внутри жидкости:</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='1.22'> 1.22 Закон Паскаля. Гидравлический пресс</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='1.23'> 1.23 Закон Архимеда. Формула для определения выталкивающей силы, действующей на тело, погружённое в жидкость или газ. Условие плавания тела. Плавание судов и воздухоплавание</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='1.24'> 1.24 Механические колебания. Амплитуда, период и частота колебаний. Формула, связывающая частоту и период колебаний:</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='1.25'> 1.25 Математический и пружинный маятники. Превращение энергии при колебательном движении</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='1.26'> 1.26 Затухающие колебания. Вынужденные колебания. Резонанс</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='1.27'> 1.27 Механические волны. Продольные и поперечные волны. Длина волны и скорость распространения волны:</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='1.28'> 1.28 Звук. Громкость и высота звука. Отражение звуковой волны на границе двух сред. Инфразвук и ультразвук</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='1.29'> 1.29 Практические работы. Измерение средней плотности вещества; архимедовой силы; жёсткости пружины; коэффициента трения скольжения; работы силы трения, силы упругости; средней скорости движения бруска по наклонной плоскости; ускорения бруска при движении по наклонной плоскости; частоты и периода колебаний математического маятника; частоты и периода колебаний пружинного маятника; момента силы, действующего на рычаг; работы силы упругости при подъёме груза с помощью неподвижного блока; работы силы упругости при подъёме груза с помощью подвижного блока</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='1.30'> 1.30 Физические явления в природе: примеры движения с различными скоростями в живой и неживой природе, действие силы трения в природе и технике, приливы и отливы, движение планет Солнечной системы, реактивное движение живых организмов, рычаги в теле человека, влияние атмосферного давления на живой организм, плавание рыб, восприятие звуков животными, землетрясение, сейсмические волны, цунами, эхо</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='1.31'> 1.31 Технические устройства: спидометр, датчики положения, расстояния и ускорения, динамометр, подшипники, ракеты, рычаг, подвижный и неподвижный блоки, наклонная плоскость, простые механизмы в быту, сообщающиеся сосуды, устройство водопровода, гидравлический пресс, манометр, барометр, высотомер, поршневой насос, ареометр, эхолот, использование ультразвука в быту и технике</label></li><li class='dropdown-item dropdown-header'>2 ТЕПЛОВЫЕ ЯВЛЕНИЯ</li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='2.1'> 2.1 Основные положения молекулярно-кинетической теории строения вещества. Модели твёрдого, жидкого и газообразного состояний вещества. Кристаллические и аморфные тела</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='2.2'> 2.2 Движение частиц вещества. Связь скорости движения частиц с температурой. Броуновское движение, диффузия</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='2.3'> 2.3 Смачивание и капиллярные явления</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='2.4'> 2.4 Тепловое расширение и сжатие</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='2.5'> 2.5 Тепловое равновесие</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='2.6'> 2.6 Внутренняя энергия. Работа и теплопередача как способы изменения внутренней энергии</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='2.7'> 2.7 Виды теплопередачи: теплопроводность, конвекция, излучение</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='2.8'> 2.8 Нагревание и охлаждение тел. Количество теплоты. Удельная теплоёмкость:</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='2.9'> 2.9 Закон сохранения энергии в тепловых процессах. Уравнение теплового баланса:</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='2.10'> 2.10 Испарение и конденсация. Изменение внутренней энергии в процессе испарения и конденсации. Кипение жидкости. Удельная теплота парообразования:</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='2.11'> 2.11 Влажность воздуха</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='2.12'> 2.12 Плавление и кристаллизация. Изменение внутренней энергии при плавлении и кристаллизации. Удельная теплота плавления.</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='2.13'> 2.13 Внутренняя энергия сгорания топлива. Удельная теплота сгорания топлива</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='2.14'> 2.14 Принципы работы тепловых двигателей. КПД теплового двигателя</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='2.15'> 2.15 Практические работы. Измерение удельной теплоёмкости металлического цилиндра; количества теплоты, полученного водой комнатной температуры фиксированной массы, в которую опущен нагретый цилиндр; количества теплоты, отданного нагретым цилиндром, после опускания его в воду комнатной температуры; относительной влажности воздуха; удельной теплоты плавления льда. Исследование изменения температуры воды при различных условиях; явления теплообмена при смешивании холодной и горячей воды; процесса испарения</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='2.16'> 2.16 Физические явления в природе: поверхностное натяжение и капиллярные явления в природе, кристаллы в природе, излучение Солнца, замерзание водоёмов, морские бризы; образование росы, тумана, инея, снега</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='2.17'> 2.17 Технические устройства: капилляры, примеры использования кристаллов, жидкостный термометр, датчик температуры, термос, система отопления домов, гигрометры, психрометр, паровая турбина, двигатель внутреннего сгорания</label></li><li class='dropdown-item dropdown-header'>3 ЭЛЕКТРОМАГНИТНЫЕ ЯВЛЕНИЯ</li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='3.1'> 3.1 Электризация тел. Два вида электрических зарядов</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='3.2'> 3.2 Взаимодействие заряженных тел. Закон Кулона</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='3.3'> 3.3 Закон сохранения электрического заряда</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='3.4'> 3.4 Электрическое поле. Напряжённость электрического поля. Принцип суперпозиции электрических полей (на качественном уровне)</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='3.5'> 3.5 Носители электрических зарядов. Действие электрического поля на электрические заряды. Проводники и диэлектрики</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='3.6'> 3.6 Постоянный электрический ток. Действия электрического тока. Сила тока. Напряжение</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='3.7'> 3.7 Электрическое сопротивление. Удельное электрическое сопротивление</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='3.8'> 3.8 Закон Ома для участка электрической цепи</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='3.9'> 3.9 Последовательное соединение проводников. Параллельное соединение проводников равного сопротивления. Смешанные соединения проводников</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='3.10'> 3.10 Работа и мощность электрического тока</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='3.11'> 3.11 Закон Джоуля-Ленца</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='3.12'> 3.12 Опыт Эрстеда. Магнитное поле прямого проводника с током. Линии магнитной индукции</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='3.13'> 3.13 Магнитное поле постоянного магнита. Взаимодействие постоянных магнитов</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='3.14'> 3.14 Действие магнитного поля на проводник с током</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='3.15'> 3.15 Опыты Фарадея. Явление электромагнитной индукции. Правило Ленца</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='3.16'> 3.16 Практические работы. Измерение электрического сопротивления резистора; мощности электрического тока; работы электрического тока. Исследование зависимости силы тока, возникающего в проводнике (резисторы, лампочка), от напряжения на концах проводника; зависимости сопротивления от длины проводника, площади его поперечного сечения и удельного сопротивления. Проверка правила для электрического напряжения при последовательном соединении проводников; правила для силы электрического тока при параллельном соединении проводников (резисторы и лампочка)</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='3.17'> 3.17 Физические явления в природе: электрические явления в атмосфере, электричество живых организмов, магнитное поле Земли, дрейф полюсов, роль магнитного поля для жизни на Земле, полярное сияние</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='3.18'> 3.18 Технические устройства: электроскоп, амперметр, вольтметр, реостат, счётчик электрической энергии, электроосветительные приборы, нагревательные электроприборы (примеры), электрические предохранители, электромагнит, электродвигатель постоянного тока, генератор постоянного тока</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='3.19'> 3.19 Электромагнитные волны. Шкала электромагнитных волн</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='3.20'> 3.20 Лучевая модель света. Прямолинейное распространение света</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='3.21'> 3.21 Закон отражения света. Плоское зеркало</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='3.22'> 3.22 Преломление света. Закон преломления света</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='3.23'> 3.23 Дисперсия света</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='3.24'> 3.24 Линза. Ход лучей в линзе. Фокусное расстояние линзы. Оптическая сила линзы</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='3.25'> 3.25 Глаз как оптическая система. Оптические приборы</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='3.26'> 3.26 Практические работы. Измерение оптической силы собирающей линзы; фокусного расстояния собирающей линзы (по свойству равенства размеров предмета и изображения, когда предмет расположен в двойном фокусе), показателя преломления стекла. Исследование свойства изображения, полученного с помощью собирающей линзы; изменения фокусного расстояния двух сложенных линз; зависимости угла преломления светового луча от угла падения на границе «воздух – стекло»</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='3.27'> 3.27 Физические явления в природе: затмения Солнца и Луны, цвета тел, оптические явления в атмосфере (цвет неба, рефракция, радуга, мираж)</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='3.28'> 3.28 Технические устройства: очки, перископ, фотоаппарат, оптические световоды</label></li><li class='dropdown-item dropdown-header'>4 КВАНТОВЫЕ ЯВЛЕНИЯ</li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='4.1'> 4.1 Радиоактивность. Альфа-, бета-, гамма-излучения. Реакции альфа- и бета-распада</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='4.2'> 4.2 Опыты Резерфорда по рассеянию альфа-частиц. Планетарная модель атома</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='4.3'> 4.3 Состав атомного ядра. Изотопы</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='4.4'> 4.4 Период полураспада атомных ядер</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='4.5'> 4.5 Ядерные реакции. Законы сохранения зарядового и массового чисел</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='4.6'> 4.6 Физические явления в природе: естественный радиоактивный фон, космические лучи, радиоактивное излучение природных минералов, действие радиоактивных излучений на организм человека</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='4.7'> 4.7 Технические устройства: спектроскоп, индивидуальный дозиметр, камера Вильсона, ядерная энергетика</label></li></ul>
+        <div class='shadow' onclick="this.parentNode.classList.toggle('open')"></div>
+        </div>
+        <div class='filter-title'>Тип ответа</div>
+        <div><label><input type=checkbox name=qkind value='ILI_STD_SELECTONE'> Выбор ответа из предложенных вариантов</label> <label><input type=checkbox name=qkind value='ILI_STD_SELECTN'> Выбор ответов из предложенных вариантов</label> <label><input type=checkbox name=qkind value='ILI_STD_SHORT'> Краткий ответ</label> <label><input type=checkbox name=qkind value='ILI_STD_FULL'> Развернутый ответ</label> <label><input type=checkbox name=qkind value='ILI_EXT_TXTPARTCHOICE'> Расстановка терминов</label> <label><input type=checkbox name=qkind value='ILI_EXT_ACCORD'> Установление соответствия</label> </div>
+        <div class="additional-params-panel">
+        <div class="task-number-panel">
+            <div class="filter-title">Номер задания</div>
+            <div ><input type="text" name="qid"></div>
+        </div>
+        <div class="task-number-panel">
+            <div class="filter-title">Номер группы</div>
+            <div ><input type="text" name="zid"></div>
+        </div>
+        </div>
+
+        <div class="additional-params-panel">
+        <!---->
+        <div class="filter-title">Искать задания</div>
+        <div class="radio-row">
+            <label><input name="solved" type="radio" value="" checked> Все</label>
+            <label><input name="solved" type="radio" value="0"> Нерешенные</label>
+            <label><input name="solved" type="radio" value="1"> Решенные</label>
+        </div>
+        <div class="radio-row">
+            <label><input name="favorite" type="radio" value="" checked> Все</label>
+            <label><input name="favorite" type="radio" value="1"> Только в "Избранном"</label>
+            <label><input name="favorite" type="radio" value="0"> Все, кроме включенных в "Избранное"</label>
+        </div>
+        
+        <!---->
+        </div>
+
+        <div class="button-panel">
+            <div class="filter-button button-find" onclick="filterQuestions()">Найти</div>
+            <div class="filter-button button-clear" onclick="resetFilters()">Сбросить фильтр</div>
+        </div>
+
+    </form>
+    </div>
+</div>
+
+<div class="pager-panel-block">
+<div class="pager-panel" id="top_pager"></div>
+<div class="pager-n-panel" id="n_pager" style='display:none'>
+    <div class="filter-button" onclick='toggleNPager()'><span class='filter-button-text'>Выбрать страницу</span><i class='filter-button-arrow'></i></div>
+    <div class="filter-panel">
+        <div class="task-number-panel">
+            <div class="filter-title">Номер страницы</div>
+            <div><input type="text" id="n_pager_pno" onchange='checkNPageCorrectness()' onkeypress='checkNPageCorrectness()' onkeyup='checkNPageCorrectness()'></div>
+        </div>
+        <div class="button-panel">
+            <div class="filter-button button-find" onclick="gotoNPage()" id="n_pager_goto">Перейти</div>
+        </div>
+    </div>
+</div>
+</div>
+
+</div>
+
+<div id="loader_container"></div>
+
+<iframe id="questions_container" name="questions_container" src="questions.php?proj=B24AFED7DE6AB5BC461219556CCA4F9B&init_filter_themes=1"></iframe> <!--  -->
+
+<script type="text/javascript">
+var page = 1;
+var pagesize = 10;
+var count = 0;
+
+function toggleFilters() {	document.getElementById('qfilters_block').classList.toggle('open')}
+
+function resetFilters(){	var form = document.getElementById('filters');
+	for(var i=0; i<form.elements.length; i++) {		var e = form.elements[i];		if (e.nodeName == 'INPUT') {			if (e.type == 'checkbox')
+			    e.checked = false;
+	        else if (e.type == 'radio')
+	            e.checked = (e.value == '')
+	        else
+	            e.value = '';        }    }}
+
+
+function updatePager()
+{
+    var last = Math.ceil(count/pagesize);
+    var pages = [];
+    if (last>1) {        if (last<=10) {
+	       for (let i=1; i<=last; i++) {
+	         pages.push(i);
+	       }
+	    }
+	    else if (page<=6)
+	    {
+	        for (let i=1; i<=8; i++) {
+	            pages.push(i);
+	        }
+	        pages.push('...');
+	        pages.push(last);
+	    }
+	    else if (page>last-6)
+	    {
+	        pages.push(1);
+	        pages.push('...');
+	        for (let i=1; i<=8; i++) {
+	            pages.push(last - 8 + i);
+	        }
+	    }
+	    else
+	    {
+	        pages.push(1);
+	        pages.push('...');
+	        for (let i=-3; i<=3; i++) {
+	            pages.push(page + i);
+	        }
+	        pages.push('...');
+	        pages.push(last);
+	    }
+    }
+    pagerHTML = '';
+    for(var i=0; i<pages.length; i++) {    	var p = pages[i];        pagerHTML += "<li" + (p=='...'?" class='separator'":" class='" + (p==page?"active ":"") + "button' p='"+p+"'") + "> " + p + "</li>";    }
+    var topPager = document.getElementById('top_pager');
+    var bottomPager = document.getElementById('bottom_pager');
+    var nPager = document.getElementById('n_pager');
+
+    if (pagerHTML) {
+        pagerHTML = "<ul class=pager>" + pagerHTML + "</ul>";
+        topPager.innerHTML = pagerHTML;
+        topPager.style.display = 'block';
+        if (bottomPager) {
+            bottomPager.innerHTML = pagerHTML;
+            bottomPager.style.display = 'block';
+        }
+        var pagers = [topPager, bottomPager];
+        for (var i=0; i<pagers.length; i++) {
+            var pgr = pagers[i];        	if (!pgr) continue;
+        	var btns = pgr.getElementsByClassName('button');
+        	for (var j=0; j<btns.length; j++) {        		var b = btns[j];        		if (!b.classList.contains('active'))            		b.onclick = onPageClick;            }        }
+        if (last > 15) {
+            nPager.style.display = '';
+            nPager.classList.remove('open');        } else {
+            nPager.style.display = 'none';
+        }
+    } else {        topPager.style.display = 'none';
+        nPager.style.display = 'none';
+        if (bottomPager)
+            bottomPager.style.display = 'none';
+    }}
+
+function onPageClick(e) {	var p = e.target.getAttribute('p');
+	e.preventDefault();
+	if (p)
+	    setPage(Number(p));}
+
+function setQCount(n, p, sz) {
+    var qcntblock = document.getElementById('qcount_block');
+    qcntblock.style.display = '';
+    qcntblock.innerHTML = n? "Кол-во заданий: " + n : "";
+    count = n;
+    if (p) page = p;
+    if (sz) pagesize = sz;
+    updatePager();}
+
+function setPage(n) {	page = n;
+	updatePager();
+	showLoader();
+	window.scrollTo(0, 0);
+    var now = new Date;
+    document.getElementById('questions_container').src = 'questions.php?proj=B24AFED7DE6AB5BC461219556CCA4F9B&page=' + (page-1) + '&pagesize=' + pagesize  + '&rfsh='+encodeURIComponent(now);
+}
+
+function filterQuestions() {
+    setQCount(0);
+    var qcntblock = document.getElementById('qcount_block');
+    qcntblock.style.display = '';
+	updatePager();
+	showLoader();
+	toggleFilters();
+
+	var formIn = document.getElementById('filters');
+	var formOut = document.getElementById('filters_request');
+
+    var elnames = ['theme','qkind','qlevel','qsstruct','qpos','blind']
+    for(var i=0; i<elnames.length; i++) {
+    	formOut.elements[elnames[i]].value = '';
+	}
+
+	var storageVals = {'favorite': 'FAV', 'solved': 'SOLVED'}
+
+	for(var i=0; i<formIn.elements.length; i++) {		var e = formIn.elements[i];
+		if (e.nodeName == 'INPUT' && e.name) {
+			if (e.type == 'checkbox') {
+			    if (e.checked)
+			        formOut.elements[e.name].value += (formOut.elements[e.name].value?",":"") + e.value;
+	        } else if (e.type == 'radio') {
+	            if (e.checked) {
+			        formOut.elements[e.name].value = e.value;
+			        			        if (e.value != "" && storageVals[e.name]) {			        	st_val = localStorage.getItem("OS:B24AFED7DE6AB5BC461219556CCA4F9B:"+storageVals[e.name]) || '';
+			        	formOut.elements[e.name].value += ':'+st_val;		            }
+			        		        }
+	        } else {
+	            formOut.elements[e.name].value = e.value;
+	        }
+        }
+    }
+
+	formOut.submit();
+}
+
+function showLoader() {	var qcontainer = document.getElementById('questions_container');
+	qcontainer.style.height = 0;
+	var lcontainer = document.getElementById('loader_container');
+	lcontainer.style.display = '';
+	lcontainer.innerHTML = "<div class='loader'><img src='img/loading_spinner.gif'> Загрузка заданий</div>";}
+
+function setContainerSize(height){
+    document.getElementById('loader_container').style.display = 'none';
+    document.getElementById('questions_container').style.height = height + 'px';}
+
+function toggleNPager() {	document.getElementById('n_pager').classList.toggle('open');
+	var input = document.getElementById('n_pager_pno');
+	input.value = '';
+	input.focus();
+	checkNPageCorrectness();
+}
+
+function checkNPageCorrectness() {
+    var pno = document.getElementById('n_pager_pno').value;
+    var correct = false;
+    if (pno.match(/\s*^\d+\s*$/)) {    	pno = Number(pno.replace(/\s*/g, ""));
+    	var last = Math.ceil(count/pagesize);
+	    if (pno > 0 && pno <= last)
+	        correct = true;    }
+    var btn = document.getElementById('n_pager_goto');
+    if (correct) {
+        btn.classList.remove('disabled');
+        if (window.event.charCode == 13)
+            gotoNPage();
+    } else if (!btn.classList.contains('disabled'))
+        btn.classList.add('disabled');
+}
+
+function gotoNPage() {
+    if (document.getElementById('n_pager_goto').classList.contains('disabled'))
+        return;
+    var pno = Number(document.getElementById('n_pager_pno').value.replace(/\s*/g, ""));
+    toggleNPager();
+    setPage(pno);}
+
+function onThemeClick(){
+    if (this.disabled) return;
+    var form = document.getElementById('filters');
+    var this_theme = this.value + (this.value[this.value.length-1] == '.'?'':'.');	for (var i=0; i<form.elements.length; i++) {
+		var el = form.elements[i];
+		if (el.type == 'checkbox' && el.name == 'theme' && el != this && !el.disabled) {
+    		var el_theme = el.value + (el.value[el.value.length-1] == '.'?'':'.');
+			if (el_theme.substr(0, this_theme.length) == this_theme) {				el.checked = this.checked;            } else if (!this.checked && this_theme.substr(0, el_theme.length) == el_theme) {
+				el.checked = false;
+            }
+        }
+    }}
+
+function initFilters() {	var form = document.getElementById('filters');
+	for (var i=0; i<form.elements.length; i++) {		var el = form.elements[i];
+		if (el.type == 'checkbox' && el.name == 'theme') {			el.onclick = onThemeClick;        }    }
+        }
+
+function setAllThemes(all_themes) {	var form = document.getElementById('filters');
+	for (var i=0; i<form.elements.length; i++) {
+		var el = form.elements[i];
+		if (el.type == 'checkbox' && el.name == 'theme') {
+			var el_theme = ',' + el.value + (el.value[el.value.length-1] == '.'?'':'.');
+	        if (all_themes.indexOf(el_theme)==-1) {	        	el.disabled = true;
+	        	el.title = 'Нет заданий по данной теме';	        }
+        }
+    }}
+
+initFilters();
+showLoader();
+
+</script>
+
+<div class="pager-panel qblock" id="bottom_pager"></div>
+
+</main>
+
+<footer>
+
+<div class="links-block row">
+    <div class="links-container col-md-10 col-xs-12">
+        <div class="row">
+            <div class="col-xs-6 col-md-3 img-container">
+                <a class="img-link" href="http://obrnadzor.gov.ru/ru/">
+                    <img class="img" src="img/RON_LOGO_footer.png">
+                    <div class="cover-bg"></div>
+                </a>
+            </div>
+            <div class="col-xs-6 col-md-3 img-container">
+                <a class="img-link" href="http://fipi.ru/">
+                    <img src="img/FIPI_logo_footer.png">
+                    <div class="cover-bg"></div>
+                </a>
+            </div>
+            <div class="col-xs-6 col-md-3 img-container">
+                <a class="img-link" href="http://ege.edu.ru/">
+                    <img src="img/EGE_logo_footer.png">
+                    <div class="cover-bg"></div>
+                </a>
+            </div>
+            <div class="col-xs-6 col-md-3 img-container">
+                <a class="img-link" href="http://gia.edu.ru/">
+                    <img src="img/GIA_logo_footer.png">
+                    <div class="cover-bg"></div>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="info-block col-xs-12 col-md-2">
+        <div _ngcontent-c1="">
+            © <span class="text-bold">2004-2026 </span>
+        </div>
+        <div _ngcontent-c1="">
+            Федеральный институт
+        </div>
+        <div _ngcontent-c1="">
+            педагогических измерений.
+        </div>
+        <div _ngcontent-c1="">
+            Все права защищены
+        </div>
+    </div>
+</div>
+
+
+</footer>
+
+</div>
+
+
+<SCRIPT language=JavaScript src="../../lib/bdetect.js" type=text/javascript></SCRIPT>
+
+<script language='JavaScript'>
+var crtm="1778961154";
+function SubmitForm(aform,pgname)
+{
+var aEl = document.createElement('input');
+if (!browser.isMac || !browser.isIE)
+  aEl.type = 'hidden';
+aEl.style.display = 'none';
+aEl.name = 'crtm';
+aEl.value = crtm;
+aform.appendChild(aEl);
+aform.action=pgname;
+aform.submit();
+
+}
+function GetPageName(pgname,extparams){
+if (pgname=='') pgname='/bank/index.php';
+if (extparams=='')
+	pgname=pgname+"?crtm="+crtm;
+else	pgname=pgname+"?crtm="+crtm+"&"+extparams;
+return pgname;}
+function ShowPage(pgname,extparams,wndname,wndparam){
+if (wndname=='') {
+
+  location.href=GetPageName(pgname,extparams);
+
+  }
+  else
+ {if (wndparam=='')
+wnd=window.open(GetPageName(pgname,extparams),wndname);
+else wnd=window.open(GetPageName(pgname,extparams),wndname,wndparam);
+wnd.focus();}
+}
+</script>
+<script language='javascript'>
+                function onXS3DocumectUnload(e) {
+			    	document.cookie = "md_auto=qprint; path=/; SameSite=Lax";
+			   		//return false;
+		    }
+		if (window.addEventListener)
+            window.addEventListener('beforeunload', onXS3DocumectUnload);
+        else if (window.attachEvent)
+            window.attachEvent('onbeforeunload', onXS3DocumectUnload);
+        else
+            window.onbeforeunload = onXS3DocumectUnload;
+        </script></body>
+</html>
